@@ -16,15 +16,21 @@ This topic covers unittest, Python's own built-in testing framework, genuinely p
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely never eyeballs one finished bolt of cloth once and trusts every future batch forever, every single new production run genuinely goes through the exact same, real, repeatable quality checks again, weight, color, tensile strength, every single time. class TestPricing(unittest.TestCase): def test_discount_applies_correctly(self): genuinely does the same thing for code, a real, repeatable check that runs identically every single time, catching a genuine regression the instant it happens.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely never eyeballs one finished bolt of cloth once and trusts every future batch forever, every single new production run genuinely goes through the exact same, real, repeatable quality checks again, weight, color, tensile strength, every single time. class TestPricing(unittest.TestCase): def test_discount_applies_correctly(self): genuinely does the same thing for code, a real, repeatable check that runs identically every single time, catching a genuine regression the instant it happens.
 
 ### 1.2 The business problem
 
-Manually running a script once to genuinely confirm it works, exactly how every hands-on project across this entire course was verified, provides genuinely no protection against a future change silently breaking that same code.
+> **The business problem**
+>
+> Manually running a script once to genuinely confirm it works, exactly how every hands-on project across this entire course was verified, provides genuinely no protection against a future change silently breaking that same code.
 
 ### 1.3 Why this concept is needed
 
-unittest genuinely gives a real, repeatable way to verify correctness automatically, exactly the textile mill's repeated quality checks on every single new batch, rather than trusting one manual, one-time check forever.
+> **Why this concept matters**
+>
+> unittest genuinely gives a real, repeatable way to verify correctness automatically, exactly the textile mill's repeated quality checks on every single new batch, rather than trusting one manual, one-time check forever.
 
 ---
 
@@ -58,7 +64,9 @@ unittest.main(), called at the bottom of a test file, genuinely discovers and ru
 
 ### 3.1 Step-by-step workflow
 
-Write a class inheriting from unittest.TestCase.Add a real method starting with test_, checking one specific, genuine behavior.Use self.assertEqual() or similar to genuinely compare actual versus expected.Run the file, unittest.main() genuinely discovers and runs every test, reporting results.
+> **Step-by-step workflow, exactly what unittest genuinely does**
+>
+> Write a class inheriting from unittest.TestCase.Add a real method starting with test_, checking one specific, genuine behavior.Use self.assertEqual() or similar to genuinely compare actual versus expected.Run the file, unittest.main() genuinely discovers and runs every test, reporting results.
 
 ![test file runs, every test method genuinely runs on its own, pass or fail genuinely reported for each one separately](images/python-unittest-basics/1786107386237-295679899.png)
 
@@ -84,7 +92,9 @@ assertRaises() genuinely used to confirm a function correctly raises Module 13's
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's pricing module from earlier in this course, exactly Module 17's pricing.py, genuinely gets a real TestPricing suite here, verifying calculate_tax() and final_amount() continue working correctly every single time that file is genuinely changed.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's pricing module from earlier in this course, exactly Module 17's pricing.py, genuinely gets a real TestPricing suite here, verifying calculate_tax() and final_amount() continue working correctly every single time that file is genuinely changed.
 
 ---
 

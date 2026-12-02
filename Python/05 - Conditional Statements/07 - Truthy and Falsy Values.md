@@ -16,15 +16,21 @@ Understanding this clearly explains some genuinely convenient Python patterns yo
 
 ### 1.1 A real-life example
 
-A developer wanted to check whether a shopping cart, stored as a list, had any items in it before proceeding to checkout. Instead of writing the more verbose if len(cart) > 0:, they discovered if cart: worked exactly the same way, since Python treats an empty list as falsy and any non-empty list as truthy, letting them write noticeably more compact, genuinely idiomatic code.
+> **Real-world example**
+>
+> A developer wanted to check whether a shopping cart, stored as a list, had any items in it before proceeding to checkout. Instead of writing the more verbose if len(cart) > 0:, they discovered if cart: worked exactly the same way, since Python treats an empty list as falsy and any non-empty list as truthy, letting them write noticeably more compact, genuinely idiomatic code.
 
 ### 1.2 The business problem
 
-Constantly writing explicit length or equality checks, like len(cart) > 0 or name != "", for what is fundamentally a simple "is this empty or not" question adds real, unnecessary verbosity.
+> **The business problem**
+>
+> Constantly writing explicit length or equality checks, like len(cart) > 0 or name != "", for what is fundamentally a simple "is this empty or not" question adds real, unnecessary verbosity.
 
 ### 1.3 Why this concept is needed
 
-Understanding truthy and falsy values lets you write conditions like if cart: directly, exactly the shopping cart check in this topic's real-life example, instead of a longer, more explicit length check.
+> **Why this concept matters**
+>
+> Understanding truthy and falsy values lets you write conditions like if cart: directly, exactly the shopping cart check in this topic's real-life example, instead of a longer, more explicit length check.
 
 ---
 
@@ -57,7 +63,9 @@ Writing if some_list: instead of if len(some_list) > 0: or if some_string: inste
 
 ### 3.1 Step-by-step workflow
 
-Identify a value you want to check for being genuinely empty or missing.Use it directly as a condition, like if cart:, instead of a longer explicit check.Python automatically evaluates it as falsy if empty, zero, or None.Use bool() directly whenever you want to confirm exactly how a specific value behaves.
+> **Step-by-step workflow, using truthy and falsy values in conditions**
+>
+> Identify a value you want to check for being genuinely empty or missing.Use it directly as a condition, like if cart:, instead of a longer explicit check.Python automatically evaluates it as falsy if empty, zero, or None.Use bool() directly whenever you want to confirm exactly how a specific value behaves.
 
 ![0, an empty string, an empty list, and None all treated as false, everything else treated as true](images/python-truthy-and-falsy-values/1786098339938-79254038.png)
 
@@ -83,7 +91,9 @@ The shopping cart check from this topic's real-life example, using if cart: dire
 
 ### 5.3 A real-world production example
 
-Web applications commonly check if request.get("search_query"): to determine whether a user genuinely provided a search term, relying directly on Python treating a missing or empty string as falsy, a compact, idiomatic pattern used constantly across real web backend code.
+> **Real-world production example**
+>
+> Web applications commonly check if request.get("search_query"): to determine whether a user genuinely provided a search term, relying directly on Python treating a missing or empty string as falsy, a compact, idiomatic pattern used constantly across real web backend code.
 
 ---
 

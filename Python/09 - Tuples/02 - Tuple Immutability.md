@@ -16,15 +16,21 @@ Understanding immutability deeply here also reinforces Module 2's original mutab
 
 ### 1.1 A real-life example
 
-A caching system needed to use a genuinely unique combination of two coordinates as a lookup key to quickly find previously calculated results. Using a tuple, (x, y), as the dictionary key worked perfectly, exactly because tuples are immutable and therefore genuinely hashable, while trying the exact same thing with a list would have raised an immediate TypeError, since a list can never safely serve as a dictionary key.
+> **Real-world example**
+>
+> A caching system needed to use a genuinely unique combination of two coordinates as a lookup key to quickly find previously calculated results. Using a tuple, (x, y), as the dictionary key worked perfectly, exactly because tuples are immutable and therefore genuinely hashable, while trying the exact same thing with a list would have raised an immediate TypeError, since a list can never safely serve as a dictionary key.
 
 ### 1.2 The business problem
 
-Some genuine use cases, like a dictionary key or an item in a set, require a value that can never change after creation, since Python needs to rely on that value staying genuinely constant to work correctly.
+> **The business problem**
+>
+> Some genuine use cases, like a dictionary key or an item in a set, require a value that can never change after creation, since Python needs to rely on that value staying genuinely constant to work correctly.
 
 ### 1.3 Why this concept is needed
 
-Tuple immutability is a genuine, deliberate feature enabling a tuple to serve as a dictionary key or set member, exactly the coordinate-based cache key in this topic's real-life example, something a mutable list can never safely do.
+> **Why this concept matters**
+>
+> Tuple immutability is a genuine, deliberate feature enabling a tuple to serve as a dictionary key or set member, exactly the coordinate-based cache key in this topic's real-life example, something a mutable list can never safely do.
 
 ---
 
@@ -57,7 +63,9 @@ Passing a tuple into a function, covered in Module 7, guarantees the function ge
 
 ### 3.1 Step-by-step workflow
 
-Identify data that is genuinely fixed, and could benefit from being used as a dictionary key.Store it as a tuple rather than a list.Use it directly as a dictionary key, exactly this topic's coordinate cache example.Remember a tuple containing a mutable item still allows that inner item to change.
+> **Step-by-step workflow, using tuple immutability correctly**
+>
+> Identify data that is genuinely fixed, and could benefit from being used as a dictionary key.Store it as a tuple rather than a list.Use it directly as a dictionary key, exactly this topic's coordinate cache example.Remember a tuple containing a mutable item still allows that inner item to change.
 
 ![A tuple, immutable, usable as a dictionary key, versus a list, mutable, which cannot be used as one](images/python-tuple-immutability/1786101069632-253249728.png)
 
@@ -83,7 +91,9 @@ The coordinate-based cache key example from this topic's real-life example, work
 
 ### 5.3 A real-world production example
 
-A chess engine caching previously evaluated board positions uses a tuple representing the board's exact state as the dictionary key, relying entirely on tuple immutability and hashability to avoid recalculating an identical position it has genuinely already evaluated before.
+> **Real-world production example**
+>
+> A chess engine caching previously evaluated board positions uses a tuple representing the board's exact state as the dictionary key, relying entirely on tuple immutability and hashability to avoid recalculating an identical position it has genuinely already evaluated before.
 
 ---
 

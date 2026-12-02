@@ -16,15 +16,21 @@ This distinction, between being equal and being the identical object, trips up m
 
 ### 1.1 A real-life example
 
-A developer wrote two separate shopping lists, each containing the exact same three items, and was confused why list_one == list_two returned True but list_one is list_two returned False. Both lists genuinely contained equal content, but they were two entirely separate objects in memory, exactly like two different physical notebooks that happen to have the same items written in them, equal content, but not literally the same notebook.
+> **Real-world example**
+>
+> A developer wrote two separate shopping lists, each containing the exact same three items, and was confused why list_one == list_two returned True but list_one is list_two returned False. Both lists genuinely contained equal content, but they were two entirely separate objects in memory, exactly like two different physical notebooks that happen to have the same items written in them, equal content, but not literally the same notebook.
 
 ### 1.2 The business problem
 
-Sometimes a program genuinely needs to know whether two variables refer to the exact same underlying object, not just whether their values happen to look equal, a distinction == alone cannot answer.
+> **The business problem**
+>
+> Sometimes a program genuinely needs to know whether two variables refer to the exact same underlying object, not just whether their values happen to look equal, a distinction == alone cannot answer.
 
 ### 1.3 Why this concept is needed
 
-Identity operators let you check whether two variables genuinely point to the exact same object in memory, a distinct question from equality that matters especially once you work with mutable types.
+> **Why this concept matters**
+>
+> Identity operators let you check whether two variables genuinely point to the exact same object in memory, a distinct question from equality that matters especially once you work with mutable types.
 
 ---
 
@@ -57,7 +63,9 @@ Python internally reuses small, commonly used integers, so is can sometimes appe
 
 ### 3.1 Step-by-step workflow
 
-Ask yourself whether you genuinely care about identical objects or simply equal values.Use is None or is not None for checking Python's special None value.Use == for comparing the actual content of numbers, strings, or collections.Avoid using is for general value comparison, reserve it specifically for identity checks.
+> **Step-by-step workflow, choosing between is and equality checks**
+>
+> Ask yourself whether you genuinely care about identical objects or simply equal values.Use is None or is not None for checking Python's special None value.Use == for comparing the actual content of numbers, strings, or collections.Avoid using is for general value comparison, reserve it specifically for identity checks.
 
 ![value is None, the correct, idiomatic way to check for the absence of a value](images/python-identity-operators-is-is-not/1786097546953-738826049.png)
 
@@ -83,7 +91,9 @@ Two equal but separate lists, exactly this topic's real-life example, showing is
 
 ### 5.3 A real-world production example
 
-A caching system needs to know whether a returned value is genuinely the exact same cached object being reused, rather than a freshly created equal copy, using is specifically to verify the cache is actually working as intended rather than silently rebuilding the same data repeatedly.
+> **Real-world production example**
+>
+> A caching system needs to know whether a returned value is genuinely the exact same cached object being reused, rather than a freshly created equal copy, using is specifically to verify the cache is actually working as intended rather than silently rebuilding the same data repeatedly.
 
 ---
 

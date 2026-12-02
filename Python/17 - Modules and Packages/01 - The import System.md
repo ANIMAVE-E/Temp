@@ -16,15 +16,21 @@ This topic looks directly at how import genuinely works underneath, how Python a
 
 ### 1.1 A real-life example
 
-A Chennai grocery shop genuinely imports its weighing scale from one supplier and its billing printer from another, combining both on one counter rather than building either from scratch. import math, in a Python program computing distances, genuinely does the same thing, sqrt and pi are brought in from Python's own math module, ready to use immediately without writing that logic yourself.
+> **Real-world example**
+>
+> A Chennai grocery shop genuinely imports its weighing scale from one supplier and its billing printer from another, combining both on one counter rather than building either from scratch. import math, in a Python program computing distances, genuinely does the same thing, sqrt and pi are brought in from Python's own math module, ready to use immediately without writing that logic yourself.
 
 ### 1.2 The business problem
 
-Writing every single function and value inside one giant file, exactly what every program from Module 1 through Module 16 has done so far, genuinely becomes unmanageable once a real project grows past a few hundred lines.
+> **The business problem**
+>
+> Writing every single function and value inside one giant file, exactly what every program from Module 1 through Module 16 has done so far, genuinely becomes unmanageable once a real project grows past a few hundred lines.
 
 ### 1.3 Why this concept is needed
 
-import lets code genuinely live in separate files and be reused across many programs, exactly the Chennai shop combining separately-sourced equipment on one counter, rather than duplicating logic everywhere it is needed.
+> **Why this concept matters**
+>
+> import lets code genuinely live in separate files and be reused across many programs, exactly the Chennai shop combining separately-sourced equipment on one counter, rather than duplicating logic everywhere it is needed.
 
 ---
 
@@ -62,7 +68,9 @@ Python genuinely tracks every already-imported module in sys.modules, importing 
 
 ### 3.1 Step-by-step workflow
 
-Python genuinely checks sys.modules first, has math already been imported anywhere in this run.If not found, Python genuinely searches sys.path, a list of real directories, for math.py.The file is genuinely run exactly once, top to bottom, its names collected.The module is genuinely stored in sys.modules, and made available in your file as math.
+> **Step-by-step workflow, exactly what import math genuinely does**
+>
+> Python genuinely checks sys.modules first, has math already been imported anywhere in this run.If not found, Python genuinely searches sys.path, a list of real directories, for math.py.The file is genuinely run exactly once, top to bottom, its names collected.The module is genuinely stored in sys.modules, and made available in your file as math.
 
 ![import math checks sys.modules first, not found, so it locates and runs math.py once](images/python-the-import-system/1786104724609-499091650.png)
 
@@ -88,7 +96,9 @@ Comparing all three import styles side by side on the exact same math module.
 
 ### 5.3 A real-world production example
 
-A billing script for an Indian retail shop genuinely imports datetime for the invoice date, random for a demo discount code, and its own separately-written pricing module, exactly this topic's Chennai shop combining separately-sourced equipment on one counter.
+> **Real-world production example**
+>
+> A billing script for an Indian retail shop genuinely imports datetime for the invoice date, random for a demo discount code, and its own separately-written pricing module, exactly this topic's Chennai shop combining separately-sourced equipment on one counter.
 
 ---
 

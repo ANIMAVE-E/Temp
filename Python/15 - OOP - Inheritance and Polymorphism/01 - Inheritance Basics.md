@@ -16,15 +16,21 @@ This is exactly the tool for representing genuinely related, specialized types, 
 
 ### 1.1 A real-life example
 
-A developer needed a SavingsAccount, genuinely identical to Module 14's BankAccount in every way, owner, balance, deposit, withdraw, but additionally earning interest. Copying and pasting BankAccount's entire class and adding one new method would have created two genuinely separate, duplicated classes, doubling future maintenance work. Writing class SavingsAccount(BankAccount): instead let SavingsAccount automatically inherit every single thing BankAccount already had, needing only the genuinely new interest logic written once.
+> **Real-world example**
+>
+> A developer needed a SavingsAccount, genuinely identical to Module 14's BankAccount in every way, owner, balance, deposit, withdraw, but additionally earning interest. Copying and pasting BankAccount's entire class and adding one new method would have created two genuinely separate, duplicated classes, doubling future maintenance work. Writing class SavingsAccount(BankAccount): instead let SavingsAccount automatically inherit every single thing BankAccount already had, needing only the genuinely new interest logic written once.
 
 ### 1.2 The business problem
 
-Copying and pasting an existing class to create a genuinely related, slightly different one duplicates code, and any future fix or change to the original now genuinely needs to be repeated in every single copy separately.
+> **The business problem**
+>
+> Copying and pasting an existing class to create a genuinely related, slightly different one duplicates code, and any future fix or change to the original now genuinely needs to be repeated in every single copy separately.
 
 ### 1.3 Why this concept is needed
 
-Inheritance lets a genuinely new class build directly on an existing one, exactly the SavingsAccount extending BankAccount in this topic's real-life example, automatically gaining everything without copying a single line.
+> **Why this concept matters**
+>
+> Inheritance lets a genuinely new class build directly on an existing one, exactly the SavingsAccount extending BankAccount in this topic's real-life example, automatically gaining everything without copying a single line.
 
 ---
 
@@ -57,7 +63,9 @@ The child class can add genuinely new methods or attributes of its own, exactly 
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely new class that is "a kind of" an existing one.Write class ChildClass(ParentClass): to inherit everything automatically.Add genuinely new methods or attributes specific to the child.Create and use child objects exactly like parent objects, with the genuinely new behavior available too.
+> **Step-by-step workflow, creating an inherited class**
+>
+> Identify a genuinely new class that is "a kind of" an existing one.Write class ChildClass(ParentClass): to inherit everything automatically.Add genuinely new methods or attributes specific to the child.Create and use child objects exactly like parent objects, with the genuinely new behavior available too.
 
 ![BankAccount as the parent, SavingsAccount inheriting everything plus its own genuinely new behavior](images/python-inheritance-basics/1786103565211-724699673.png)
 
@@ -83,7 +91,9 @@ The SavingsAccount extending BankAccount example from this topic's real-life exa
 
 ### 5.3 A real-world production example
 
-A content management system defines a base Content class with genuinely shared fields like title and author, and separate Article and VideoPost child classes inheriting from it, each adding its own genuinely specific fields, exactly this topic's inheritance pattern applied to real, everyday web publishing software.
+> **Real-world production example**
+>
+> A content management system defines a base Content class with genuinely shared fields like title and author, and separate Article and VideoPost child classes inheriting from it, each adding its own genuinely specific fields, exactly this topic's inheritance pattern applied to real, everyday web publishing software.
 
 ---
 

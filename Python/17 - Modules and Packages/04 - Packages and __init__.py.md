@@ -16,15 +16,21 @@ This topic covers turning a growing folder of related modules into a genuine pac
 
 ### 1.1 A real-life example
 
-A growing Coimbatore tailoring shop, from an earlier topic, eventually needs genuinely separate sections, one counter for measurements, one for billing, one for customer records, all still operating under one real storefront name. A shop package, containing pricing.py and billing.py inside a shop folder with an __init__.py, genuinely mirrors this, import shop.pricing brings in exactly the pricing counter, kept organized under one real package name.
+> **Real-world example**
+>
+> A growing Coimbatore tailoring shop, from an earlier topic, eventually needs genuinely separate sections, one counter for measurements, one for billing, one for customer records, all still operating under one real storefront name. A shop package, containing pricing.py and billing.py inside a shop folder with an __init__.py, genuinely mirrors this, import shop.pricing brings in exactly the pricing counter, kept organized under one real package name.
 
 ### 1.2 The business problem
 
-A project with many genuinely related modules, exactly pricing.py, billing.py, and customers.py all scattered loosely in one folder, becomes genuinely hard to navigate without any real grouping at all.
+> **The business problem**
+>
+> A project with many genuinely related modules, exactly pricing.py, billing.py, and customers.py all scattered loosely in one folder, becomes genuinely hard to navigate without any real grouping at all.
 
 ### 1.3 Why this concept is needed
 
-A package genuinely groups related modules under one real folder and name, exactly the tailoring shop's separate counters under one storefront, keeping a growing project organized as it scales past a single file.
+> **Why this concept matters**
+>
+> A package genuinely groups related modules under one real folder and name, exactly the tailoring shop's separate counters under one storefront, keeping a growing project organized as it scales past a single file.
 
 ---
 
@@ -58,7 +64,9 @@ A folder inside a package, itself containing its own __init__.py, genuinely beco
 
 ### 3.1 Step-by-step workflow
 
-Create a folder genuinely named shop.Move pricing.py and billing.py inside it.Add an empty __init__.py inside the exact same folder.From outside the folder, import shop.pricing genuinely works.
+> **Step-by-step workflow, turning a folder into the shop package**
+>
+> Create a folder genuinely named shop.Move pricing.py and billing.py inside it.Add an empty __init__.py inside the exact same folder.From outside the folder, import shop.pricing genuinely works.
 
 ![shop folder with pricing.py and billing.py, init dot py sits alongside them, import shop dot pricing genuinely works](images/python-packages-and-init-py/1786105027000-830695369.png)
 
@@ -84,7 +92,9 @@ The shop package, containing pricing.py from an earlier topic and a new billing.
 
 ### 5.3 A real-world production example
 
-A growing e-commerce backend genuinely organizes itself as a store package, containing separate inventory.py, orders.py, and payments.py modules, exactly the tailoring shop's grown-up, multi-counter version of this topic's real-life example.
+> **Real-world production example**
+>
+> A growing e-commerce backend genuinely organizes itself as a store package, containing separate inventory.py, orders.py, and payments.py modules, exactly the tailoring shop's grown-up, multi-counter version of this topic's real-life example.
 
 ---
 

@@ -16,15 +16,21 @@ You briefly saw a preview of this back in Module 6's enumerate and zip topic. Th
 
 ### 1.1 A real-life example
 
-A developer needed to sort a list of products by price, a genuinely simple, one-time sorting rule that did not deserve an entire separate, named function definition just for this one use. Writing sorted(products, key=lambda p: p["price"]) expressed the exact sorting logic directly inline, right where it was genuinely needed, without cluttering the rest of the program with a small function that would only ever be used once.
+> **Real-world example**
+>
+> A developer needed to sort a list of products by price, a genuinely simple, one-time sorting rule that did not deserve an entire separate, named function definition just for this one use. Writing sorted(products, key=lambda p: p["price"]) expressed the exact sorting logic directly inline, right where it was genuinely needed, without cluttering the rest of the program with a small function that would only ever be used once.
 
 ### 1.2 The business problem
 
-Writing a full, named function with def for a genuinely tiny, one-time piece of logic, used only once as an argument to another function, adds real, unnecessary ceremony for something so small.
+> **The business problem**
+>
+> Writing a full, named function with def for a genuinely tiny, one-time piece of logic, used only once as an argument to another function, adds real, unnecessary ceremony for something so small.
 
 ### 1.3 Why this concept is needed
 
-A lambda function lets you write a genuinely small, unnamed function in one line, exactly the sorting key in this topic's real-life example, without the ceremony of a full, separately named def function.
+> **Why this concept matters**
+>
+> A lambda function lets you write a genuinely small, unnamed function in one line, exactly the sorting key in this topic's real-life example, without the ceremony of a full, separately named def function.
 
 ---
 
@@ -57,7 +63,9 @@ A lambda genuinely suits a small, one-time, single-expression need, while a full
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely small, one-time piece of logic needed as an argument to another function.Write lambda, its arguments, a colon, and the single expression to evaluate.Pass it directly where it is needed, like sorted()'s key parameter.Fall back to a full def function if the logic genuinely grows beyond one simple expression.
+> **Step-by-step workflow, writing and using a lambda**
+>
+> Identify a genuinely small, one-time piece of logic needed as an argument to another function.Write lambda, its arguments, a colon, and the single expression to evaluate.Pass it directly where it is needed, like sorted()'s key parameter.Fall back to a full def function if the logic genuinely grows beyond one simple expression.
 
 ![A full def function, named and multi-line, versus a lambda, anonymous, one line, used immediately](images/python-lambda-functions/1786100376495-907595232.png)
 
@@ -83,7 +91,9 @@ The product sorting example from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A dashboard displaying a list of tasks commonly uses a lambda directly inside sorted() to order tasks by their due date, priority, or another single field, exactly this topic's sorting pattern, without ever needing a separately named function just for that one specific sort.
+> **Real-world production example**
+>
+> A dashboard displaying a list of tasks commonly uses a lambda directly inside sorted() to order tasks by their due date, priority, or another single field, exactly this topic's sorting pattern, without ever needing a separately named function just for that one specific sort.
 
 ---
 

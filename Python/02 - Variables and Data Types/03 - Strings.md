@@ -16,15 +16,21 @@ Strings are genuinely one of the most used types in any Python program, from pri
 
 ### 1.1 A real-life example
 
-A developer building a greeting message wanted to combine a fixed message with a customer's name, stored in a separate variable. Writing "Hello, " + customer_name + "!" combined the pieces into one final message instantly, exactly the kind of text-building task strings handle constantly in real applications, from emails to website greetings.
+> **Real-world example**
+>
+> A developer building a greeting message wanted to combine a fixed message with a customer's name, stored in a separate variable. Writing "Hello, " + customer_name + "!" combined the pieces into one final message instantly, exactly the kind of text-building task strings handle constantly in real applications, from emails to website greetings.
 
 ### 1.2 The business problem
 
-Nearly every program needs to work with text in some way, a user's name, a message, a file's contents, and without a proper text type, handling that data would be genuinely awkward.
+> **The business problem**
+>
+> Nearly every program needs to work with text in some way, a user's name, a message, a file's contents, and without a proper text type, handling that data would be genuinely awkward.
 
 ### 1.3 Why this concept is needed
 
-A string lets you store and work with text of any length, from a single character to an entire document, using simple, readable syntax for creating and combining pieces of text.
+> **Why this concept matters**
+>
+> A string lets you store and work with text of any length, from a single character to an entire document, using simple, readable syntax for creating and combining pieces of text.
 
 ---
 
@@ -58,7 +64,9 @@ A string is really a sequence of individual characters, each accessible by its p
 
 ### 3.1 Step-by-step workflow
 
-Wrap your text in matching quotes, single, double, or triple.Store it in a variable if you plan to use it more than once.Combine pieces of text together using the + operator.Use print() to display the final string to the screen.
+> **Step-by-step workflow, creating and combining strings**
+>
+> Wrap your text in matching quotes, single, double, or triple.Store it in a variable if you plan to use it more than once.Combine pieces of text together using the + operator.Use print() to display the final string to the screen.
 
 !["Hello" combined with + into "Hello, World"](images/python-strings/1786096731331-468986965.png)
 
@@ -84,7 +92,9 @@ Combining several string pieces into one message, exactly this topic's real-life
 
 ### 5.3 A real-world production example
 
-Every website you visit that shows your own name, "Welcome back, Priya," is combining a fixed piece of text with a string stored about you, exactly the same concatenation technique this topic teaches, just applied at the scale of a real, live website.
+> **Real-world production example**
+>
+> Every website you visit that shows your own name, "Welcome back, Priya," is combining a fixed piece of text with a string stored about you, exactly the same concatenation technique this topic teaches, just applied at the scale of a real, live website.
 
 ---
 

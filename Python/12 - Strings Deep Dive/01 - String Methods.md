@@ -16,15 +16,21 @@ Text processing is genuinely one of the most common tasks in real programming, c
 
 ### 1.1 A real-life example
 
-A developer processing user-submitted names found genuinely messy data, extra spaces, inconsistent capitalization, "  priya SHARMA  " instead of a clean "Priya Sharma". Chaining .strip().title() cleaned it in one single, genuinely readable line, removing extra whitespace and correctly capitalizing each word, exactly the kind of everyday text cleanup this topic's methods are built for.
+> **Real-world example**
+>
+> A developer processing user-submitted names found genuinely messy data, extra spaces, inconsistent capitalization, "  priya SHARMA  " instead of a clean "Priya Sharma". Chaining .strip().title() cleaned it in one single, genuinely readable line, removing extra whitespace and correctly capitalizing each word, exactly the kind of everyday text cleanup this topic's methods are built for.
 
 ### 1.2 The business problem
 
-Real, user-submitted text is genuinely messy, inconsistent capitalization, extra whitespace, and mixed formatting, and manually cleaning it character by character would be genuinely tedious and error-prone.
+> **The business problem**
+>
+> Real, user-submitted text is genuinely messy, inconsistent capitalization, extra whitespace, and mixed formatting, and manually cleaning it character by character would be genuinely tedious and error-prone.
 
 ### 1.3 Why this concept is needed
 
-String methods give you genuinely reliable, built-in tools for cleaning, searching, and transforming text, exactly the messy name cleanup in this topic's real-life example, without writing manual character-by-character code.
+> **Why this concept matters**
+>
+> String methods give you genuinely reliable, built-in tools for cleaning, searching, and transforming text, exactly the messy name cleanup in this topic's real-life example, without writing manual character-by-character code.
 
 ---
 
@@ -59,7 +65,9 @@ String methods give you genuinely reliable, built-in tools for cleaning, searchi
 
 ### 3.1 Step-by-step workflow
 
-Identify what genuinely needs fixing, extra whitespace, wrong case, or unwanted characters.Chain the appropriate methods together, exactly this topic's .strip().title() example.Use checking methods like .startswith() to validate text before processing it further.Use searching methods like .find() or .count() to locate or measure specific content.
+> **Step-by-step workflow, cleaning and transforming text**
+>
+> Identify what genuinely needs fixing, extra whitespace, wrong case, or unwanted characters.Chain the appropriate methods together, exactly this topic's .strip().title() example.Use checking methods like .startswith() to validate text before processing it further.Use searching methods like .find() or .count() to locate or measure specific content.
 
 ![Cleaning methods like strip and replace, checking methods like startswith and isdigit](images/python-string-methods/1786102240269-105526598.png)
 
@@ -85,7 +93,9 @@ The messy name cleanup from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A form validation system checks whether a submitted username .startswith() a letter and does not .isdigit() entirely, using several chained string methods together to enforce genuinely real, meaningful validation rules before accepting a new user account.
+> **Real-world production example**
+>
+> A form validation system checks whether a submitted username .startswith() a letter and does not .isdigit() entirely, using several chained string methods together to enforce genuinely real, meaningful validation rules before accepting a new user account.
 
 ---
 

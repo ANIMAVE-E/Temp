@@ -16,15 +16,21 @@ Understanding precedence prevents a genuinely common category of bug, where an e
 
 ### 1.1 A real-life example
 
-A developer calculating a final bill wrote total = price + tax * discount_multiplier, expecting Python to add tax to the price first, then apply the discount to that entire sum. Instead, Python calculated tax * discount_multiplier first, because multiplication has higher precedence than addition, silently producing a genuinely wrong bill amount. Adding explicit parentheses, total = (price + tax) * discount_multiplier, fixed the calculation to match the actual intended order.
+> **Real-world example**
+>
+> A developer calculating a final bill wrote total = price + tax * discount_multiplier, expecting Python to add tax to the price first, then apply the discount to that entire sum. Instead, Python calculated tax * discount_multiplier first, because multiplication has higher precedence than addition, silently producing a genuinely wrong bill amount. Adding explicit parentheses, total = (price + tax) * discount_multiplier, fixed the calculation to match the actual intended order.
 
 ### 1.2 The business problem
 
-An expression with several operators can be evaluated in more than one possible order, and without clear rules, or explicit parentheses, the result can genuinely differ from what was actually intended.
+> **The business problem**
+>
+> An expression with several operators can be evaluated in more than one possible order, and without clear rules, or explicit parentheses, the result can genuinely differ from what was actually intended.
 
 ### 1.3 Why this concept is needed
 
-Operator precedence defines exactly which operator Python evaluates first in a complex expression, and knowing these rules, or using parentheses deliberately, avoids the kind of silent calculation error in this topic's billing example.
+> **Why this concept matters**
+>
+> Operator precedence defines exactly which operator Python evaluates first in a complex expression, and knowing these rules, or using parentheses deliberately, avoids the kind of silent calculation error in this topic's billing example.
 
 ---
 
@@ -61,7 +67,9 @@ You are never required to memorize every precedence rule perfectly, adding paren
 
 ### 3.1 Step-by-step workflow
 
-Write out your intended calculation clearly in your mind or on paper.Identify any part that genuinely needs to happen before another part.Wrap that part in parentheses explicitly, exactly this topic's billing fix.Test the expression with real numbers to confirm the actual result matches your intent.
+> **Step-by-step workflow, avoiding precedence mistakes**
+>
+> Write out your intended calculation clearly in your mind or on paper.Identify any part that genuinely needs to happen before another part.Wrap that part in parentheses explicitly, exactly this topic's billing fix.Test the expression with real numbers to confirm the actual result matches your intent.
 
 ![2 plus 3 times 4 without parentheses gives 14, while wrapping 2 plus 3 in parentheses first gives 20](images/python-operator-precedence/1786097656373-275797764.png)
 
@@ -87,7 +95,9 @@ The full billing calculation from this topic's real-life example, fixed with cor
 
 ### 5.3 A real-world production example
 
-A scientific calculation engine computing compound interest relies entirely on correct operator precedence, or explicit parentheses, since a misplaced calculation order in a formula like principal * (1 + rate) ** years could silently produce a genuinely wrong financial projection.
+> **Real-world production example**
+>
+> A scientific calculation engine computing compound interest relies entirely on correct operator precedence, or explicit parentheses, since a misplaced calculation order in a formula like principal * (1 + rate) ** years could silently produce a genuinely wrong financial projection.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers exactly this idea, functions as first-class objects, the genui
 
 ### 1.1 A real-life example
 
-A Coimbatore delivery coordinator genuinely hands a driver a written route plan rather than personally driving every single route themselves, the plan itself is genuinely a real, self-contained thing that can be handed off, swapped out, or reused. def apply_discount(price, discount_func): genuinely does the same thing, discount_func is a real function handed in as a plain argument, apply_discount never needed to know in advance exactly which discount logic it would actually run.
+> **Real-world example**
+>
+> A Coimbatore delivery coordinator genuinely hands a driver a written route plan rather than personally driving every single route themselves, the plan itself is genuinely a real, self-contained thing that can be handed off, swapped out, or reused. def apply_discount(price, discount_func): genuinely does the same thing, discount_func is a real function handed in as a plain argument, apply_discount never needed to know in advance exactly which discount logic it would actually run.
 
 ### 1.2 The business problem
 
-A function genuinely hardcoding exactly one fixed behavior inside itself cannot easily be swapped for a genuinely different real behavior without rewriting the function itself each time.
+> **The business problem**
+>
+> A function genuinely hardcoding exactly one fixed behavior inside itself cannot easily be swapped for a genuinely different real behavior without rewriting the function itself each time.
 
 ### 1.3 Why this concept is needed
 
-Treating a function as a genuinely plain, first-class value, exactly the coordinator handing off a written route plan, lets one function's real behavior be swapped in and out without ever touching the function that uses it.
+> **Why this concept matters**
+>
+> Treating a function as a genuinely plain, first-class value, exactly the coordinator handing off a written route plan, lets one function's real behavior be swapped in and out without ever touching the function that uses it.
 
 ---
 
@@ -58,7 +64,9 @@ Functions can genuinely live inside a real list or dictionary too, exactly like 
 
 ### 3.1 Step-by-step workflow
 
-Define two separate discount functions, festival_discount and clearance_discount.Call apply_discount(500, festival_discount), the function itself is genuinely passed, not called yet.Inside apply_discount, discount_func(price) genuinely calls whichever function was actually passed.Swap in clearance_discount instead, apply_discount itself genuinely never changes at all.
+> **Step-by-step workflow, exactly what passing a function genuinely does**
+>
+> Define two separate discount functions, festival_discount and clearance_discount.Call apply_discount(500, festival_discount), the function itself is genuinely passed, not called yet.Inside apply_discount, discount_func(price) genuinely calls whichever function was actually passed.Swap in clearance_discount instead, apply_discount itself genuinely never changes at all.
 
 ![apply of func and value, func is genuinely just a real passed-in parameter, calling func of value runs whichever function was genuinely passed](images/python-functions-as-first-class-objects/1786105955126-707587578.png)
 
@@ -84,7 +92,9 @@ apply_discount(price, discount_func) genuinely called twice with two different d
 
 ### 5.3 A real-world production example
 
-A Coimbatore delivery coordinator's dispatch script genuinely stores a dictionary of route-planning functions, keyed by real vehicle type, exactly Module 10's dictionaries holding functions as values, picking and calling the correct one at real dispatch time.
+> **Real-world production example**
+>
+> A Coimbatore delivery coordinator's dispatch script genuinely stores a dictionary of route-planning functions, keyed by real vehicle type, exactly Module 10's dictionaries holding functions as values, picking and calling the correct one at real dispatch time.
 
 ---
 

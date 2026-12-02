@@ -16,15 +16,21 @@ This topic covers unittest.mock, Python's own built-in tool for genuinely testin
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely trains a new dispatcher using a real, physical training simulator standing in for an actual delivery vehicle, rather than risking a real, live customer parcel on every single practice run, the simulator genuinely behaves predictably and lets the trainee practice safely and quickly. unittest.mock.patch("requests.get") genuinely does the same thing, standing in for Module 17's real requests.get() during a test, so the test runs fast and predictably without an actual real network call.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely trains a new dispatcher using a real, physical training simulator standing in for an actual delivery vehicle, rather than risking a real, live customer parcel on every single practice run, the simulator genuinely behaves predictably and lets the trainee practice safely and quickly. unittest.mock.patch("requests.get") genuinely does the same thing, standing in for Module 17's real requests.get() during a test, so the test runs fast and predictably without an actual real network call.
 
 ### 1.2 The business problem
 
-A test genuinely calling Module 17's real requests.get() directly would be genuinely slow, unreliable if the real network is down, and could even cost genuine, real money on some paid APIs.
+> **The business problem**
+>
+> A test genuinely calling Module 17's real requests.get() directly would be genuinely slow, unreliable if the real network is down, and could even cost genuine, real money on some paid APIs.
 
 ### 1.3 Why this concept is needed
 
-unittest.mock genuinely stands in for a real, slow, or external dependency during a test, exactly the courier company's training simulator, keeping tests fast, predictable, and safe to run repeatedly.
+> **Why this concept matters**
+>
+> unittest.mock genuinely stands in for a real, slow, or external dependency during a test, exactly the courier company's training simulator, keeping tests fast, predictable, and safe to run repeatedly.
 
 ---
 
@@ -58,7 +64,9 @@ mock_get.assert_called_with(url) genuinely verifies the real, mocked function wa
 
 ### 3.1 Step-by-step workflow
 
-Add @patch("requests.get") directly above a genuine test function.Inside it, mock_get.return_value.json.return_value = {"price": 4500} genuinely sets the fake result.Call the real function being tested, exactly get_price(), it genuinely receives the fake response instead.Assert the real result matches what the fake, controlled response would produce.
+> **Step-by-step workflow, testing code that genuinely calls requests.get()**
+>
+> Add @patch("requests.get") directly above a genuine test function.Inside it, mock_get.return_value.json.return_value = {"price": 4500} genuinely sets the fake result.Call the real function being tested, exactly get_price(), it genuinely receives the fake response instead.Assert the real result matches what the fake, controlled response would produce.
 
 ![patch replaces the real network call, test genuinely controls exactly what it returns, no genuine real network request ever actually happens](images/python-mocking-with-unittest-mock/1786107571448-66509173.png)
 
@@ -84,7 +92,9 @@ A basic Mock() object genuinely created directly, with its return_value set and 
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's dispatch system genuinely mocks its own real vehicle-tracking API during testing, exactly this topic's real-life example, verifying the dispatch logic itself works correctly without depending on the actual, live vehicles or their real network connectivity.
+> **Real-world production example**
+>
+> The Coimbatore courier company's dispatch system genuinely mocks its own real vehicle-tracking API during testing, exactly this topic's real-life example, verifying the dispatch logic itself works correctly without depending on the actual, live vehicles or their real network connectivity.
 
 ---
 

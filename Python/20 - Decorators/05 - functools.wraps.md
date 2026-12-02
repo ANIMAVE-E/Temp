@@ -16,15 +16,21 @@ This topic covers functools.wraps, the genuine, standard fix every real, product
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely issues a real, correctly-named employee ID badge to a substitute driver covering someone's shift, so a badge scanner still correctly identifies exactly who is genuinely driving, rather than showing a generic "substitute" label every single time. @functools.wraps(func), applied directly above wrapper inside a decorator, genuinely does the same thing, process_order.__name__ correctly reads "process_order" again, not "wrapper", after decoration.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely issues a real, correctly-named employee ID badge to a substitute driver covering someone's shift, so a badge scanner still correctly identifies exactly who is genuinely driving, rather than showing a generic "substitute" label every single time. @functools.wraps(func), applied directly above wrapper inside a decorator, genuinely does the same thing, process_order.__name__ correctly reads "process_order" again, not "wrapper", after decoration.
 
 ### 1.2 The business problem
 
-Every decorator written across the previous two topics genuinely replaced the original function with wrapper, silently losing that function's real __name__, docstring, and other genuine metadata in the process.
+> **The business problem**
+>
+> Every decorator written across the previous two topics genuinely replaced the original function with wrapper, silently losing that function's real __name__, docstring, and other genuine metadata in the process.
 
 ### 1.3 Why this concept is needed
 
-functools.wraps genuinely restores a decorated function's real identity, exactly the courier company's correctly-labeled substitute driver badge, keeping debugging tools and documentation genuinely accurate.
+> **Why this concept matters**
+>
+> functools.wraps genuinely restores a decorated function's real identity, exactly the courier company's correctly-labeled substitute driver badge, keeping debugging tools and documentation genuinely accurate.
 
 ---
 
@@ -57,7 +63,9 @@ functools.wraps also genuinely adds a __wrapped__ attribute, letting code reach 
 
 ### 3.1 Step-by-step workflow
 
-import functools at the top of the file.Inside log_calls(func), add @functools.wraps(func) directly above def wrapper(...).wrapper genuinely now carries func's real __name__ and __doc__ automatically.process_order.__name__ genuinely reads "process_order" correctly again, after decoration.
+> **Step-by-step workflow, fixing the previous topic's log_calls**
+>
+> import functools at the top of the file.Inside log_calls(func), add @functools.wraps(func) directly above def wrapper(...).wrapper genuinely now carries func's real __name__ and __doc__ automatically.process_order.__name__ genuinely reads "process_order" correctly again, after decoration.
 
 ![at functools dot wraps of func applied directly above wrapper, wrapper dot __name__ genuinely becomes func dot __name__](images/python-functools-wraps/1786106237619-306300633.png)
 
@@ -83,7 +91,9 @@ The previous topic's @log_calls, printing __name__ before and after adding funct
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's order-processing system genuinely applies functools.wraps to every single one of its decorators, exactly log_calls and retry from earlier topics, keeping every decorated function's real name accurate in production logs and error tracebacks.
+> **Real-world production example**
+>
+> The Coimbatore courier company's order-processing system genuinely applies functools.wraps to every single one of its decorators, exactly log_calls and retry from earlier topics, keeping every decorated function's real name accurate in production logs and error tracebacks.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers map(), the first of three classic functional tools in this mod
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely runs every single bolt of cloth through the exact same dyeing machine, one after another, in a real, uninterrupted sequence, the machine's own behavior genuinely never changes, only which cloth is currently passing through it does. map(dye_cloth, bolts) genuinely represents this exact same idea directly, applying dye_cloth to every item in bolts, exactly a Module 6 for loop, but expressed far more compactly.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely runs every single bolt of cloth through the exact same dyeing machine, one after another, in a real, uninterrupted sequence, the machine's own behavior genuinely never changes, only which cloth is currently passing through it does. map(dye_cloth, bolts) genuinely represents this exact same idea directly, applying dye_cloth to every item in bolts, exactly a Module 6 for loop, but expressed far more compactly.
 
 ### 1.2 The business problem
 
-Writing a full Module 6 for loop just to apply one simple, existing function to every item in a real sequence genuinely feels like unnecessary real ceremony for such a straightforward transformation.
+> **The business problem**
+>
+> Writing a full Module 6 for loop just to apply one simple, existing function to every item in a real sequence genuinely feels like unnecessary real ceremony for such a straightforward transformation.
 
 ### 1.3 Why this concept is needed
 
-map() genuinely applies a function to every item in one real, compact expression, exactly the textile mill's dyeing machine processing every bolt identically, relying directly on Module 20's functions-as-values foundation.
+> **Why this concept matters**
+>
+> map() genuinely applies a function to every item in one real, compact expression, exactly the textile mill's dyeing machine processing every bolt identically, relying directly on Module 20's functions-as-values foundation.
 
 ---
 
@@ -57,7 +63,9 @@ map(function, list_a, list_b) genuinely calls function with one item from each r
 
 ### 3.1 Step-by-step workflow
 
-map(celsius_to_fahrenheit, temps) genuinely creates a lazy map object, computing nothing yet.Wrapping it in list() genuinely triggers computation.celsius_to_fahrenheit is genuinely called once per item in temps, in real order.Each real result is genuinely collected into the final list.
+> **Step-by-step workflow, exactly what map genuinely does**
+>
+> map(celsius_to_fahrenheit, temps) genuinely creates a lazy map object, computing nothing yet.Wrapping it in list() genuinely triggers computation.celsius_to_fahrenheit is genuinely called once per item in temps, in real order.Each real result is genuinely collected into the final list.
 
 ![map of celsius to fahrenheit temps, genuinely each value transformed one at a time, list of it materializes the real results](images/python-map-function/1786106397873-12659.png)
 
@@ -83,7 +91,9 @@ map() genuinely used with a Module 20 lambda instead of a named function, for a 
 
 ### 5.3 A real-world production example
 
-A Coimbatore textile mill's inventory script genuinely uses map() to convert every real bolt length from meters to yards in one compact real expression, exactly this topic's dyeing-machine idea, applied to a genuinely real unit-conversion task.
+> **Real-world production example**
+>
+> A Coimbatore textile mill's inventory script genuinely uses map() to convert every real bolt length from meters to yards in one compact real expression, exactly this topic's dyeing-machine idea, applied to a genuinely real unit-conversion task.
 
 ---
 

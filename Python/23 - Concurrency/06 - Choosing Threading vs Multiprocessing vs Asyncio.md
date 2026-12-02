@@ -16,15 +16,21 @@ This final topic in Module 23 brings all three approaches together directly, giv
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely uses three real, distinct staffing approaches for three genuinely different kinds of work, several phone staff answering calls simultaneously, exactly the first topic's threading, a genuinely separate sorting facility for heavy, physical package processing, exactly multiprocessing, and one receptionist efficiently juggling several waiting conversations, exactly the fourth topic's asyncio. Using the wrong real approach for the wrong job, exactly a sorting facility for phone calls, would genuinely waste resources or fail outright.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely uses three real, distinct staffing approaches for three genuinely different kinds of work, several phone staff answering calls simultaneously, exactly the first topic's threading, a genuinely separate sorting facility for heavy, physical package processing, exactly multiprocessing, and one receptionist efficiently juggling several waiting conversations, exactly the fourth topic's asyncio. Using the wrong real approach for the wrong job, exactly a sorting facility for phone calls, would genuinely waste resources or fail outright.
 
 ### 1.2 The business problem
 
-Having genuinely learned three distinct concurrency tools across this module, without a real, clear framework for choosing between them, genuinely risks picking the wrong one for a given real task.
+> **The business problem**
+>
+> Having genuinely learned three distinct concurrency tools across this module, without a real, clear framework for choosing between them, genuinely risks picking the wrong one for a given real task.
 
 ### 1.3 Why this concept is needed
 
-A genuinely clear, practical framework for choosing between threading, multiprocessing, and asyncio, exactly the courier company's three distinct staffing approaches, matters more than simply knowing all three exist.
+> **Why this concept matters**
+>
+> A genuinely clear, practical framework for choosing between threading, multiprocessing, and asyncio, exactly the courier company's three distinct staffing approaches, matters more than simply knowing all three exist.
 
 ---
 
@@ -58,7 +64,9 @@ Waiting on many things at once, exactly hundreds of real requests, favors asynci
 
 ### 3.1 Step-by-step workflow
 
-Ask genuinely first, is this task waiting-bound or CPU-heavy?If genuinely CPU-heavy, choose the third topic's multiprocessing, no other choice among the three genuinely helps.If genuinely waiting-bound with only a few tasks, choose the first topic's threading.If genuinely waiting-bound with many tasks, choose the fourth topic's asyncio for its real, better scaling.
+> **Step-by-step workflow, choosing correctly for a genuine real task**
+>
+> Ask genuinely first, is this task waiting-bound or CPU-heavy?If genuinely CPU-heavy, choose the third topic's multiprocessing, no other choice among the three genuinely helps.If genuinely waiting-bound with only a few tasks, choose the first topic's threading.If genuinely waiting-bound with many tasks, choose the fourth topic's asyncio for its real, better scaling.
 
 ![what kind of work is it, waiting bound genuinely favors threading or asyncio, CPU heavy genuinely favors multiprocessing instead](images/python-choosing-threading-vs-multiprocessing-vs-asyncio/1786107292367-739444349.png)
 
@@ -84,7 +92,9 @@ A genuinely CPU-heavy prime-checking task deliberately attempted with threading 
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company genuinely runs all three of this module's tools together in one real system, asyncio for its live customer chat, threading for a handful of background status pollers, and multiprocessing for its heavy, real route-optimization engine, exactly this topic's core framework applied to one, complete, real business.
+> **Real-world production example**
+>
+> The Coimbatore courier company genuinely runs all three of this module's tools together in one real system, asyncio for its live customer chat, threading for a handful of background status pollers, and multiprocessing for its heavy, real route-optimization engine, exactly this topic's core framework applied to one, complete, real business.
 
 ---
 

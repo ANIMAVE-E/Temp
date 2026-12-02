@@ -16,15 +16,21 @@ A Chennai electrician's multimeter has both a genuine standalone testing mode an
 
 ### 1.1 A real-life example
 
-A Chennai electrician's multimeter genuinely runs a quick self-test when switched on standalone, but skips that self-test entirely when wired directly into a larger circuit for a real measurement. pricing.py, from the previous topic, can genuinely do the same, running its own demo prints only when executed directly, staying silent when billing.py imports it.
+> **Real-world example**
+>
+> A Chennai electrician's multimeter genuinely runs a quick self-test when switched on standalone, but skips that self-test entirely when wired directly into a larger circuit for a real measurement. pricing.py, from the previous topic, can genuinely do the same, running its own demo prints only when executed directly, staying silent when billing.py imports it.
 
 ### 1.2 The business problem
 
-Code sitting at the top level of a module, exactly pricing.py from the previous topic, genuinely runs immediately the moment that file is imported, even test or demo code never meant to run inside billing.py at all.
+> **The business problem**
+>
+> Code sitting at the top level of a module, exactly pricing.py from the previous topic, genuinely runs immediately the moment that file is imported, even test or demo code never meant to run inside billing.py at all.
 
 ### 1.3 Why this concept is needed
 
-if __name__ == "__main__": genuinely lets one file behave two different ways, exactly the multimeter's standalone versus wired-in modes, based on whether it was run directly or genuinely imported elsewhere.
+> **Why this concept matters**
+>
+> if __name__ == "__main__": genuinely lets one file behave two different ways, exactly the multimeter's standalone versus wired-in modes, based on whether it was run directly or genuinely imported elsewhere.
 
 ---
 
@@ -57,7 +63,9 @@ if __name__ == "__main__": wraps code meant to genuinely run only when the file 
 
 ### 3.1 Step-by-step workflow
 
-Write pricing.py's genuine functions exactly as in the previous topic.Add if __name__ == "__main__": at the very bottom.Indent genuine demo or test code underneath that guard.Running python pricing.py directly executes the demo, billing.py importing it stays silent.
+> **Step-by-step workflow, adding a main guard to pricing.py**
+>
+> Write pricing.py's genuine functions exactly as in the previous topic.Add if __name__ == "__main__": at the very bottom.Indent genuine demo or test code underneath that guard.Running python pricing.py directly executes the demo, billing.py importing it stays silent.
 
 ![python pricing.py sets name to main string, demo code inside the guard runs](images/python-name-main/1786104968963-844407435.png)
 
@@ -83,7 +91,9 @@ pricing.py from the previous topic, now with a demo block guarded by if __name__
 
 ### 5.3 A real-world production example
 
-A validators.py module, from the previous topic's hands-on project, genuinely includes a handful of quick self-test calls under its own main guard, letting a developer run python validators.py directly to sanity-check it, without those test calls ever running inside check_order.py.
+> **Real-world production example**
+>
+> A validators.py module, from the previous topic's hands-on project, genuinely includes a handful of quick self-test calls under its own main guard, letting a developer run python validators.py directly to sanity-check it, without those test calls ever running inside check_order.py.
 
 ---
 

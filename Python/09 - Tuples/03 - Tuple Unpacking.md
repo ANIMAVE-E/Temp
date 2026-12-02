@@ -16,15 +16,21 @@ This is genuinely one of Python's most elegant features, and it appears constant
 
 ### 1.1 A real-life example
 
-A developer had a function returning both a status code and a message together as a tuple, and had been accessing them with result[0] and result[1], code that genuinely did not explain what each position actually meant. Rewriting it as status_code, message = get_api_response() unpacked both values directly into clearly named variables in one line, making the code immediately self-explanatory.
+> **Real-world example**
+>
+> A developer had a function returning both a status code and a message together as a tuple, and had been accessing them with result[0] and result[1], code that genuinely did not explain what each position actually meant. Rewriting it as status_code, message = get_api_response() unpacked both values directly into clearly named variables in one line, making the code immediately self-explanatory.
 
 ### 1.2 The business problem
 
-Accessing a tuple's items purely by position, result[0] and result[1], genuinely tells a reader nothing about what each value actually represents, hurting readability for no real reason.
+> **The business problem**
+>
+> Accessing a tuple's items purely by position, result[0] and result[1], genuinely tells a reader nothing about what each value actually represents, hurting readability for no real reason.
 
 ### 1.3 Why this concept is needed
 
-Tuple unpacking lets you assign each item directly to a clearly named variable in one line, exactly the status code and message fix in this topic's real-life example, instead of relying on unclear positional indexing.
+> **Why this concept matters**
+>
+> Tuple unpacking lets you assign each item directly to a clearly named variable in one line, exactly the status code and message fix in this topic's real-life example, instead of relying on unclear positional indexing.
 
 ---
 
@@ -58,7 +64,9 @@ Writing first, *rest = my_tuple captures the first item in first and every remai
 
 ### 3.1 Step-by-step workflow
 
-Identify a tuple whose individual items genuinely deserve their own clear names.Write comma-separated variable names on the left of an equals sign.Place the tuple on the right, Python assigns each item directly to its matching variable.Use * to capture a genuinely flexible remainder if the exact count varies.
+> **Step-by-step workflow, unpacking a tuple**
+>
+> Identify a tuple whose individual items genuinely deserve their own clear names.Write comma-separated variable names on the left of an equals sign.Place the tuple on the right, Python assigns each item directly to its matching variable.Use * to capture a genuinely flexible remainder if the exact count varies.
 
 ![a and b swapped with b, a in one line, no temporary variable needed](images/python-tuple-unpacking/1786101129562-224640853.png)
 
@@ -84,7 +92,9 @@ The API status code and message fix from this topic's real-life example, worked 
 
 ### 5.3 A real-world production example
 
-A function calculating both a minimum and maximum value from a dataset commonly returns them together as a tuple, and calling code unpacks them directly, minimum, maximum = find_range(data), immediately clear about what each returned value genuinely represents.
+> **Real-world production example**
+>
+> A function calculating both a minimum and maximum value from a dataset commonly returns them together as a tuple, and calling code unpacks them directly, minimum, maximum = find_range(data), immediately clear about what each returned value genuinely represents.
 
 ---
 

@@ -16,15 +16,21 @@ This final topic of the entire course covers packaging a Python project with pyp
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely does not simply weave cloth and leave it in a pile, it properly packages every finished bolt, labeled with fabric type, length, and care instructions, boxed and ready to ship, so any real customer anywhere can genuinely receive and correctly use it. pyproject.toml genuinely does the exact same thing for a Python project, describing its name, version, and real dependencies clearly enough that pip install your_package genuinely works correctly for anyone, anywhere, exactly like Module 17's requests.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely does not simply weave cloth and leave it in a pile, it properly packages every finished bolt, labeled with fabric type, length, and care instructions, boxed and ready to ship, so any real customer anywhere can genuinely receive and correctly use it. pyproject.toml genuinely does the exact same thing for a Python project, describing its name, version, and real dependencies clearly enough that pip install your_package genuinely works correctly for anyone, anywhere, exactly like Module 17's requests.
 
 ### 1.2 The business problem
 
-Every single project built across this entire course genuinely lived as loose, real files in one folder, genuinely fine for learning, but not yet something another developer could genuinely pip install and reuse cleanly.
+> **The business problem**
+>
+> Every single project built across this entire course genuinely lived as loose, real files in one folder, genuinely fine for learning, but not yet something another developer could genuinely pip install and reuse cleanly.
 
 ### 1.3 Why this concept is needed
 
-pyproject.toml genuinely turns a folder of real Python files into an installable package, exactly the textile mill's properly labeled, boxed bolt of cloth, ready for any real developer to pip install and use.
+> **Why this concept matters**
+>
+> pyproject.toml genuinely turns a folder of real Python files into an installable package, exactly the textile mill's properly labeled, boxed bolt of cloth, ready for any real developer to pip install and use.
 
 ---
 
@@ -58,7 +64,9 @@ The project still genuinely needs Module 17's __init__.py-based package folder s
 
 ### 3.1 Step-by-step workflow
 
-Organize code as a genuine Module 17 package, exactly textile_tools/__init__.py.Write pyproject.toml at the project root, genuinely naming it and listing dependencies.Run pip install . from that same real folder.import textile_tools genuinely works from anywhere else on that same real machine afterward.
+> **Step-by-step workflow, packaging the textile mill's own tools**
+>
+> Organize code as a genuine Module 17 package, exactly textile_tools/__init__.py.Write pyproject.toml at the project root, genuinely naming it and listing dependencies.Run pip install . from that same real folder.import textile_tools genuinely works from anywhere else on that same real machine afterward.
 
 ![pip install your own project, pyproject.toml genuinely tells pip how to build it, import your_package genuinely works anywhere afterward](images/python-packaging-a-project-pyproject-toml/1786108020732-136857361.png)
 
@@ -84,7 +92,9 @@ pyproject.toml genuinely extended with real dependencies, exactly requests and p
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill genuinely packages its own internal pricing.py and billing.py modules, from Module 17's earlier topics, into a real, installable textile_tools package, exactly this topic's core idea, letting every internal team pip install it consistently.
+> **Real-world production example**
+>
+> The Coimbatore textile mill genuinely packages its own internal pricing.py and billing.py modules, from Module 17's earlier topics, into a real, installable textile_tools package, exactly this topic's core idea, letting every internal team pip install it consistently.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers multiprocessing, the genuine, real solution for CPU-heavy work
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely solves its single-stamp bottleneck from the previous topic by opening a genuinely separate branch office entirely, with its own real staff and its own real approval stamp, rather than every worker fighting over one shared resource. multiprocessing.Process(target=heavy_calculation) genuinely creates that same real effect, each process is genuinely its own separate Python interpreter with its own GIL, allowing true, simultaneous computation across genuinely multiple real processor cores.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely solves its single-stamp bottleneck from the previous topic by opening a genuinely separate branch office entirely, with its own real staff and its own real approval stamp, rather than every worker fighting over one shared resource. multiprocessing.Process(target=heavy_calculation) genuinely creates that same real effect, each process is genuinely its own separate Python interpreter with its own GIL, allowing true, simultaneous computation across genuinely multiple real processor cores.
 
 ### 1.2 The business problem
 
-The previous topic's GIL genuinely means threading cannot speed up CPU-heavy work, exactly a real, heavy calculation, no matter how many threads a program creates.
+> **The business problem**
+>
+> The previous topic's GIL genuinely means threading cannot speed up CPU-heavy work, exactly a real, heavy calculation, no matter how many threads a program creates.
 
 ### 1.3 Why this concept is needed
 
-multiprocessing genuinely gives each task its own separate real process and its own GIL, exactly the textile mill's separate branch office, achieving true, simultaneous computation the previous topic's threading genuinely could not.
+> **Why this concept matters**
+>
+> multiprocessing genuinely gives each task its own separate real process and its own GIL, exactly the textile mill's separate branch office, achieving true, simultaneous computation the previous topic's threading genuinely could not.
 
 ---
 
@@ -58,7 +64,9 @@ Unlike the previous topic's threads, separate processes genuinely cannot directl
 
 ### 3.1 Step-by-step workflow
 
-multiprocessing.Pool(processes=4) genuinely creates 4 separate real worker processes.pool.map(heavy_calculation, items) genuinely distributes items across all 4 workers.Each worker genuinely computes its own real share simultaneously, on a genuinely separate processor core.Results are genuinely collected back together once every real worker has finished.
+> **Step-by-step workflow, the textile mill's separate branch offices**
+>
+> multiprocessing.Pool(processes=4) genuinely creates 4 separate real worker processes.pool.map(heavy_calculation, items) genuinely distributes items across all 4 workers.Each worker genuinely computes its own real share simultaneously, on a genuinely separate processor core.Results are genuinely collected back together once every real worker has finished.
 
 ![Pool of 4 genuine workers, each process genuinely runs its own real Python interpreter, true simultaneous computation no shared GIL at all](images/python-the-multiprocessing-module/1786107116204-132624046.png)
 
@@ -84,7 +92,9 @@ multiprocessing.Pool.map() genuinely used to process several genuinely heavy cal
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's route-optimization script from the previous topic, genuinely CPU-heavy computation, is rewritten here with multiprocessing.Pool, achieving a genuine, real speedup across multiple real processor cores, exactly this topic's solution to that earlier, unresolved limitation.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's route-optimization script from the previous topic, genuinely CPU-heavy computation, is rewritten here with multiprocessing.Pool, achieving a genuine, real speedup across multiple real processor cores, exactly this topic's solution to that earlier, unresolved limitation.
 
 ---
 

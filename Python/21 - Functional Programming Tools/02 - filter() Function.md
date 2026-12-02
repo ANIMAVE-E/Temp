@@ -16,15 +16,21 @@ This topic covers filter(), the genuine sibling of the previous topic's map(), s
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's quality inspector genuinely checks every single bolt of cloth passing by, keeping only the ones that genuinely pass inspection and rejecting the rest entirely, never transforming the cloth itself, purely deciding keep or reject. filter(passes_inspection, bolts) genuinely does the exact same thing, passes_inspection is genuinely called once per bolt, and only the ones where it returns True genuinely survive into the real result.
+> **Real-world example**
+>
+> A Coimbatore textile mill's quality inspector genuinely checks every single bolt of cloth passing by, keeping only the ones that genuinely pass inspection and rejecting the rest entirely, never transforming the cloth itself, purely deciding keep or reject. filter(passes_inspection, bolts) genuinely does the exact same thing, passes_inspection is genuinely called once per bolt, and only the ones where it returns True genuinely survive into the real result.
 
 ### 1.2 The business problem
 
-Writing a full Module 6 for loop with an explicit if check and a genuine append() call just to select certain items from a real sequence feels like unnecessary ceremony for such a straightforward decision.
+> **The business problem**
+>
+> Writing a full Module 6 for loop with an explicit if check and a genuine append() call just to select certain items from a real sequence feels like unnecessary ceremony for such a straightforward decision.
 
 ### 1.3 Why this concept is needed
 
-filter() genuinely selects items matching a real condition in one compact expression, exactly the textile mill inspector's pass-or-reject decision, relying on the exact same Module 20 functions-as-values foundation as the previous topic.
+> **Why this concept matters**
+>
+> filter() genuinely selects items matching a real condition in one compact expression, exactly the textile mill inspector's pass-or-reject decision, relying on the exact same Module 20 functions-as-values foundation as the previous topic.
 
 ---
 
@@ -57,7 +63,9 @@ filter(None, items) genuinely keeps only the items that are already truthy on th
 
 ### 3.1 Step-by-step workflow
 
-filter(passes_inspection, bolts) genuinely creates a lazy filter object, computing nothing yet.Wrapping it in list() genuinely triggers testing.passes_inspection is genuinely called once per item, in real order.Only items where it genuinely returned True are collected into the final result.
+> **Step-by-step workflow, exactly what filter genuinely does**
+>
+> filter(passes_inspection, bolts) genuinely creates a lazy filter object, computing nothing yet.Wrapping it in list() genuinely triggers testing.passes_inspection is genuinely called once per item, in real order.Only items where it genuinely returned True are collected into the final result.
 
 ![filter of is heavy bolt bolts, each bolt genuinely tested one at a time, only genuinely True ones survive into the result](images/python-filter-function/1786106457190-14672047.png)
 
@@ -83,7 +91,9 @@ filter() and the previous topic's map() genuinely chained together, selecting fi
 
 ### 5.3 A real-world production example
 
-A Coimbatore textile mill's inventory script genuinely uses filter() to select only bolts below a real minimum stock threshold, exactly this topic's quality inspector idea, flagging them for a fresh, real reorder.
+> **Real-world production example**
+>
+> A Coimbatore textile mill's inventory script genuinely uses filter() to select only bolts below a real minimum stock threshold, exactly this topic's quality inspector idea, flagging them for a fresh, real reorder.
 
 ---
 

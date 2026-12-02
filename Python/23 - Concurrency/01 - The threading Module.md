@@ -16,15 +16,21 @@ This topic covers the threading module, the first of three genuinely distinct ap
 
 ### 1.1 A real-life example
 
-A Coimbatore courier office genuinely has three separate staff members answering three separate customer phone calls simultaneously, rather than one single staff member finishing an entire call before even picking up the next real one, dramatically speeding up how many customers genuinely get served. threading.Thread(target=answer_call) genuinely creates that same effect in code, several real tasks running concurrently rather than one strictly after another.
+> **Real-world example**
+>
+> A Coimbatore courier office genuinely has three separate staff members answering three separate customer phone calls simultaneously, rather than one single staff member finishing an entire call before even picking up the next real one, dramatically speeding up how many customers genuinely get served. threading.Thread(target=answer_call) genuinely creates that same effect in code, several real tasks running concurrently rather than one strictly after another.
 
 ### 1.2 The business problem
 
-Every program across this entire course genuinely ran strictly one thing at a time, a genuinely slow operation, like waiting on a real network response, blocks everything else from happening until it finishes.
+> **The business problem**
+>
+> Every program across this entire course genuinely ran strictly one thing at a time, a genuinely slow operation, like waiting on a real network response, blocks everything else from happening until it finishes.
 
 ### 1.3 Why this concept is needed
 
-threading genuinely lets a program run several tasks that appear to happen at once, exactly the courier office's three staff members answering calls simultaneously, especially useful while genuinely waiting on something slow.
+> **Why this concept matters**
+>
+> threading genuinely lets a program run several tasks that appear to happen at once, exactly the courier office's three staff members answering calls simultaneously, especially useful while genuinely waiting on something slow.
 
 ---
 
@@ -58,7 +64,9 @@ Every thread in a program genuinely shares the exact same variables and objects,
 
 ### 3.1 Step-by-step workflow
 
-Create three separate threading.Thread objects, one per genuine phone call.Call .start() on all three, they genuinely begin running concurrently.The main program continues immediately, not waiting for any one to finish first.Call .join() on each, genuinely waiting until every call has actually completed.
+> **Step-by-step workflow, the courier office's three staff members**
+>
+> Create three separate threading.Thread objects, one per genuine phone call.Call .start() on all three, they genuinely begin running concurrently.The main program continues immediately, not waiting for any one to finish first.Call .join() on each, genuinely waiting until every call has actually completed.
 
 ![start three download threads, all three genuinely begin waiting together, join waits for genuinely every one to finish](images/python-the-threading-module/1786106999554-429932068.png)
 
@@ -84,7 +92,9 @@ Several threads genuinely simulating downloads with time.sleep(), timed against 
 
 ### 5.3 A real-world production example
 
-A Coimbatore courier company's tracking dashboard genuinely uses threading to check delivery status from several real vehicles at once, exactly this topic's courier office example, rather than checking each one strictly, slowly, one after another.
+> **Real-world production example**
+>
+> A Coimbatore courier company's tracking dashboard genuinely uses threading to check delivery status from several real vehicles at once, exactly this topic's courier office example, rather than checking each one strictly, slowly, one after another.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers type hints, the first topic of this course's final module, add
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely writes an expected weight range directly on every parcel intake form, "expected: 1 to 50kg", a genuinely helpful, real guide for the staff member filling it in, even though nothing physically stops someone from writing a wildly different, invalid real number there instead. def calculate_tax(amount: float) -> float: genuinely does the same thing, documenting that amount is expected to genuinely be a float, and the real result will genuinely be one too, purely as guidance.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely writes an expected weight range directly on every parcel intake form, "expected: 1 to 50kg", a genuinely helpful, real guide for the staff member filling it in, even though nothing physically stops someone from writing a wildly different, invalid real number there instead. def calculate_tax(amount: float) -> float: genuinely does the same thing, documenting that amount is expected to genuinely be a float, and the real result will genuinely be one too, purely as guidance.
 
 ### 1.2 The business problem
 
-Every function written across this entire course so far genuinely left its real, expected argument and return types unstated, forcing a reader to genuinely guess or trace through the actual code to understand them.
+> **The business problem**
+>
+> Every function written across this entire course so far genuinely left its real, expected argument and return types unstated, forcing a reader to genuinely guess or trace through the actual code to understand them.
 
 ### 1.3 Why this concept is needed
 
-Type hints genuinely document a function's expected types directly in its own signature, exactly the courier company's weight range guide, making real intent immediately clear without changing Module 2's dynamic typing at all.
+> **Why this concept matters**
+>
+> Type hints genuinely document a function's expected types directly in its own signature, exactly the courier company's weight range guide, making real intent immediately clear without changing Module 2's dynamic typing at all.
 
 ---
 
@@ -59,7 +65,9 @@ Optional[str] genuinely means the real value could be a string or Module 2's Non
 
 ### 3.1 Step-by-step workflow
 
-Write def calculate_tax(amount: float) -> float:, genuinely documenting the expected types.Python itself genuinely runs the function completely normally, hints are never checked at runtime at all.An IDE or a real tool like mypy genuinely reads the hints and flags a mismatch before the code even runs.A reader genuinely understands the real, intended types immediately, without tracing through the actual logic.
+> **Step-by-step workflow, exactly what a type hint genuinely does**
+>
+> Write def calculate_tax(amount: float) -> float:, genuinely documenting the expected types.Python itself genuinely runs the function completely normally, hints are never checked at runtime at all.An IDE or a real tool like mypy genuinely reads the hints and flags a mismatch before the code even runs.A reader genuinely understands the real, intended types immediately, without tracing through the actual logic.
 
 ![a tool like an IDE reads the hints, flags a genuine mismatch before the code even runs, Python itself genuinely still runs regardless](images/python-type-hints-and-the-typing-module/1786107713123-103268888.png)
 
@@ -85,7 +93,9 @@ List[dict] and Optional[str] genuinely used together on a function processing re
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's dispatch function genuinely gains type hints directly, def dispatch_parcel(parcel_id: str, weight_kg: float, destination: Optional[str] = None) -> str:, exactly this topic's real-life example, making its real, intended usage immediately clear to any developer reading it.
+> **Real-world production example**
+>
+> The Coimbatore courier company's dispatch function genuinely gains type hints directly, def dispatch_parcel(parcel_id: str, weight_kg: float, destination: Optional[str] = None) -> str:, exactly this topic's real-life example, making its real, intended usage immediately clear to any developer reading it.
 
 ---
 

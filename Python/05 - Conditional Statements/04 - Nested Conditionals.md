@@ -16,15 +16,21 @@ You actually previewed this briefly back in Module 1's indentation topic. This t
 
 ### 1.1 A real-life example
 
-A movie ticket booking system first needed to check if a customer was old enough to watch a specific film rated for mature audiences, and only if they were old enough, needed to then check whether they had a valid payment method. The second check, about payment, genuinely only makes sense once the first check, about age, has already passed, exactly the layered structure a nested if statement naturally expresses.
+> **Real-world example**
+>
+> A movie ticket booking system first needed to check if a customer was old enough to watch a specific film rated for mature audiences, and only if they were old enough, needed to then check whether they had a valid payment method. The second check, about payment, genuinely only makes sense once the first check, about age, has already passed, exactly the layered structure a nested if statement naturally expresses.
 
 ### 1.2 The business problem
 
-Some decisions genuinely only make sense after an earlier, different decision has already been confirmed, and checking both as one single, combined condition can hide that natural dependency and produce confusing logic.
+> **The business problem**
+>
+> Some decisions genuinely only make sense after an earlier, different decision has already been confirmed, and checking both as one single, combined condition can hide that natural dependency and produce confusing logic.
 
 ### 1.3 Why this concept is needed
 
-Nested conditionals let you place a more specific decision genuinely inside a broader one, exactly the age-then-payment check in this topic's movie booking example, reflecting a real dependency between the two checks.
+> **Why this concept matters**
+>
+> Nested conditionals let you place a more specific decision genuinely inside a broader one, exactly the age-then-payment check in this topic's movie booking example, reflecting a real dependency between the two checks.
 
 ---
 
@@ -57,7 +63,9 @@ Some nested conditionals, especially simple ones, can be flattened into a single
 
 ### 3.1 Step-by-step workflow
 
-Write the outer if statement checking the first, broader condition.Indent one further level, and write the inner if statement inside it.The inner condition is only checked at all if the outer one was true.Consider whether and could flatten this into one simpler condition instead.
+> **Step-by-step workflow, writing a nested conditional**
+>
+> Write the outer if statement checking the first, broader condition.Indent one further level, and write the inner if statement inside it.The inner condition is only checked at all if the outer one was true.Consider whether and could flatten this into one simpler condition instead.
 
 ![The outer condition true, entering the outer block, the inner condition checked, a more specific decision made](images/python-nested-conditionals/1786098183840-674347172.png)
 
@@ -83,7 +91,9 @@ The movie ticket booking example from this topic's real-life example, with both 
 
 ### 5.3 A real-world production example
 
-A loan approval system first checks whether an applicant meets a basic minimum credit score, and only for applicants who pass that first check, proceeds to a more detailed nested evaluation of their income and existing debt, exactly this topic's layered structure, avoiding wasted work evaluating applicants who would never qualify at all.
+> **Real-world production example**
+>
+> A loan approval system first checks whether an applicant meets a basic minimum credit score, and only for applicants who pass that first check, proceeds to a more detailed nested evaluation of their income and existing debt, exactly this topic's layered structure, avoiding wasted work evaluating applicants who would never qualify at all.
 
 ---
 

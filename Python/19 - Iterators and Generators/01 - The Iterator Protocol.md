@@ -16,15 +16,21 @@ This topic looks directly underneath for, at exactly how iter() and next() genui
 
 ### 1.1 A real-life example
 
-A Coimbatore bus conductor genuinely checks one ticket at a time, moving to the next passenger only after finishing the current one, and genuinely knows to stop the instant no passenger remains. for line in file:, from Module 18, genuinely works the same way, next(file) fetches one real line, and Python genuinely knows to stop the moment StopIteration is raised, exactly the conductor reaching the last passenger.
+> **Real-world example**
+>
+> A Coimbatore bus conductor genuinely checks one ticket at a time, moving to the next passenger only after finishing the current one, and genuinely knows to stop the instant no passenger remains. for line in file:, from Module 18, genuinely works the same way, next(file) fetches one real line, and Python genuinely knows to stop the moment StopIteration is raised, exactly the conductor reaching the last passenger.
 
 ### 1.2 The business problem
 
-Every for loop since Module 6 genuinely needed some real, consistent way to fetch one item at a time and know exactly when to stop, without that logic being rewritten separately for lists, dictionaries, and files each time.
+> **The business problem**
+>
+> Every for loop since Module 6 genuinely needed some real, consistent way to fetch one item at a time and know exactly when to stop, without that logic being rewritten separately for lists, dictionaries, and files each time.
 
 ### 1.3 Why this concept is needed
 
-The iterator protocol genuinely gives every for loop one single, consistent real mechanism, iter() and next(), exactly the bus conductor's one-at-a-time ticket checking, working identically across lists, files, and any genuinely custom object too.
+> **Why this concept matters**
+>
+> The iterator protocol genuinely gives every for loop one single, consistent real mechanism, iter() and next(), exactly the bus conductor's one-at-a-time ticket checking, working identically across lists, files, and any genuinely custom object too.
 
 ---
 
@@ -58,7 +64,9 @@ iter(obj) genuinely calls obj.__iter__(), next(it) genuinely calls it.__next__()
 
 ### 3.1 Step-by-step workflow
 
-for item in [10, 20, 30]: genuinely calls iter() on the list first.Python genuinely calls next() on that iterator repeatedly.Each call genuinely returns the next item, 10, then 20, then 30.The next call after 30 genuinely raises StopIteration, and for exits the loop cleanly.
+> **Step-by-step workflow, exactly what for genuinely does underneath**
+>
+> for item in [10, 20, 30]: genuinely calls iter() on the list first.Python genuinely calls next() on that iterator repeatedly.Each call genuinely returns the next item, 10, then 20, then 30.The next call after 30 genuinely raises StopIteration, and for exits the loop cleanly.
 
 ![for line in file, Python genuinely calls iter then next repeatedly, StopIteration genuinely ends the loop cleanly](images/python-the-iterator-protocol/1786105650975-10507782.png)
 
@@ -84,7 +92,9 @@ A genuinely custom class implementing __iter__ and __next__, making it usable di
 
 ### 5.3 A real-world production example
 
-A Coimbatore bus company's TicketChecker class genuinely implements __iter__ and __next__, letting for passenger in checker: work directly on a real, custom object, exactly this topic's core mechanism applied to the conductor's own real-life example.
+> **Real-world production example**
+>
+> A Coimbatore bus company's TicketChecker class genuinely implements __iter__ and __next__, letting for passenger in checker: work directly on a real, custom object, exactly this topic's core mechanism applied to the conductor's own real-life example.
 
 ---
 

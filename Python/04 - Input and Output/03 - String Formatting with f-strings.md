@@ -16,15 +16,21 @@ f-strings are used constantly throughout professional Python code today, and onc
 
 ### 1.1 A real-life example
 
-A developer building an order confirmation message had a genuinely long chain, "Hello, " + name + "! Your order of " + str(quantity) + " " + item + " costs Rs. " + str(price) + ".", full of + signs and str() casts that made the actual message hard to read at a glance. Rewriting it as an f-string, f"Hello, {name}! Your order of {quantity} {item} costs Rs. {price}.", made the intended final message immediately obvious just by reading it.
+> **Real-world example**
+>
+> A developer building an order confirmation message had a genuinely long chain, "Hello, " + name + "! Your order of " + str(quantity) + " " + item + " costs Rs. " + str(price) + ".", full of + signs and str() casts that made the actual message hard to read at a glance. Rewriting it as an f-string, f"Hello, {name}! Your order of {quantity} {item} costs Rs. {price}.", made the intended final message immediately obvious just by reading it.
 
 ### 1.2 The business problem
 
-Building a message by chaining many pieces of text and variables together with + becomes genuinely hard to read, and requires manually casting every number to a string first.
+> **The business problem**
+>
+> Building a message by chaining many pieces of text and variables together with + becomes genuinely hard to read, and requires manually casting every number to a string first.
 
 ### 1.3 Why this concept is needed
 
-f-strings let you embed variables directly inside a piece of text using curly braces, producing genuinely readable, easy-to-write formatted messages without manual casting or chaining.
+> **Why this concept matters**
+>
+> f-strings let you embed variables directly inside a piece of text using curly braces, producing genuinely readable, easy-to-write formatted messages without manual casting or chaining.
 
 ---
 
@@ -57,7 +63,9 @@ Unlike the + chaining approach, an f-string automatically converts a number to t
 
 ### 3.1 Step-by-step workflow
 
-Write your string normally, but add an f directly before the opening quote.Wrap any variable or expression you want embedded in curly braces.Python evaluates each expression and inserts its value directly into the text.The result is one clean, readable, fully formatted string.
+> **Step-by-step workflow, building a message with an f-string**
+>
+> Write your string normally, but add an f directly before the opening quote.Wrap any variable or expression you want embedded in curly braces.Python evaluates each expression and inserts its value directly into the text.The result is one clean, readable, fully formatted string.
 
 ![Plus signs joining pieces, harder to read, versus an f-string with braces, clear and modern](images/python-string-formatting-with-f-strings/1786097837687-963574117.png)
 
@@ -83,7 +91,9 @@ The order confirmation message from this topic's real-life example, rebuilt clea
 
 ### 5.3 A real-world production example
 
-Error logging throughout real production systems commonly uses f-strings to build detailed, readable messages like f"Failed to process order {order_id} for user {user_id}", making a log genuinely easy to search and understand when something goes wrong.
+> **Real-world production example**
+>
+> Error logging throughout real production systems commonly uses f-strings to build detailed, readable messages like f"Failed to process order {order_id} for user {user_id}", making a log genuinely easy to search and understand when something goes wrong.
 
 ---
 

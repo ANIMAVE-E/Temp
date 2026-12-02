@@ -16,15 +16,21 @@ This topic looks directly at the asyncio event loop, the genuine engine making t
 
 ### 1.1 A real-life example
 
-The Coimbatore courier office's single receptionist from the previous topic genuinely needs some real, internal system for deciding exactly which waiting customer to actually turn to next, tracking who is genuinely ready to talk and serving them in a sensible, real order rather than pure random guessing. The asyncio event loop genuinely plays that exact same real role, tracking every paused coroutine from the previous topic and resuming genuinely whichever one is actually ready right now.
+> **Real-world example**
+>
+> The Coimbatore courier office's single receptionist from the previous topic genuinely needs some real, internal system for deciding exactly which waiting customer to actually turn to next, tracking who is genuinely ready to talk and serving them in a sensible, real order rather than pure random guessing. The asyncio event loop genuinely plays that exact same real role, tracking every paused coroutine from the previous topic and resuming genuinely whichever one is actually ready right now.
 
 ### 1.2 The business problem
 
-The previous topic's await genuinely paused a coroutine, but something real needed to decide exactly when and in what real order every paused coroutine should actually resume again.
+> **The business problem**
+>
+> The previous topic's await genuinely paused a coroutine, but something real needed to decide exactly when and in what real order every paused coroutine should actually resume again.
 
 ### 1.3 Why this concept is needed
 
-The event loop genuinely is the real scheduler deciding when each paused coroutine resumes, exactly the receptionist's internal system for tracking which waiting customer is actually ready right now.
+> **Why this concept matters**
+>
+> The event loop genuinely is the real scheduler deciding when each paused coroutine resumes, exactly the receptionist's internal system for tracking which waiting customer is actually ready right now.
 
 ---
 
@@ -58,7 +64,9 @@ The event loop genuinely runs on one single thread, exactly the previous topic's
 
 ### 3.1 Step-by-step workflow
 
-asyncio.run(main()) genuinely creates the loop and starts running main().main() genuinely hits an await, pausing and handing control back to the loop.The loop genuinely checks its list, finds another coroutine that is now ready, and resumes it.This genuinely repeats until every coroutine has actually completed, then the loop closes.
+> **Step-by-step workflow, exactly what the event loop genuinely does**
+>
+> asyncio.run(main()) genuinely creates the loop and starts running main().main() genuinely hits an await, pausing and handing control back to the loop.The loop genuinely checks its list, finds another coroutine that is now ready, and resumes it.This genuinely repeats until every coroutine has actually completed, then the loop closes.
 
 ![multiple coroutines genuinely queued, loop genuinely runs whichever one is ready right now, paused ones genuinely wait their turn to resume](images/python-asyncio-event-loop/1786107229204-750846205.png)
 
@@ -84,7 +92,9 @@ asyncio.gather() genuinely running several coroutines with different real wait t
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier office's receptionist system genuinely relies on asyncio's event loop to manage several concurrent real status checks, exactly the previous topic's example, resuming genuinely whichever customer becomes ready first.
+> **Real-world production example**
+>
+> The Coimbatore courier office's receptionist system genuinely relies on asyncio's event loop to manage several concurrent real status checks, exactly the previous topic's example, resuming genuinely whichever customer becomes ready first.
 
 ---
 

@@ -16,15 +16,21 @@ And exactly like Module 9's tuple, this immutability unlocks a real, practical b
 
 ### 1.1 A real-life example
 
-A developer building a genuinely fast lookup system needed to use a set of ingredients as a dictionary key, mapping a genuinely unique combination of ingredients to a recipe name. Using a regular set directly as a key raised a TypeError immediately, exactly Module 9's lesson about mutable, unhashable types. Switching to frozenset(ingredients) worked perfectly, since a frozenset is genuinely immutable and therefore hashable, just like a tuple.
+> **Real-world example**
+>
+> A developer building a genuinely fast lookup system needed to use a set of ingredients as a dictionary key, mapping a genuinely unique combination of ingredients to a recipe name. Using a regular set directly as a key raised a TypeError immediately, exactly Module 9's lesson about mutable, unhashable types. Switching to frozenset(ingredients) worked perfectly, since a frozenset is genuinely immutable and therefore hashable, just like a tuple.
 
 ### 1.2 The business problem
 
-A regular set, being genuinely mutable, cannot serve as a dictionary key or be nested inside another set, exactly the same restriction Module 9 explained for lists, and some genuine use cases require exactly that capability.
+> **The business problem**
+>
+> A regular set, being genuinely mutable, cannot serve as a dictionary key or be nested inside another set, exactly the same restriction Module 9 explained for lists, and some genuine use cases require exactly that capability.
 
 ### 1.3 Why this concept is needed
 
-A frozenset gives you an immutable set that genuinely can serve as a dictionary key, exactly the ingredient combination lookup in this topic's real-life example, something a regular, mutable set can never do.
+> **Why this concept matters**
+>
+> A frozenset gives you an immutable set that genuinely can serve as a dictionary key, exactly the ingredient combination lookup in this topic's real-life example, something a regular, mutable set can never do.
 
 ---
 
@@ -57,7 +63,9 @@ The previous topic's union, intersection, and difference operations all still wo
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely fixed group of unique items that needs to serve as a dictionary key.Create it with frozenset(), converting from a list or regular set.Use it directly as a dictionary key or nested inside another set.Apply set operations normally, each producing a genuinely new frozenset result.
+> **Step-by-step workflow, using a frozenset**
+>
+> Identify a genuinely fixed group of unique items that needs to serve as a dictionary key.Create it with frozenset(), converting from a list or regular set.Use it directly as a dictionary key or nested inside another set.Apply set operations normally, each producing a genuinely new frozenset result.
 
 ![List relates to tuple exactly as set relates to frozenset, mutable becoming immutable](images/python-frozenset/1786102091405-134285567.png)
 
@@ -83,7 +91,9 @@ The recipe ingredient lookup from this topic's real-life example, worked out ful
 
 ### 5.3 A real-world production example
 
-A graph algorithm tracking which pairs of nodes have already genuinely been visited together uses a frozenset for each pair, since the pair genuinely has no meaningful order, node A and node B together is the exact same relationship regardless of which was mentioned first, and needs to be stored in a set of visited pairs.
+> **Real-world production example**
+>
+> A graph algorithm tracking which pairs of nodes have already genuinely been visited together uses a frozenset for each pair, since the pair genuinely has no meaningful order, node A and node B together is the exact same relationship regardless of which was mentioned first, and needs to be stored in a set of visited pairs.
 
 ---
 

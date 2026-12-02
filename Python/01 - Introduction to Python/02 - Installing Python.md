@@ -16,15 +16,21 @@ This topic walks through installing Python on Windows, macOS, and Linux, and con
 
 ### 1.1 A real-life example
 
-A new student downloaded Python from an unofficial website and installed it, only to find that typing python in their terminal did nothing at all. It turned out the installer had not been added to their system PATH, a setting that tells the computer where to find the python command. Reinstalling from the official python.org site, and checking the box to add Python to PATH, fixed it in under a minute.
+> **Real-world example**
+>
+> A new student downloaded Python from an unofficial website and installed it, only to find that typing python in their terminal did nothing at all. It turned out the installer had not been added to their system PATH, a setting that tells the computer where to find the python command. Reinstalling from the official python.org site, and checking the box to add Python to PATH, fixed it in under a minute.
 
 ### 1.2 The business problem
 
-Without Python properly installed and reachable from a terminal, none of the code you write anywhere in this course can actually run on your own machine.
+> **The business problem**
+>
+> Without Python properly installed and reachable from a terminal, none of the code you write anywhere in this course can actually run on your own machine.
 
 ### 1.3 Why this concept is needed
 
-Installing Python correctly, with it reachable from your terminal, is the one-time setup step that makes every single topic after this one possible to actually try yourself.
+> **Why this concept matters**
+>
+> Installing Python correctly, with it reachable from your terminal, is the one-time setup step that makes every single topic after this one possible to actually try yourself.
 
 ---
 
@@ -58,7 +64,9 @@ After installing, typing python --version in your terminal should print the exac
 
 ### 3.1 Step-by-step workflow
 
-Go to python.org and download the latest stable installer for your operating system.Run the installer, making sure to check any Add to PATH option.Open a terminal, Command Prompt on Windows, Terminal on macOS or Linux.Type python --version and confirm a version number is printed.
+> **Step-by-step workflow, installing and verifying Python**
+>
+> Go to python.org and download the latest stable installer for your operating system.Run the installer, making sure to check any Add to PATH option.Open a terminal, Command Prompt on Windows, Terminal on macOS or Linux.Type python --version and confirm a version number is printed.
 
 ![Opening a terminal, typing python --version, seeing the version shown](images/python-installing-python/1786096245493-757226323.png)
 
@@ -84,7 +92,9 @@ Running pip --version to confirm the package manager installed alongside Python.
 
 ### 5.3 A real-world production example
 
-Professional development teams often standardize on one exact Python version across every developer's machine, listed in a project's documentation, so that everyone's installation behaves identically and avoids the "it works on my machine" problem entirely.
+> **Real-world production example**
+>
+> Professional development teams often standardize on one exact Python version across every developer's machine, listed in a project's documentation, so that everyone's installation behaves identically and avoids the "it works on my machine" problem entirely.
 
 ---
 

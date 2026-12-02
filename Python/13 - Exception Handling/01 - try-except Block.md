@@ -16,15 +16,21 @@ This is exactly the professional, defensive mindset every real program needs, an
 
 ### 1.1 A real-life example
 
-Module 4's age calculator crashed completely the moment a user typed "twenty" instead of "20", exactly the ValueError this entire course has previewed several times without a real fix. Wrapping the risky int() conversion in a try block, with an except ValueError block printing a genuinely friendly error message instead, let the program continue running smoothly, asking the user to try again rather than crashing entirely.
+> **Real-world example**
+>
+> Module 4's age calculator crashed completely the moment a user typed "twenty" instead of "20", exactly the ValueError this entire course has previewed several times without a real fix. Wrapping the risky int() conversion in a try block, with an except ValueError block printing a genuinely friendly error message instead, let the program continue running smoothly, asking the user to try again rather than crashing entirely.
 
 ### 1.2 The business problem
 
-A program that crashes completely the moment something genuinely unexpected happens, invalid input, a missing file, a network failure, provides a genuinely poor, fragile experience for anyone actually using it.
+> **The business problem**
+>
+> A program that crashes completely the moment something genuinely unexpected happens, invalid input, a missing file, a network failure, provides a genuinely poor, fragile experience for anyone actually using it.
 
 ### 1.3 Why this concept is needed
 
-try and except let your program attempt something risky and handle a genuine failure gracefully, exactly the age calculator fix in this topic's real-life example, instead of crashing completely.
+> **Why this concept matters**
+>
+> try and except let your program attempt something risky and handle a genuine failure gracefully, exactly the age calculator fix in this topic's real-life example, instead of crashing completely.
 
 ---
 
@@ -57,7 +63,9 @@ A plain except: with no specific type catches genuinely any error at all, but is
 
 ### 3.1 Step-by-step workflow
 
-Identify code that could genuinely fail, like a type conversion or a file operation.Wrap it in a try block.Add except with the specific error type you genuinely expect, like ValueError.Write recovery code in the except block, keeping your program running smoothly.
+> **Step-by-step workflow, handling an error gracefully**
+>
+> Identify code that could genuinely fail, like a type conversion or a file operation.Wrap it in a try block.Add except with the specific error type you genuinely expect, like ValueError.Write recovery code in the except block, keeping your program running smoothly.
 
 ![Code inside try succeeding and except being skipped, or failing and the except block running instead](images/python-try-except-block/1786102644091-484990250.png)
 
@@ -83,7 +91,9 @@ The age calculator fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A web application making a request to an external payment API wraps that call in a try-except block, catching a genuine network failure gracefully and showing the user a clear "please try again" message, rather than the entire checkout page crashing completely because one external service happened to be temporarily unavailable.
+> **Real-world production example**
+>
+> A web application making a request to an external payment API wraps that call in a try-except block, catching a genuine network failure gracefully and showing the user a clear "please try again" message, rather than the entire checkout page crashing completely because one external service happened to be temporarily unavailable.
 
 ---
 

@@ -16,15 +16,21 @@ pathlib's Path object genuinely solves this, representing a file location as a r
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company organizing its real parcel records by city folder genuinely needs "records/coimbatore/parcel.json" on a Linux server, but "records\coimbatore\parcel.json" on a teammate's Windows laptop, the exact real separator differs by operating system. Path("records") / "coimbatore" / "parcel.json" genuinely handles this correctly on both, the slash operator building the exact right path for whichever real system the code runs on.
+> **Real-world example**
+>
+> A Coimbatore courier company organizing its real parcel records by city folder genuinely needs "records/coimbatore/parcel.json" on a Linux server, but "records\coimbatore\parcel.json" on a teammate's Windows laptop, the exact real separator differs by operating system. Path("records") / "coimbatore" / "parcel.json" genuinely handles this correctly on both, the slash operator building the exact right path for whichever real system the code runs on.
 
 ### 1.2 The business problem
 
-A plain string path, exactly "records/parcel.json" typed directly, genuinely breaks or behaves inconsistently once real code runs across more than one operating system.
+> **The business problem**
+>
+> A plain string path, exactly "records/parcel.json" typed directly, genuinely breaks or behaves inconsistently once real code runs across more than one operating system.
 
 ### 1.3 Why this concept is needed
 
-pathlib's Path genuinely represents a file location as a real object with its own real behavior, exactly solving the courier company's cross-platform folder problem, instead of a fragile plain string.
+> **Why this concept matters**
+>
+> pathlib's Path genuinely represents a file location as a real object with its own real behavior, exactly solving the courier company's cross-platform folder problem, instead of a fragile plain string.
 
 ---
 
@@ -59,7 +65,9 @@ Path("records/coimbatore").mkdir(parents=True, exist_ok=True) genuinely creates 
 
 ### 3.1 Step-by-step workflow
 
-folder = Path("records") / "coimbatore" genuinely builds the folder path.folder.mkdir(parents=True, exist_ok=True) genuinely creates it if missing.file_path = folder / "parcel.json" genuinely builds the full file path.open(file_path, "w") genuinely works directly with the Path object, exactly like a plain string.
+> **Step-by-step workflow, saving a parcel record into a real city folder**
+>
+> folder = Path("records") / "coimbatore" genuinely builds the folder path.folder.mkdir(parents=True, exist_ok=True) genuinely creates it if missing.file_path = folder / "parcel.json" genuinely builds the full file path.open(file_path, "w") genuinely works directly with the Path object, exactly like a plain string.
 
 ![Path of records slash parcel dot json, works correctly on Windows macOS and Linux alike, no manual slash or backslash typing needed](images/python-pathlib-for-file-paths/1786105572424-786606380.png)
 
@@ -85,7 +93,9 @@ Creating a genuinely nested folder structure with mkdir(parents=True), then writ
 
 ### 5.3 A real-world production example
 
-A Coimbatore courier company's booking system genuinely organizes every parcel record under records//, using Path to build each real folder and file location correctly, exactly this topic's real-life example, regardless of whether the actual server runs Linux or a developer's laptop runs Windows.
+> **Real-world production example**
+>
+> A Coimbatore courier company's booking system genuinely organizes every parcel record under records//, using Path to build each real folder and file location correctly, exactly this topic's real-life example, regardless of whether the actual server runs Linux or a developer's laptop runs Windows.
 
 ---
 

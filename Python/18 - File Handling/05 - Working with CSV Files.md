@@ -16,15 +16,21 @@ This topic covers csv.reader, csv.writer, and csv.DictReader, the genuine, stand
 
 ### 1.1 A real-life example
 
-A Chennai wholesale trader's stock spreadsheet genuinely has real rows and columns, item name, quantity, price, and one item is genuinely named "Rice, Basmati", a comma sitting right inside the name itself. csv.reader genuinely understands that comma is part of the quoted value, not a real column separator, exactly what manually splitting the reading-files topic's plain text on commas would have gotten wrong.
+> **Real-world example**
+>
+> A Chennai wholesale trader's stock spreadsheet genuinely has real rows and columns, item name, quantity, price, and one item is genuinely named "Rice, Basmati", a comma sitting right inside the name itself. csv.reader genuinely understands that comma is part of the quoted value, not a real column separator, exactly what manually splitting the reading-files topic's plain text on commas would have gotten wrong.
 
 ### 1.2 The business problem
 
-Manually splitting a line on commas, exactly line.split(",") from earlier modules, genuinely breaks the moment a real value itself contains a comma, silently producing the genuinely wrong number of columns.
+> **The business problem**
+>
+> Manually splitting a line on commas, exactly line.split(",") from earlier modules, genuinely breaks the moment a real value itself contains a comma, silently producing the genuinely wrong number of columns.
 
 ### 1.3 Why this concept is needed
 
-The csv module genuinely understands real spreadsheet-style structure, quoted values, commas inside them, correctly, exactly the Chennai trader's "Rice, Basmati" entry, avoiding the fragile manual splitting from earlier examples.
+> **Why this concept matters**
+>
+> The csv module genuinely understands real spreadsheet-style structure, quoted values, commas inside them, correctly, exactly the Chennai trader's "Rice, Basmati" entry, avoiding the fragile manual splitting from earlier examples.
 
 ---
 
@@ -58,7 +64,9 @@ Opening a csv file genuinely needs open(filename, newline=""), a small but real,
 
 ### 3.1 Step-by-step workflow
 
-with open("stock.csv", newline="") as file: opens it, exactly the previous topic's pattern.reader = csv.reader(file) wraps the open file.for row in reader: genuinely yields each row as a real list.row[0] is genuinely the item name, row[1] the quantity, exactly like accessing a Module 8 list.
+> **Step-by-step workflow, reading the wholesale trader's stock.csv**
+>
+> with open("stock.csv", newline="") as file: opens it, exactly the previous topic's pattern.reader = csv.reader(file) wraps the open file.for row in reader: genuinely yields each row as a real list.row[0] is genuinely the item name, row[1] the quantity, exactly like accessing a Module 8 list.
 
 ![csv dot reader on an open file, each real line splits on commas correctly, even a comma genuinely inside quotes stays intact](images/python-working-with-csv-files/1786105459168-290009848.png)
 
@@ -84,7 +92,9 @@ The exact same stock.csv, now read with csv.DictReader, accessing each row by re
 
 ### 5.3 A real-world production example
 
-A Chennai wholesale trader's inventory script genuinely writes daily stock counts to stock.csv with csv.writer, and a separate reporting script genuinely reads it back with csv.DictReader, exactly this topic's real-life example, computing real, correct totals even with commas inside item names.
+> **Real-world production example**
+>
+> A Chennai wholesale trader's inventory script genuinely writes daily stock counts to stock.csv with csv.writer, and a separate reporting script genuinely reads it back with csv.DictReader, exactly this topic's real-life example, computing real, correct totals even with commas inside item names.
 
 ---
 

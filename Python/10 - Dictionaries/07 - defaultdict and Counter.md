@@ -16,15 +16,21 @@ Both remove genuinely repetitive, manual bookkeeping code you would otherwise wr
 
 ### 1.1 A real-life example
 
-A developer counting how many times each word appeared in a genuinely large customer feedback dataset kept writing if word not in word_counts: word_counts[word] = 0 before every increment, genuinely repetitive boilerplate for such a common task. Switching to Counter(words) counted every single word automatically in one line, and defaultdict(int) would have handled the manual case just as cleanly if built up incrementally instead.
+> **Real-world example**
+>
+> A developer counting how many times each word appeared in a genuinely large customer feedback dataset kept writing if word not in word_counts: word_counts[word] = 0 before every increment, genuinely repetitive boilerplate for such a common task. Switching to Counter(words) counted every single word automatically in one line, and defaultdict(int) would have handled the manual case just as cleanly if built up incrementally instead.
 
 ### 1.2 The business problem
 
-Counting occurrences or grouping items into a dictionary genuinely requires checking whether a key already exists before updating it, adding real, repetitive boilerplate for an extremely common task.
+> **The business problem**
+>
+> Counting occurrences or grouping items into a dictionary genuinely requires checking whether a key already exists before updating it, adding real, repetitive boilerplate for an extremely common task.
 
 ### 1.3 Why this concept is needed
 
-defaultdict and Counter remove the genuinely repetitive boilerplate of checking whether a key exists before updating it, exactly the word counting task in this topic's real-life example, handling it automatically instead.
+> **Why this concept matters**
+>
+> defaultdict and Counter remove the genuinely repetitive boilerplate of checking whether a key exists before updating it, exactly the word counting task in this topic's real-life example, handling it automatically instead.
 
 ---
 
@@ -57,7 +63,9 @@ Both defaultdict and Counter must genuinely be imported from Python's built-in c
 
 ### 3.1 Step-by-step workflow
 
-Import defaultdict or Counter from the collections module.Use defaultdict(int) or defaultdict(list) for automatic initialization while building up counts or groups.Use Counter(collection) directly when you already have a full collection to count at once.Use .most_common(n) on a Counter to instantly get the top n most frequent items.
+> **Step-by-step workflow, using defaultdict and Counter**
+>
+> Import defaultdict or Counter from the collections module.Use defaultdict(int) or defaultdict(list) for automatic initialization while building up counts or groups.Use Counter(collection) directly when you already have a full collection to count at once.Use .most_common(n) on a Counter to instantly get the top n most frequent items.
 
 ![defaultdict auto-creating a default value for a new key, Counter automatically counting occurrences](images/python-defaultdict-and-counter/1786101766222-625472991.png)
 
@@ -83,7 +91,9 @@ The word counting task from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A customer support analytics dashboard uses Counter to quickly identify the most common issue categories reported that week, calling .most_common(5) directly to instantly surface the top five recurring problems without writing any manual counting or sorting logic at all.
+> **Real-world production example**
+>
+> A customer support analytics dashboard uses Counter to quickly identify the most common issue categories reported that week, calling .most_common(5) directly to instantly surface the top five recurring problems without writing any manual counting or sorting logic at all.
 
 ---
 

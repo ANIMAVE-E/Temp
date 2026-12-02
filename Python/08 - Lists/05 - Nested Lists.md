@@ -16,15 +16,21 @@ This is exactly how you would represent a spreadsheet, a game board, or any data
 
 ### 1.1 A real-life example
 
-A teacher needed to store exam scores for an entire class, organized by student, where each student genuinely had several separate scores across different subjects. A nested list, scores = [[85, 90, 78], [92, 88, 95], [70, 65, 80]], represented this naturally, each inner list holding one student's scores, with the outer list holding every student together.
+> **Real-world example**
+>
+> A teacher needed to store exam scores for an entire class, organized by student, where each student genuinely had several separate scores across different subjects. A nested list, scores = [[85, 90, 78], [92, 88, 95], [70, 65, 80]], represented this naturally, each inner list holding one student's scores, with the outer list holding every student together.
 
 ### 1.2 The business problem
 
-Some real data genuinely has more than one dimension, students and their scores, rows and columns of a spreadsheet, and a single flat list cannot naturally represent that genuine structure.
+> **The business problem**
+>
+> Some real data genuinely has more than one dimension, students and their scores, rows and columns of a spreadsheet, and a single flat list cannot naturally represent that genuine structure.
 
 ### 1.3 Why this concept is needed
 
-A nested list lets you represent genuinely two-dimensional or grouped data naturally, exactly the class scores in this topic's real-life example, using Python's own familiar list type at every level.
+> **Why this concept matters**
+>
+> A nested list lets you represent genuinely two-dimensional or grouped data naturally, exactly the class scores in this topic's real-life example, using Python's own familiar list type at every level.
 
 ---
 
@@ -57,7 +63,9 @@ Processing every value in a nested list typically uses Module 6's nested loops, 
 
 ### 3.1 Step-by-step workflow
 
-Create a nested list, with each inner list representing one genuine group or row.Access an entire inner list with a single index, exactly like any list.Chain two indices together to reach one specific value inside a specific inner list.Use Module 6's nested loops to process every single value across the entire structure.
+> **Step-by-step workflow, working with a nested list**
+>
+> Create a nested list, with each inner list representing one genuine group or row.Access an entire inner list with a single index, exactly like any list.Chain two indices together to reach one specific value inside a specific inner list.Use Module 6's nested loops to process every single value across the entire structure.
 
 ![A grid indexed at row 1 giving the second inner list, then indexed at position 2 giving one specific cell](images/python-nested-lists/1786100813812-203146727.png)
 
@@ -83,7 +91,9 @@ The class scores example from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A tic-tac-toe game represents its 3 by 3 board as a nested list, with each inner list representing one row, letting the game check any specific cell, or an entire row, column, or diagonal, directly using this topic's indexing patterns.
+> **Real-world production example**
+>
+> A tic-tac-toe game represents its 3 by 3 board as a nested list, with each inner list representing one row, letting the game check any specific cell, or an entire row, column, or diagonal, directly using this topic's indexing patterns.
 
 ---
 

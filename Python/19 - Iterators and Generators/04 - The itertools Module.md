@@ -16,15 +16,21 @@ This topic covers itertools, Python's own standard library toolbox of genuinely 
 
 ### 1.1 A real-life example
 
-A Coimbatore textile shop genuinely rotates its window display through a fixed set of five sarees, endlessly cycling back to the first one after the fifth, day after day, with no genuine end at all. itertools.cycle(["saree1", "saree2", "saree3", "saree4", "saree5"]) genuinely produces exactly this endless rotation as a real, lazy generator, exactly the previous two topics' pause-and-resume idea, applied to a genuinely ready-made, common pattern.
+> **Real-world example**
+>
+> A Coimbatore textile shop genuinely rotates its window display through a fixed set of five sarees, endlessly cycling back to the first one after the fifth, day after day, with no genuine end at all. itertools.cycle(["saree1", "saree2", "saree3", "saree4", "saree5"]) genuinely produces exactly this endless rotation as a real, lazy generator, exactly the previous two topics' pause-and-resume idea, applied to a genuinely ready-made, common pattern.
 
 ### 1.2 The business problem
 
-Writing a genuinely custom generator function by hand, exactly the previous topic's style, for a common pattern like endless cycling or combining two lists, genuinely repeats work Python's own standard library has already solved.
+> **The business problem**
+>
+> Writing a genuinely custom generator function by hand, exactly the previous topic's style, for a common pattern like endless cycling or combining two lists, genuinely repeats work Python's own standard library has already solved.
 
 ### 1.3 Why this concept is needed
 
-itertools genuinely provides ready-made, well-tested generators for common real patterns, exactly the textile shop's endless saree rotation, saving the real effort of writing the previous two topics' custom generators by hand each time.
+> **Why this concept matters**
+>
+> itertools genuinely provides ready-made, well-tested generators for common real patterns, exactly the textile shop's endless saree rotation, saving the real effort of writing the previous two topics' custom generators by hand each time.
 
 ---
 
@@ -59,7 +65,9 @@ itertools.islice(itertools.count(1), 5) genuinely takes just the first 5 values 
 
 ### 3.1 Step-by-step workflow
 
-display = itertools.cycle(["saree1", ..., "saree5"]) genuinely creates the endless generator.next(display) genuinely returns "saree1" the first time.Five more next() calls genuinely cycle through all five, then wrap back to "saree1" again.itertools.islice(display, 12) genuinely takes exactly 12 values without an infinite real loop.
+> **Step-by-step workflow, the textile shop's endless display rotation**
+>
+> display = itertools.cycle(["saree1", ..., "saree5"]) genuinely creates the endless generator.next(display) genuinely returns "saree1" the first time.Five more next() calls genuinely cycle through all five, then wrap back to "saree1" again.itertools.islice(display, 12) genuinely takes exactly 12 values without an infinite real loop.
 
 ![itertools dot chain of two lists, genuinely one combined lazy sequence, neither original list is genuinely copied](images/python-the-itertools-module/1786105815256-14877220.png)
 
@@ -85,7 +93,9 @@ itertools.chain() genuinely combining two separate Module 8 lists of items into 
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile shop's digital display board genuinely uses itertools.cycle() to rotate through its five sarees endlessly, exactly this topic's real-life example, paired with itertools.islice() to genuinely show just today's scheduled 20 rotations.
+> **Real-world production example**
+>
+> The Coimbatore textile shop's digital display board genuinely uses itertools.cycle() to rotate through its five sarees endlessly, exactly this topic's real-life example, paired with itertools.islice() to genuinely show just today's scheduled 20 rotations.
 
 ---
 

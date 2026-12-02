@@ -16,15 +16,21 @@ This is deliberately just an introduction, regex is a genuinely deep topic on it
 
 ### 1.1 A real-life example
 
-A developer validating email addresses with this module's earlier .count("@") == 1 check found it genuinely accepted clearly invalid input like "@@invalid" or "test@" with nothing after the @ sign. Using a regular expression, re.match(r"^[\w.-]+@[\w.-]+\.\w+$", email), described the genuine shape of a valid email address precisely, correctly rejecting malformed input the earlier, simpler check could never catch.
+> **Real-world example**
+>
+> A developer validating email addresses with this module's earlier .count("@") == 1 check found it genuinely accepted clearly invalid input like "@@invalid" or "test@" with nothing after the @ sign. Using a regular expression, re.match(r"^[\w.-]+@[\w.-]+\.\w+$", email), described the genuine shape of a valid email address precisely, correctly rejecting malformed input the earlier, simpler check could never catch.
 
 ### 1.2 The business problem
 
-This module's earlier string methods can check for simple, exact things, but genuinely cannot describe a more complex pattern, like "a valid email format" or "a valid phone number," which requires matching an entire genuine shape, not just one fixed piece of text.
+> **The business problem**
+>
+> This module's earlier string methods can check for simple, exact things, but genuinely cannot describe a more complex pattern, like "a valid email format" or "a valid phone number," which requires matching an entire genuine shape, not just one fixed piece of text.
 
 ### 1.3 Why this concept is needed
 
-Regular expressions let you describe and match a genuine pattern's shape, exactly the precise email validation in this topic's real-life example, something this module's simpler string methods alone cannot achieve.
+> **Why this concept matters**
+>
+> Regular expressions let you describe and match a genuine pattern's shape, exactly the precise email validation in this topic's real-life example, something this module's simpler string methods alone cannot achieve.
 
 ---
 
@@ -58,7 +64,9 @@ Exactly the previous topic's lesson, a regex pattern should almost always be wri
 
 ### 3.1 Step-by-step workflow
 
-Import the re module first.Write your pattern as a raw string, exactly the previous topic's guidance.Use re.match() or re.search() to test it against real input.Check if the result is genuinely None, meaning no match was found, or a real match object.
+> **Step-by-step workflow, using regular expressions**
+>
+> Import the re module first.Write your pattern as a raw string, exactly the previous topic's guidance.Use re.match() or re.search() to test it against real input.Check if the result is genuinely None, meaning no match was found, or a real match object.
 
 ![A pattern describing the shape of valid text, checked against real input, resulting in a match or no match](images/python-introduction-to-regular-expressions/1786102543654-875612580.png)
 
@@ -84,7 +92,9 @@ The precise email validation from this topic's real-life example, worked out ful
 
 ### 5.3 A real-world production example
 
-A form validation system checks whether a submitted Indian phone number matches the pattern r"^[6-9]\d{9}$", confirming it is exactly ten digits starting with 6 through 9, a genuinely precise validation rule this module's earlier .isdigit() check alone could never fully express.
+> **Real-world production example**
+>
+> A form validation system checks whether a submitted Indian phone number matches the pattern r"^[6-9]\d{9}$", confirming it is exactly ten digits starting with 6 through 9, a genuinely precise validation rule this module's earlier .isdigit() check alone could never fully express.
 
 ---
 

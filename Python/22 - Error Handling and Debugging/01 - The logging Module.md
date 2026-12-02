@@ -16,15 +16,21 @@ This topic covers Python's own logging module, the genuine, standard, profession
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's security office genuinely keeps a real, organized incident register, a routine door check gets logged as a minor, everyday note, a genuine break-in attempt gets logged as a critical, urgent entry, both recorded, but with real, distinct severity attached and a genuine timestamp on each. logger.warning("Stock running low") and logger.critical("Machine failure detected") genuinely work the exact same way, both real log messages, but with genuinely distinct, filterable severity.
+> **Real-world example**
+>
+> A Coimbatore textile mill's security office genuinely keeps a real, organized incident register, a routine door check gets logged as a minor, everyday note, a genuine break-in attempt gets logged as a critical, urgent entry, both recorded, but with real, distinct severity attached and a genuine timestamp on each. logger.warning("Stock running low") and logger.critical("Machine failure detected") genuinely work the exact same way, both real log messages, but with genuinely distinct, filterable severity.
 
 ### 1.2 The business problem
 
-print(), used throughout this entire course for debugging, genuinely treats every single message identically, with no real severity, timestamp, or way to filter what actually gets shown.
+> **The business problem**
+>
+> print(), used throughout this entire course for debugging, genuinely treats every single message identically, with no real severity, timestamp, or way to filter what actually gets shown.
 
 ### 1.3 Why this concept is needed
 
-The logging module genuinely gives every message a real severity level and timestamp, exactly the security office's incident register, letting a real program's output be filtered, saved, and taken genuinely seriously in production.
+> **Why this concept matters**
+>
+> The logging module genuinely gives every message a real severity level and timestamp, exactly the security office's incident register, letting a real program's output be filtered, saved, and taken genuinely seriously in production.
 
 ---
 
@@ -60,7 +66,9 @@ logging.basicConfig(level=logging.WARNING) genuinely sets the minimum real sever
 
 ### 3.1 Step-by-step workflow
 
-import logging, then logging.basicConfig(level=logging.INFO) genuinely sets the real threshold.logger = logging.getLogger(__name__) genuinely creates the logger for this file.logger.info("Order processed") genuinely records a timestamped, leveled message.A message below the real configured threshold, exactly DEBUG, genuinely stays silent.
+> **Step-by-step workflow, exactly what logging genuinely does**
+>
+> import logging, then logging.basicConfig(level=logging.INFO) genuinely sets the real threshold.logger = logging.getLogger(__name__) genuinely creates the logger for this file.logger.info("Order processed") genuinely records a timestamped, leveled message.A message below the real configured threshold, exactly DEBUG, genuinely stays silent.
 
 ![logger dot warning of low stock genuinely tagged with real severity and time, can be filtered saved to a real file or silenced](images/python-the-logging-module/1786106691836-269755086.png)
 
@@ -86,7 +94,9 @@ logging.basicConfig(filename="app.log") genuinely writing real log messages to a
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's inventory system genuinely logs a WARNING when stock runs low, and a CRITICAL when a machine failure is detected, exactly this topic's real-life example, both real events reviewable later in the mill's own production log file.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's inventory system genuinely logs a WARNING when stock runs low, and a CRITICAL when a machine failure is detected, exactly this topic's real-life example, both real events reviewable later in the mill's own production log file.
 
 ---
 

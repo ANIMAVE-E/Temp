@@ -16,15 +16,21 @@ None shows up constantly once you start writing functions and working with data 
 
 ### 1.1 A real-life example
 
-A user profile system stored a middle_name field for each user, but not everyone has a middle name. Storing an empty string "" would be genuinely ambiguous, does that mean the user has no middle name, or that it simply was not entered yet? Using None instead made the distinction completely clear, None genuinely means "no middle name was ever provided," while an empty string could mean something else entirely.
+> **Real-world example**
+>
+> A user profile system stored a middle_name field for each user, but not everyone has a middle name. Storing an empty string "" would be genuinely ambiguous, does that mean the user has no middle name, or that it simply was not entered yet? Using None instead made the distinction completely clear, None genuinely means "no middle name was ever provided," while an empty string could mean something else entirely.
 
 ### 1.2 The business problem
 
-A program sometimes genuinely has no value for something, and using zero or an empty string to represent that is often ambiguous, since those are perfectly valid real values too.
+> **The business problem**
+>
+> A program sometimes genuinely has no value for something, and using zero or an empty string to represent that is often ambiguous, since those are perfectly valid real values too.
 
 ### 1.3 Why this concept is needed
 
-None gives Python a distinct, unambiguous way to represent the deliberate absence of a value, genuinely different from a valid value like zero or an empty string.
+> **Why this concept matters**
+>
+> None gives Python a distinct, unambiguous way to represent the deliberate absence of a value, genuinely different from a valid value like zero or an empty string.
 
 ---
 
@@ -58,7 +64,9 @@ A function that does not explicitly return a value, covered fully in Module 7, a
 
 ### 3.1 Step-by-step workflow
 
-Use None specifically when a value is genuinely missing or not yet known.Assign it exactly like any other value, middle_name = None.Check for it using is, like if middle_name is None.Handle the None case explicitly before treating the value as real data.
+> **Step-by-step workflow, using None correctly**
+>
+> Use None specifically when a value is genuinely missing or not yet known.Assign it exactly like any other value, middle_name = None.Check for it using is, like if middle_name is None.Handle the None case explicitly before treating the value as real data.
 
 ![Using "value is None" as the correct way to check, versus "value == None" which works but is not preferred](images/python-none-type/1786096832713-91404659.png)
 
@@ -84,7 +92,9 @@ Using None to represent a genuinely missing middle name, exactly this topic's re
 
 ### 5.3 A real-world production example
 
-A weather application searching for a city's data might find nothing if the city name was misspelled, returning None to clearly signal "no data found" rather than accidentally returning a confusing zero temperature that a user might mistake for a genuine, freezing reading.
+> **Real-world production example**
+>
+> A weather application searching for a city's data might find nothing if the city name was misspelled, returning None to clearly signal "no data found" rather than accidentally returning a confusing zero temperature that a user might mistake for a genuine, freezing reading.
 
 ---
 

@@ -16,15 +16,21 @@ This topic looks directly at functools as a whole, introducing @lru_cache and fu
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company's front desk genuinely keeps a small toolbox, a stapler, a calculator, a stamp, several genuinely different small tools kept together purely because they all support the same real, everyday front-desk work. @functools.lru_cache above a slow real distance-calculation function genuinely remembers past results automatically, exactly a calculator remembering yesterday's total rather than recomputing it, both are genuinely small, focused tools living in the exact same functools toolbox.
+> **Real-world example**
+>
+> A Coimbatore courier company's front desk genuinely keeps a small toolbox, a stapler, a calculator, a stamp, several genuinely different small tools kept together purely because they all support the same real, everyday front-desk work. @functools.lru_cache above a slow real distance-calculation function genuinely remembers past results automatically, exactly a calculator remembering yesterday's total rather than recomputing it, both are genuinely small, focused tools living in the exact same functools toolbox.
 
 ### 1.2 The business problem
 
-A genuinely slow function, exactly a real distance calculation between two cities, recomputes the exact same real result every single time it is called with the exact same input, wasting real effort.
+> **The business problem**
+>
+> A genuinely slow function, exactly a real distance calculation between two cities, recomputes the exact same real result every single time it is called with the exact same input, wasting real effort.
 
 ### 1.3 Why this concept is needed
 
-functools genuinely bundles several small, focused function tools together, exactly the courier company's front-desk toolbox, @lru_cache and partial() both solve genuinely real, common problems the previous topics have not covered yet.
+> **Why this concept matters**
+>
+> functools genuinely bundles several small, focused function tools together, exactly the courier company's front-desk toolbox, @lru_cache and partial() both solve genuinely real, common problems the previous topics have not covered yet.
 
 ---
 
@@ -59,7 +65,9 @@ functools.reduce, covered in this module's previous topic, genuinely folds a seq
 
 ### 3.1 Step-by-step workflow
 
-Write a genuinely slow calculate_distance(city_a, city_b) function.Add @functools.lru_cache directly above it, exactly Module 20's decorator syntax.The first real call for a given city pair genuinely runs the slow calculation.Every following call with the exact same two cities genuinely returns instantly from the real cache.
+> **Step-by-step workflow, caching a slow distance calculation**
+>
+> Write a genuinely slow calculate_distance(city_a, city_b) function.Add @functools.lru_cache directly above it, exactly Module 20's decorator syntax.The first real call for a given city pair genuinely runs the slow calculation.Every following call with the exact same two cities genuinely returns instantly from the real cache.
 
 ![at lru cache above a slow function, genuinely remembers past results automatically, a repeated real call returns instantly](images/python-the-functools-module/1786106567481-193899750.png)
 
@@ -85,7 +93,9 @@ functools.partial() genuinely used to create a specialized send_sms function wit
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's route-planning system genuinely applies @functools.lru_cache to its slow real distance-between-cities calculation, exactly this topic's real-life example, making repeated route lookups between the exact same two cities genuinely instant.
+> **Real-world production example**
+>
+> The Coimbatore courier company's route-planning system genuinely applies @functools.lru_cache to its slow real distance-between-cities calculation, exactly this topic's real-life example, making repeated route lookups between the exact same two cities genuinely instant.
 
 ---
 

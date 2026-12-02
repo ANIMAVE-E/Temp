@@ -16,15 +16,21 @@ This topic covers closures directly, the genuine mechanism letting a returned fu
 
 ### 1.1 A real-life example
 
-A Coimbatore textile shop owner genuinely hands an employee a discount authorization card reading "10 percent off", the employee genuinely carries that real number around all day and applies it correctly to every single sale, long after the owner who originally set it has left the shop entirely. A make_discount function that defines and returns a nested apply function genuinely does the same thing, apply genuinely remembers the discount percent even after make_discount itself has already finished running.
+> **Real-world example**
+>
+> A Coimbatore textile shop owner genuinely hands an employee a discount authorization card reading "10 percent off", the employee genuinely carries that real number around all day and applies it correctly to every single sale, long after the owner who originally set it has left the shop entirely. A make_discount function that defines and returns a nested apply function genuinely does the same thing, apply genuinely remembers the discount percent even after make_discount itself has already finished running.
 
 ### 1.2 The business problem
 
-A returned function, exactly the previous topic's pattern, genuinely needs some real way to remember a value from where it was created, without that value being passed in fresh on every single call.
+> **The business problem**
+>
+> A returned function, exactly the previous topic's pattern, genuinely needs some real way to remember a value from where it was created, without that value being passed in fresh on every single call.
 
 ### 1.3 Why this concept is needed
 
-A closure genuinely lets an inner function carry real, remembered state with it, exactly the textile shop employee's discount card, without needing a genuinely full Module 14 class just to hold one number.
+> **Why this concept matters**
+>
+> A closure genuinely lets an inner function carry real, remembered state with it, exactly the textile shop employee's discount card, without needing a genuinely full Module 14 class just to hold one number.
 
 ---
 
@@ -58,7 +64,9 @@ nonlocal count, used inside an inner function, genuinely lets it modify a variab
 
 ### 3.1 Step-by-step workflow
 
-Call make_discount(10), percent is genuinely set to 10 inside it.make_discount defines and returns apply, without genuinely calling it yet.make_discount itself genuinely finishes running and would normally lose all its local variables.apply(500) genuinely still works correctly, percent = 10 genuinely survived as part of the real closure.
+> **Step-by-step workflow, the textile shop's discount card**
+>
+> Call make_discount(10), percent is genuinely set to 10 inside it.make_discount defines and returns apply, without genuinely calling it yet.make_discount itself genuinely finishes running and would normally lose all its local variables.apply(500) genuinely still works correctly, percent = 10 genuinely survived as part of the real closure.
 
 ![make discount of 10 percent returns a real inner function remembering 10, calling it later genuinely still knows 10](images/python-closures/1786106062267-445811542.png)
 
@@ -84,7 +92,9 @@ A genuine counter closure using nonlocal to increment a remembered count across 
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile shop genuinely creates a separate discount closure for each real festival campaign, festival_10 = make_discount(10), festival_25 = make_discount(25), exactly this topic's real-life example, each one correctly remembering its own distinct percentage independently.
+> **Real-world production example**
+>
+> The Coimbatore textile shop genuinely creates a separate discount closure for each real festival campaign, festival_10 = make_discount(10), festival_25 = make_discount(25), exactly this topic's real-life example, each one correctly remembering its own distinct percentage independently.
 
 ---
 

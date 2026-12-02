@@ -16,15 +16,21 @@ Nothing here introduces a new concept, every single piece below was already cove
 
 ### 1.1 A real-life example
 
-A small fintech startup needed a genuinely reliable way to represent customer bank accounts internally, tracking each account's own balance and owner, enforcing a shared, genuinely consistent minimum balance rule across every account, offering a convenient way to open an account from existing paper records, and validating every single deposit and withdrawal. A single, well-designed BankAccount class, combining every concept this module covered, handled all of this cleanly in one place.
+> **Real-world example**
+>
+> A small fintech startup needed a genuinely reliable way to represent customer bank accounts internally, tracking each account's own balance and owner, enforcing a shared, genuinely consistent minimum balance rule across every account, offering a convenient way to open an account from existing paper records, and validating every single deposit and withdrawal. A single, well-designed BankAccount class, combining every concept this module covered, handled all of this cleanly in one place.
 
 ### 1.2 The business problem
 
-A genuinely real, production-worthy class rarely uses just one of this module's concepts in isolation, it typically needs instance data, shared class-level rules, genuine behavior, and sometimes an alternative way to construct it, all working together.
+> **The business problem**
+>
+> A genuinely real, production-worthy class rarely uses just one of this module's concepts in isolation, it typically needs instance data, shared class-level rules, genuine behavior, and sometimes an alternative way to construct it, all working together.
 
 ### 1.3 Why this concept is needed
 
-Seeing this module's complete toolkit, __init__, instance and class attributes, instance methods, and classmethods and staticmethods, cooperate in one real class, exactly the BankAccount in this topic's real-life example, shows how they genuinely fit together in practice.
+> **Why this concept matters**
+>
+> Seeing this module's complete toolkit, __init__, instance and class attributes, instance methods, and classmethods and staticmethods, cooperate in one real class, exactly the BankAccount in this topic's real-life example, shows how they genuinely fit together in practice.
 
 ---
 
@@ -59,7 +65,9 @@ Exactly this module's fifth topic, a classmethod like from_record() offers a gen
 
 ### 3.1 Step-by-step workflow
 
-Identify the genuine data every object needs, setting it up correctly in __init__.Identify any genuinely shared rule or count, defined as a class attribute.Define instance methods as the safe, intended way to change an object's own data.Add a classmethod for any genuinely convenient alternative construction path needed.
+> **Step-by-step workflow, designing a genuinely complete, real class**
+>
+> Identify the genuine data every object needs, setting it up correctly in __init__.Identify any genuinely shared rule or count, defined as a class attribute.Define instance methods as the safe, intended way to change an object's own data.Add a classmethod for any genuinely convenient alternative construction path needed.
 
 ![init setting up data, instance methods acting on it, class methods and static methods supporting both](images/python-a-real-class-example/1786103482801-146456441.png)
 
@@ -85,7 +93,9 @@ The complete BankAccount class from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-Real banking and fintech software genuinely relies on classes exactly this thorough, combining validated initialization, shared business rules as class attributes, safe instance methods for every state change, and classmethods for importing accounts from legacy systems, all working together in one reliable, well-tested class.
+> **Real-world production example**
+>
+> Real banking and fintech software genuinely relies on classes exactly this thorough, combining validated initialization, shared business rules as class attributes, safe instance methods for every state change, and classmethods for importing accounts from legacy systems, all working together in one reliable, well-tested class.
 
 ---
 

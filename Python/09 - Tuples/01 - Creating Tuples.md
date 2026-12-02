@@ -16,15 +16,21 @@ This might sound like a limitation, but it is genuinely a deliberate feature, a 
 
 ### 1.1 A real-life example
 
-A developer building a mapping application needed to store a city's fixed geographic coordinates, latitude and longitude, values that genuinely should never accidentally change once set. Using a tuple, coordinates = (19.0760, 72.8777), made this guarantee explicit in the code itself, any accidental attempt to modify it would raise an immediate error, exactly the safety a plain list could not offer.
+> **Real-world example**
+>
+> A developer building a mapping application needed to store a city's fixed geographic coordinates, latitude and longitude, values that genuinely should never accidentally change once set. Using a tuple, coordinates = (19.0760, 72.8777), made this guarantee explicit in the code itself, any accidental attempt to modify it would raise an immediate error, exactly the safety a plain list could not offer.
 
 ### 1.2 The business problem
 
-Some genuinely fixed collections of values, like a coordinate pair or a date's year, month, and day, should never accidentally change, and a mutable list offers no protection against that kind of unintended modification.
+> **The business problem**
+>
+> Some genuinely fixed collections of values, like a coordinate pair or a date's year, month, and day, should never accidentally change, and a mutable list offers no protection against that kind of unintended modification.
 
 ### 1.3 Why this concept is needed
 
-A tuple gives you an ordered collection that genuinely cannot be changed after creation, exactly the fixed coordinates in this topic's real-life example, offering a real safety guarantee a list cannot.
+> **Why this concept matters**
+>
+> A tuple gives you an ordered collection that genuinely cannot be changed after creation, exactly the fixed coordinates in this topic's real-life example, offering a real safety guarantee a list cannot.
 
 ---
 
@@ -57,7 +63,9 @@ Exactly Module 8's indexing and slicing syntax works identically on a tuple, coo
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely fixed collection of values that should never change.Create it with parentheses, exactly like a list but with () instead of [].Access items with indexing and slicing, exactly Module 8's familiar syntax.Remember a single-item tuple genuinely needs a trailing comma to be recognized correctly.
+> **Step-by-step workflow, creating and using a tuple**
+>
+> Identify a genuinely fixed collection of values that should never change.Create it with parentheses, exactly like a list but with () instead of [].Access items with indexing and slicing, exactly Module 8's familiar syntax.Remember a single-item tuple genuinely needs a trailing comma to be recognized correctly.
 
 ![A list, square brackets, mutable and changeable, versus a tuple, parentheses, immutable and fixed once created](images/python-creating-tuples/1786101012459-84390279.png)
 
@@ -83,7 +91,9 @@ The fixed geographic coordinates from this topic's real-life example, worked out
 
 ### 5.3 A real-world production example
 
-A function returning multiple genuinely related values, like a database query returning both a status code and a message, commonly returns them together as a tuple, exactly (200, "Success"), a pattern the next topic's tuple unpacking makes genuinely convenient to work with.
+> **Real-world production example**
+>
+> A function returning multiple genuinely related values, like a database query returning both a status code and a message, commonly returns them together as a tuple, exactly (200, "Success"), a pattern the next topic's tuple unpacking makes genuinely convenient to work with.
 
 ---
 

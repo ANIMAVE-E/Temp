@@ -16,15 +16,21 @@ This topic surveys these three genuinely essential, real-world Python libraries,
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely relies on real, specialized machinery, precision scales, automated looms, packing machines, each one expertly built by a manufacturer rather than assembled from raw materials by hand every single time. NumPy for genuinely fast numeric arrays, Pandas for genuinely powerful, real, tabular data, and Requests for genuinely simple, real web communication, play that exact same role for a Python developer, expertly engineered tools rather than built entirely from scratch using Module 8's lists alone.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely relies on real, specialized machinery, precision scales, automated looms, packing machines, each one expertly built by a manufacturer rather than assembled from raw materials by hand every single time. NumPy for genuinely fast numeric arrays, Pandas for genuinely powerful, real, tabular data, and Requests for genuinely simple, real web communication, play that exact same role for a Python developer, expertly engineered tools rather than built entirely from scratch using Module 8's lists alone.
 
 ### 1.2 The business problem
 
-Module 8's lists and Module 10's dictionaries genuinely work fine for small, everyday tasks, but a real, large-scale numeric calculation or a genuinely large, tabular dataset needs far more specialized, real tools.
+> **The business problem**
+>
+> Module 8's lists and Module 10's dictionaries genuinely work fine for small, everyday tasks, but a real, large-scale numeric calculation or a genuinely large, tabular dataset needs far more specialized, real tools.
 
 ### 1.3 Why this concept is needed
 
-NumPy, Pandas, and Requests genuinely give a Python developer expertly built, real tools for numbers, tables, and the web, exactly the textile mill's specialized machinery, rather than reinventing them from this course's basic building blocks.
+> **Why this concept matters**
+>
+> NumPy, Pandas, and Requests genuinely give a Python developer expertly built, real tools for numbers, tables, and the web, exactly the textile mill's specialized machinery, rather than reinventing them from this course's basic building blocks.
 
 ---
 
@@ -58,7 +64,9 @@ pip install numpy pandas requests, exactly Module 17's pip and PyPI topic, genui
 
 ### 3.1 Step-by-step workflow
 
-requests.get(api_url) genuinely fetches real, live data from a web service.pd.DataFrame(response.json()) genuinely turns that real data into a structured, tabular DataFrame.np.mean(dataframe["column"]) genuinely computes a fast, numeric summary using NumPy.Each library genuinely does one real thing well, combined together for one, complete real task.
+> **Step-by-step workflow, exactly a genuinely real, combined task**
+>
+> requests.get(api_url) genuinely fetches real, live data from a web service.pd.DataFrame(response.json()) genuinely turns that real data into a structured, tabular DataFrame.np.mean(dataframe["column"]) genuinely computes a fast, numeric summary using NumPy.Each library genuinely does one real thing well, combined together for one, complete real task.
 
 ![a real everyday Python task, NumPy for numbers Pandas for tables Requests for the web, each one genuinely builds on this course own foundations](images/python-popular-libraries-overview-numpy-pandas-requests/1786107953460-975322654.png)
 
@@ -84,7 +92,9 @@ A Pandas DataFrame genuinely built from a real Module 8 list of dictionaries, fi
 
 ### 5.3 A real-world production example
 
-A Coimbatore textile mill's sales-analysis script genuinely combines all three libraries, requests fetches real, live sales data from an internal API, Pandas organizes it into a genuine, real table, and NumPy computes fast, real statistical summaries.
+> **Real-world production example**
+>
+> A Coimbatore textile mill's sales-analysis script genuinely combines all three libraries, requests fetches real, live sales data from an internal API, Pandas organizes it into a genuine, real table, and NumPy computes fast, real statistical summaries.
 
 ---
 

@@ -16,15 +16,21 @@ This is exactly what turns a class from a passive data container into something 
 
 ### 1.1 A real-life example
 
-A developer's Car class could store is_rented as data, but had no genuine way for the object itself to handle the actual act of renting, the developer kept writing car1.is_rented = True directly everywhere a rental happened, genuinely error-prone and scattered across the codebase. Defining a rent() instance method, letting car1.rent() handle the entire logic, including checking it was not already rented, kept this genuinely important behavior in one clear, reliable place.
+> **Real-world example**
+>
+> A developer's Car class could store is_rented as data, but had no genuine way for the object itself to handle the actual act of renting, the developer kept writing car1.is_rented = True directly everywhere a rental happened, genuinely error-prone and scattered across the codebase. Defining a rent() instance method, letting car1.rent() handle the entire logic, including checking it was not already rented, kept this genuinely important behavior in one clear, reliable place.
 
 ### 1.2 The business problem
 
-Manipulating an object's data directly from many genuinely different places in a program, rather than through the object's own defined behavior, makes it genuinely hard to guarantee that behavior stays consistent and correct everywhere.
+> **The business problem**
+>
+> Manipulating an object's data directly from many genuinely different places in a program, rather than through the object's own defined behavior, makes it genuinely hard to guarantee that behavior stays consistent and correct everywhere.
 
 ### 1.3 Why this concept is needed
 
-An instance method lets an object's own genuine behavior live directly on the class itself, exactly the rent() method fix in this topic's real-life example, keeping important logic consistent and reliable everywhere it is used.
+> **Why this concept matters**
+>
+> An instance method lets an object's own genuine behavior live directly on the class itself, exactly the rent() method fix in this topic's real-life example, keeping important logic consistent and reliable everywhere it is used.
 
 ---
 
@@ -57,7 +63,9 @@ An instance method can genuinely call another instance method on the same object
 
 ### 3.1 Step-by-step workflow
 
-Define def method_name(self, ...): inside the class body, exactly like __init__.Use self.attribute to read or modify the specific object's own data.Call it on a specific object with dot notation, object.method_name().Trust self genuinely refers to exactly that object, never any other.
+> **Step-by-step workflow, defining and calling an instance method**
+>
+> Define def method_name(self, ...): inside the class body, exactly like __init__.Use self.attribute to read or modify the specific object's own data.Call it on a specific object with dot notation, object.method_name().Trust self genuinely refers to exactly that object, never any other.
 
 ![car1 dot rent called, self referring to car1 specifically, only car1 data changing](images/python-instance-methods/1786103314176-685799850.png)
 
@@ -83,7 +91,9 @@ The rent() method fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A BankAccount class's deposit() and withdraw() instance methods, genuinely building on Module 13's validation and exceptions, are the only intended way to change an account's balance, ensuring every single change goes through genuinely consistent, correct validation logic, rather than code elsewhere directly modifying account.balance carelessly.
+> **Real-world production example**
+>
+> A BankAccount class's deposit() and withdraw() instance methods, genuinely building on Module 13's validation and exceptions, are the only intended way to change an account's balance, ensuring every single change goes through genuinely consistent, correct validation logic, rather than code elsewhere directly modifying account.balance carelessly.
 
 ---
 

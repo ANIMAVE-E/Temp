@@ -16,15 +16,21 @@ This topic looks closely at file.write() and file.writelines(), the genuine tool
 
 ### 1.1 A real-life example
 
-A Chennai courier office genuinely writes each new parcel's details into a real dispatch register, choosing a fresh page for a brand new register, or genuinely adding onto today's existing page for one already in use. file.write(), opened in "a" mode, exactly this topic's dispatch.txt example, genuinely adds each new parcel entry onto the end without ever erasing what came before.
+> **Real-world example**
+>
+> A Chennai courier office genuinely writes each new parcel's details into a real dispatch register, choosing a fresh page for a brand new register, or genuinely adding onto today's existing page for one already in use. file.write(), opened in "a" mode, exactly this topic's dispatch.txt example, genuinely adds each new parcel entry onto the end without ever erasing what came before.
 
 ### 1.2 The business problem
 
-Data computed by a program, exactly every example through Module 17, genuinely vanishes the moment the program ends, with no real way for a courier office to keep a permanent dispatch record at all.
+> **The business problem**
+>
+> Data computed by a program, exactly every example through Module 17, genuinely vanishes the moment the program ends, with no real way for a courier office to keep a permanent dispatch record at all.
 
 ### 1.3 Why this concept is needed
 
-file.write() genuinely turns in-memory data into real, permanent bytes on disk, exactly the courier office's dispatch register, letting a program's output genuinely survive beyond a single run.
+> **Why this concept matters**
+>
+> file.write() genuinely turns in-memory data into real, permanent bytes on disk, exactly the courier office's dispatch register, letting a program's output genuinely survive beyond a single run.
 
 ---
 
@@ -57,7 +63,9 @@ Opening in "a" mode genuinely adds new content onto the end of an existing file,
 
 ### 3.1 Step-by-step workflow
 
-Open dispatch.txt in "a" mode, adding onto any existing real record.Call file.write() with the new parcel's details, including a trailing newline.The write is genuinely buffered briefly in memory.Calling close() genuinely flushes it to real, permanent disk storage.
+> **Step-by-step workflow, logging a real parcel dispatch**
+>
+> Open dispatch.txt in "a" mode, adding onto any existing real record.Call file.write() with the new parcel's details, including a trailing newline.The write is genuinely buffered briefly in memory.Calling close() genuinely flushes it to real, permanent disk storage.
 
 ![file dot write of a real line, buffered in memory briefly, flushed to real disk on close](images/python-writing-files/1786105340910-666722757.png)
 
@@ -83,7 +91,9 @@ The exact same three lines, now written in a single writelines() call from a rea
 
 ### 5.3 A real-world production example
 
-A Chennai courier office's dispatch software genuinely opens dispatch.txt in "a" mode for every single new parcel, exactly this topic's real-life example, building a genuine permanent, ever-growing record across many real days of operation.
+> **Real-world production example**
+>
+> A Chennai courier office's dispatch software genuinely opens dispatch.txt in "a" mode for every single new parcel, exactly this topic's real-life example, building a genuine permanent, ever-growing record across many real days of operation.
 
 ---
 

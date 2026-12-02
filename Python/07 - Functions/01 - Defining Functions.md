@@ -16,15 +16,21 @@ This is the single biggest step toward writing genuinely organized, reusable, pr
 
 ### 1.1 A real-life example
 
-A developer building an invoice generator needed to print a formatted greeting for a customer at three genuinely different points in the program, at the start, in the middle, and at the end. Instead of copying and pasting the same three lines of print() code three separate times, they wrote a single greet_customer() function once, then simply called it wherever it was genuinely needed, keeping the entire program shorter and far easier to update later.
+> **Real-world example**
+>
+> A developer building an invoice generator needed to print a formatted greeting for a customer at three genuinely different points in the program, at the start, in the middle, and at the end. Instead of copying and pasting the same three lines of print() code three separate times, they wrote a single greet_customer() function once, then simply called it wherever it was genuinely needed, keeping the entire program shorter and far easier to update later.
 
 ### 1.2 The business problem
 
-Copying and pasting the same block of code every time you need it means updating it later requires finding and fixing every single copy, a genuinely error-prone, tedious process as a program grows.
+> **The business problem**
+>
+> Copying and pasting the same block of code every time you need it means updating it later requires finding and fixing every single copy, a genuinely error-prone, tedious process as a program grows.
 
 ### 1.3 Why this concept is needed
 
-A function lets you write a block of code once, under a name, and run it again from anywhere in your program, exactly the reusable greeting in this topic's invoice generator example.
+> **Why this concept matters**
+>
+> A function lets you write a block of code once, under a name, and run it again from anywhere in your program, exactly the reusable greeting in this topic's invoice generator example.
 
 ---
 
@@ -57,7 +63,9 @@ Python reads your file top to bottom, so a function must genuinely be defined be
 
 ### 3.1 Step-by-step workflow
 
-Write def, a genuinely descriptive name, parentheses, and a colon.Indent the code that should run every time this function is called.Later in your program, call the function by writing its name followed by parentheses.Python runs the function's entire indented block each time it is called.
+> **Step-by-step workflow, defining and calling a function**
+>
+> Write def, a genuinely descriptive name, parentheses, and a colon.Indent the code that should run every time this function is called.Later in your program, call the function by writing its name followed by parentheses.Python runs the function's entire indented block each time it is called.
 
 ![A greet function defined once, then called three separate times](images/python-defining-functions/1786098877070-468932964.png)
 
@@ -83,7 +91,9 @@ The invoice generator greeting from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-Every real web application relies on functions to handle common, repeated tasks, validating an email format, formatting a currency value, sending a notification, each written once as a function and called from dozens of different places throughout the actual application.
+> **Real-world production example**
+>
+> Every real web application relies on functions to handle common, repeated tasks, validating an email format, formatting a currency value, sending a notification, each written once as a function and called from dozens of different places throughout the actual application.
 
 ---
 

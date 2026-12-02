@@ -16,15 +16,21 @@ Understanding when each genuinely fits completes your understanding of methods, 
 
 ### 1.1 A real-life example
 
-A developer wanted a genuinely convenient way to create a Car object directly from a formatted string, "Toyota-Innova", without needing the caller to manually parse it first. A classmethod, Car.from_string("Toyota-Innova"), used cls to correctly create a genuine new instance of whichever class it was called on, and a genuinely separate staticmethod, Car.is_valid_format(text), simply checked the string's format without needing any object or class data at all.
+> **Real-world example**
+>
+> A developer wanted a genuinely convenient way to create a Car object directly from a formatted string, "Toyota-Innova", without needing the caller to manually parse it first. A classmethod, Car.from_string("Toyota-Innova"), used cls to correctly create a genuine new instance of whichever class it was called on, and a genuinely separate staticmethod, Car.is_valid_format(text), simply checked the string's format without needing any object or class data at all.
 
 ### 1.2 The business problem
 
-Some genuinely useful behavior belongs conceptually to a class as a whole, like an alternative way to create an object, or is genuinely unrelated to any specific object or the class's own data entirely, and neither fits naturally as an instance method.
+> **The business problem**
+>
+> Some genuinely useful behavior belongs conceptually to a class as a whole, like an alternative way to create an object, or is genuinely unrelated to any specific object or the class's own data entirely, and neither fits naturally as an instance method.
 
 ### 1.3 Why this concept is needed
 
-Class methods and static methods let you define behavior genuinely tied to the class itself, or genuinely tied to neither, exactly the alternative constructor and format checker in this topic's real-life example.
+> **Why this concept matters**
+>
+> Class methods and static methods let you define behavior genuinely tied to the class itself, or genuinely tied to neither, exactly the alternative constructor and format checker in this topic's real-life example.
 
 ---
 
@@ -58,7 +64,9 @@ Use an instance method, from the previous topic, when you genuinely need self, a
 
 ### 3.1 Step-by-step workflow
 
-Ask if this behavior genuinely needs one specific object's data, use an instance method.Ask if it genuinely needs the class itself, like creating a new instance, use @classmethod with cls.Ask if it genuinely needs neither, use @staticmethod.Call each the same way, through the class or an object, Python handles the distinction automatically.
+> **Step-by-step workflow, choosing the right method type**
+>
+> Ask if this behavior genuinely needs one specific object's data, use an instance method.Ask if it genuinely needs the class itself, like creating a new instance, use @classmethod with cls.Ask if it genuinely needs neither, use @staticmethod.Call each the same way, through the class or an object, Python handles the distinction automatically.
 
 ![An instance method using self for one object data, a class method using cls for the class itself](images/python-class-methods-and-static-methods/1786103378065-592385650.png)
 
@@ -84,7 +92,9 @@ The alternative constructor and format checker from this topic's real-life examp
 
 ### 5.3 A real-world production example
 
-A DateHelper class commonly offers classmethods like DateHelper.from_timestamp() and DateHelper.today() as genuinely convenient alternative ways to create a date object, alongside static methods like DateHelper.is_weekend(date) that check something related to dates but need genuinely no date object of their own to operate on.
+> **Real-world production example**
+>
+> A DateHelper class commonly offers classmethods like DateHelper.from_timestamp() and DateHelper.today() as genuinely convenient alternative ways to create a date object, alongside static methods like DateHelper.is_weekend(date) that check something related to dates but need genuinely no date object of their own to operate on.
 
 ---
 

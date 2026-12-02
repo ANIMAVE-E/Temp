@@ -16,15 +16,21 @@ This topic explains exactly what the interpreter and the REPL are, how they diff
 
 ### 1.1 A real-life example
 
-A developer was not sure exactly how Python's upper() method behaved with numbers mixed into a string. Instead of opening a new file, writing code, and running it, they simply opened the REPL, typed "abc123".upper(), and saw the answer instantly. This kind of quick check happens dozens of times a day for working developers, and the REPL makes it nearly instant.
+> **Real-world example**
+>
+> A developer was not sure exactly how Python's upper() method behaved with numbers mixed into a string. Instead of opening a new file, writing code, and running it, they simply opened the REPL, typed "abc123".upper(), and saw the answer instantly. This kind of quick check happens dozens of times a day for working developers, and the REPL makes it nearly instant.
 
 ### 1.2 The business problem
 
-Creating, saving, and running a whole file just to test one small idea, like how a single function behaves, wastes real time when you are simply trying to confirm something quickly.
+> **The business problem**
+>
+> Creating, saving, and running a whole file just to test one small idea, like how a single function behaves, wastes real time when you are simply trying to confirm something quickly.
 
 ### 1.3 Why this concept is needed
 
-The REPL lets you type a single line of Python and see its result immediately, making it the fastest way to test an idea, check how something behaves, or learn a new piece of syntax.
+> **Why this concept matters**
+>
+> The REPL lets you type a single line of Python and see its result immediately, making it the fastest way to test an idea, check how something behaves, or learn a new piece of syntax.
 
 ---
 
@@ -57,7 +63,9 @@ You leave the REPL by typing exit() or quit(), or by pressing Ctrl+D on macOS an
 
 ### 3.1 Step-by-step workflow
 
-Open your terminal and type python to start the REPL.Type any single line of Python code and press Enter.The REPL immediately evaluates it and prints the result, if there is one.Keep typing more lines, building on variables from earlier in the same session, until you exit.
+> **Step-by-step workflow, using the REPL**
+>
+> Open your terminal and type python to start the REPL.Type any single line of Python code and press Enter.The REPL immediately evaluates it and prints the result, if there is one.Keep typing more lines, building on variables from earlier in the same session, until you exit.
 
 ![The REPL reading your input, evaluating it, printing the result, then looping back for more](images/python-python-interpreter-and-repl/1786096300357-44929143.png)
 
@@ -83,7 +91,9 @@ Defining a variable in the REPL, then using it in a calculation on the very next
 
 ### 5.3 A real-world production example
 
-Data scientists commonly use an enhanced REPL called IPython, which adds features like colored output and command history, to explore a dataset interactively before writing the final, polished analysis script.
+> **Real-world production example**
+>
+> Data scientists commonly use an enhanced REPL called IPython, which adds features like colored output and command history, to explore a dataset interactively before writing the final, polished analysis script.
 
 ---
 

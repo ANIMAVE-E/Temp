@@ -16,15 +16,21 @@ Sorting real data rarely means simply sorting plain numbers or strings, it usual
 
 ### 1.1 A real-life example
 
-An online store needed to sort its products by price, from cheapest to most expensive, but each product was genuinely a dictionary with several fields, name, price, and stock, not just a plain number Python could sort directly. Using sorted(products, key=lambda p: p["price"]) told Python exactly which field to genuinely compare, sorting the full product records correctly by price while keeping every other field intact.
+> **Real-world example**
+>
+> An online store needed to sort its products by price, from cheapest to most expensive, but each product was genuinely a dictionary with several fields, name, price, and stock, not just a plain number Python could sort directly. Using sorted(products, key=lambda p: p["price"]) told Python exactly which field to genuinely compare, sorting the full product records correctly by price while keeping every other field intact.
 
 ### 1.2 The business problem
 
-Real data is rarely just plain numbers or strings, it is usually genuinely structured records, and sorting that data correctly means telling Python exactly which specific field to compare, not comparing the whole record directly.
+> **The business problem**
+>
+> Real data is rarely just plain numbers or strings, it is usually genuinely structured records, and sorting that data correctly means telling Python exactly which specific field to compare, not comparing the whole record directly.
 
 ### 1.3 Why this concept is needed
 
-Sorting with a key function lets you order genuinely structured data by one specific field, exactly the price sort in this topic's real-life example, without needing the data itself to be directly comparable.
+> **Why this concept matters**
+>
+> Sorting with a key function lets you order genuinely structured data by one specific field, exactly the price sort in this topic's real-life example, without needing the data itself to be directly comparable.
 
 ---
 
@@ -57,7 +63,9 @@ reverse=True sorts in descending order instead of ascending, and a key function 
 
 ### 3.1 Step-by-step workflow
 
-Decide whether you want to sort in place, .sort(), or get a genuinely new list, sorted().Write a lambda function, from Module 7, that returns the exact field to compare.Pass it as the key parameter.Add reverse=True if you genuinely need descending order instead.
+> **Step-by-step workflow, sorting structured data**
+>
+> Decide whether you want to sort in place, .sort(), or get a genuinely new list, sorted().Write a lambda function, from Module 7, that returns the exact field to compare.Pass it as the key parameter.Add reverse=True if you genuinely need descending order instead.
 
 ![A default sort comparing items directly, versus sorting with a key comparing whatever the key function returns instead](images/python-sorting-lists/1786100929488-456893842.png)
 
@@ -83,7 +91,9 @@ The product price sorting example from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-A job listing website sorts postings by a combination of relevance score and posting date, using a key function returning a tuple of both values, letting the platform rank the genuinely most relevant, most recent listings at the very top for every search a user performs.
+> **Real-world production example**
+>
+> A job listing website sorts postings by a combination of relevance score and posting date, using a key function returning a tuple of both values, letting the platform rank the genuinely most relevant, most recent listings at the very top for every search a user performs.
 
 ---
 

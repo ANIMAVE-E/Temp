@@ -16,15 +16,21 @@ This is the right tool when you genuinely do not know in advance how many times 
 
 ### 1.1 A real-life example
 
-A simple number guessing game needed to keep asking the player to guess a secret number until they genuinely got it right, with no way to know in advance how many attempts that would take. A while loop, checking while guess != secret_number:, kept the game running exactly as many times as needed, ending naturally the moment the player finally guessed correctly.
+> **Real-world example**
+>
+> A simple number guessing game needed to keep asking the player to guess a secret number until they genuinely got it right, with no way to know in advance how many attempts that would take. A while loop, checking while guess != secret_number:, kept the game running exactly as many times as needed, ending naturally the moment the player finally guessed correctly.
 
 ### 1.2 The business problem
 
-A for loop needs a known collection to loop over, but many real situations need to repeat until a genuinely uncertain condition changes, with no way to know the exact number of repetitions in advance.
+> **The business problem**
+>
+> A for loop needs a known collection to loop over, but many real situations need to repeat until a genuinely uncertain condition changes, with no way to know the exact number of repetitions in advance.
 
 ### 1.3 Why this concept is needed
 
-The while loop repeats as long as a condition stays true, exactly the guessing game in this topic's real-life example, letting your program keep going until something genuinely changes, with no fixed count needed.
+> **Why this concept matters**
+>
+> The while loop repeats as long as a condition stays true, exactly the guessing game in this topic's real-life example, letting your program keep going until something genuinely changes, with no fixed count needed.
 
 ---
 
@@ -57,7 +63,9 @@ If nothing inside the loop ever changes the condition, the while loop runs forev
 
 ### 3.1 Step-by-step workflow
 
-Write while, followed by a condition, and a colon.Indent the code that should repeat while that condition stays true.Make sure something inside the block genuinely can change the condition eventually.Python stops the loop the very next time it checks and finds the condition false.
+> **Step-by-step workflow, writing a while loop safely**
+>
+> Write while, followed by a condition, and a colon.Indent the code that should repeat while that condition stays true.Make sure something inside the block genuinely can change the condition eventually.Python stops the loop the very next time it checks and finds the condition false.
 
 ![A condition checked, the block running and rechecking while true, the loop ending once false](images/python-while-loop/1786098470600-162734442.png)
 
@@ -83,7 +91,9 @@ The number guessing game from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A server application uses a while loop to keep listening for incoming requests indefinitely, running while True: with an internal condition that could eventually stop it, exactly the same "keep going until something changes" pattern this topic teaches, applied to real, always-running production software.
+> **Real-world production example**
+>
+> A server application uses a while loop to keep listening for incoming requests indefinitely, running while True: with an internal condition that could eventually stop it, exactly the same "keep going until something changes" pattern this topic teaches, applied to real, always-running production software.
 
 ---
 

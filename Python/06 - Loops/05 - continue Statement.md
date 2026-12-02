@@ -16,15 +16,21 @@ This is exactly the tool for "skip this one specific item, but keep processing e
 
 ### 1.1 A real-life example
 
-A system processing a list of orders needed to skip any order that had already been cancelled, without stopping the processing of every other, genuinely valid order in the list. Using continue the moment a cancelled order was detected skipped straight to the next order immediately, while every other valid order in the entire list still got processed normally.
+> **Real-world example**
+>
+> A system processing a list of orders needed to skip any order that had already been cancelled, without stopping the processing of every other, genuinely valid order in the list. Using continue the moment a cancelled order was detected skipped straight to the next order immediately, while every other valid order in the entire list still got processed normally.
 
 ### 1.2 The business problem
 
-Sometimes a specific item in a loop should genuinely be skipped, not because the entire loop should stop, but because that one particular item does not need, or should not receive, the usual processing.
+> **The business problem**
+>
+> Sometimes a specific item in a loop should genuinely be skipped, not because the entire loop should stop, but because that one particular item does not need, or should not receive, the usual processing.
 
 ### 1.3 Why this concept is needed
 
-continue lets you skip the rest of the current loop pass and move directly to the next item, exactly the cancelled order skip in this topic's real-life example, without stopping the entire loop.
+> **Why this concept matters**
+>
+> continue lets you skip the rest of the current loop pass and move directly to the next item, exactly the cancelled order skip in this topic's real-life example, without stopping the entire loop.
 
 ---
 
@@ -57,7 +63,9 @@ continue behaves identically whether used inside a for loop or a while loop, alw
 
 ### 3.1 Step-by-step workflow
 
-Write your for or while loop normally.Inside it, check the specific condition that means this item should genuinely be skipped.Call continue inside that if statement.Python immediately moves to the next item, skipping any remaining code in the current pass.
+> **Step-by-step workflow, skipping an item with continue**
+>
+> Write your for or while loop normally.Inside it, check the specific condition that means this item should genuinely be skipped.Call continue inside that if statement.Python immediately moves to the next item, skipping any remaining code in the current pass.
 
 ![break exiting the entire loop versus continue skipping one item while the loop keeps going](images/python-continue-statement/1786098630902-474806992.png)
 
@@ -83,7 +91,9 @@ The cancelled order skip from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-An email sending system looping through a mailing list uses continue to skip any address flagged as unsubscribed, while still sending the email normally to every other, genuinely subscribed recipient in the exact same loop.
+> **Real-world production example**
+>
+> An email sending system looping through a mailing list uses continue to skip any address flagged as unsubscribed, while still sending the email normally to every other, genuinely subscribed recipient in the exact same loop.
 
 ---
 

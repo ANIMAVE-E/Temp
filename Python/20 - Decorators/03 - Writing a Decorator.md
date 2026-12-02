@@ -16,15 +16,21 @@ This topic covers writing your own decorator from scratch, combining the previou
 
 ### 1.1 A real-life example
 
-A Coimbatore security agency genuinely adds a metal detector check before letting anyone into a real event, the event itself genuinely still proceeds exactly as originally planned, security is simply wrapped around the entrance. @log_calls, written directly above def process_order(order_id):, genuinely wraps process_order with extra logging behavior the exact same way, process_order itself genuinely still runs exactly as written, logging just happens automatically around it.
+> **Real-world example**
+>
+> A Coimbatore security agency genuinely adds a metal detector check before letting anyone into a real event, the event itself genuinely still proceeds exactly as originally planned, security is simply wrapped around the entrance. @log_calls, written directly above def process_order(order_id):, genuinely wraps process_order with extra logging behavior the exact same way, process_order itself genuinely still runs exactly as written, logging just happens automatically around it.
 
 ### 1.2 The business problem
 
-Adding genuinely repeated behavior, logging, timing, or a security check, directly inside every single function that needs it means real duplication and a genuine risk of forgetting it somewhere.
+> **The business problem**
+>
+> Adding genuinely repeated behavior, logging, timing, or a security check, directly inside every single function that needs it means real duplication and a genuine risk of forgetting it somewhere.
 
 ### 1.3 Why this concept is needed
 
-A decorator genuinely wraps extra behavior around a function without touching its own real code at all, exactly the security agency's metal detector wrapped around an event that proceeds entirely unchanged.
+> **Why this concept matters**
+>
+> A decorator genuinely wraps extra behavior around a function without touching its own real code at all, exactly the security agency's metal detector wrapped around an event that proceeds entirely unchanged.
 
 ---
 
@@ -58,7 +64,9 @@ Inside wrapper, func(*args, **kwargs) genuinely calls the real, original functio
 
 ### 3.1 Step-by-step workflow
 
-Define log_calls(func), a genuine function accepting another function.Inside it, define wrapper(*args, **kwargs), which genuinely logs, then calls func(*args, **kwargs).log_calls genuinely returns wrapper.@log_calls above process_order genuinely replaces it with wrapper, calling process_order() now genuinely runs wrapper instead.
+> **Step-by-step workflow, exactly what a decorator genuinely does**
+>
+> Define log_calls(func), a genuine function accepting another function.Inside it, define wrapper(*args, **kwargs), which genuinely logs, then calls func(*args, **kwargs).log_calls genuinely returns wrapper.@log_calls above process_order genuinely replaces it with wrapper, calling process_order() now genuinely runs wrapper instead.
 
 ![at log calls above a function, Python genuinely passes the function into log calls, returns a wrapper that logs then calls the real original](images/python-writing-a-decorator/1786106123981-426054900.png)
 
@@ -84,7 +92,9 @@ A @timer decorator genuinely measuring and printing how long a function actually
 
 ### 5.3 A real-world production example
 
-The Coimbatore security agency's order-processing system genuinely applies @log_calls above every real function handling a customer order, exactly this topic's real-life example, automatically logging every single call without touching each function's own real internal code at all.
+> **Real-world production example**
+>
+> The Coimbatore security agency's order-processing system genuinely applies @log_calls above every real function handling a customer order, exactly this topic's real-life example, automatically logging every single call without touching each function's own real internal code at all.
 
 ---
 

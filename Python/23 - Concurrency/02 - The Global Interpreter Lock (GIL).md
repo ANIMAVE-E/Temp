@@ -16,15 +16,21 @@ This topic explains the GIL directly, the genuine, real reason behind the previo
 
 ### 1.1 A real-life example
 
-A Coimbatore courier office genuinely has only one single official approval stamp, even with three staff members simultaneously handling three separate customers, genuinely only one of them can physically hold and use that real stamp at any given moment, the other two must genuinely wait their turn for it specifically. The GIL genuinely works the same way inside Python, even with several real threads created via the previous topic, only one can actually execute Python code at any single moment, the rest genuinely wait their turn.
+> **Real-world example**
+>
+> A Coimbatore courier office genuinely has only one single official approval stamp, even with three staff members simultaneously handling three separate customers, genuinely only one of them can physically hold and use that real stamp at any given moment, the other two must genuinely wait their turn for it specifically. The GIL genuinely works the same way inside Python, even with several real threads created via the previous topic, only one can actually execute Python code at any single moment, the rest genuinely wait their turn.
 
 ### 1.2 The business problem
 
-The previous topic's threading genuinely appeared to run several tasks at once, but for genuinely CPU-heavy work, a real calculation rather than waiting, that appearance turns out to be misleading.
+> **The business problem**
+>
+> The previous topic's threading genuinely appeared to run several tasks at once, but for genuinely CPU-heavy work, a real calculation rather than waiting, that appearance turns out to be misleading.
 
 ### 1.3 Why this concept is needed
 
-Understanding the GIL genuinely explains exactly why the previous topic's threading helps waiting-bound work but not raw computation, exactly the courier office's single, shared approval stamp limiting genuinely simultaneous use.
+> **Why this concept matters**
+>
+> Understanding the GIL genuinely explains exactly why the previous topic's threading helps waiting-bound work but not raw computation, exactly the courier office's single, shared approval stamp limiting genuinely simultaneous use.
 
 ---
 
@@ -57,7 +63,9 @@ A genuinely CPU-heavy calculation never releases the GIL while actually computin
 
 ### 3.1 Step-by-step workflow
 
-Two threads genuinely start, each running a heavy real calculation.Thread A genuinely acquires the GIL and starts computing.Thread B genuinely waits, unable to run any Python code until the GIL is released.Python genuinely switches the GIL between them periodically, but total real work never speeds up.
+> **Step-by-step workflow, exactly what the GIL genuinely does**
+>
+> Two threads genuinely start, each running a heavy real calculation.Thread A genuinely acquires the GIL and starts computing.Thread B genuinely waits, unable to run any Python code until the GIL is released.Python genuinely switches the GIL between them periodically, but total real work never speeds up.
 
 ![two threads doing heavy math, GIL genuinely lets only one hold it at once, no real speedup they genuinely take turns](images/python-the-global-interpreter-lock-gil/1786107058661-432334575.png)
 
@@ -83,7 +91,9 @@ The previous topic's waiting-bound example, and this topic's CPU-bound example, 
 
 ### 5.3 A real-world production example
 
-A Coimbatore courier company's route-optimization script, genuinely CPU-heavy real computation, gains no real speedup from threading, exactly this topic's core lesson, and would genuinely need the very next topic's multiprocessing instead.
+> **Real-world production example**
+>
+> A Coimbatore courier company's route-optimization script, genuinely CPU-heavy real computation, gains no real speedup from threading, exactly this topic's core lesson, and would genuinely need the very next topic's multiprocessing instead.
 
 ---
 

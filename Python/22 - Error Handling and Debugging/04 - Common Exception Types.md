@@ -16,15 +16,21 @@ This topic catalogs these seven genuine, most common exception types directly, b
 
 ### 1.1 A real-life example
 
-A Coimbatore mechanic genuinely recognizes a car's specific real problem almost instantly from its particular sound alone, a grinding noise genuinely means one thing, a rattling noise genuinely means something else entirely, years of real, repeated experience make each sound instantly recognizable without needing to open the hood every single time. A Python developer genuinely develops the exact same real instinct, seeing "TypeError" instantly narrows the real cause to a wrong data type, seeing "KeyError" instantly narrows it to a genuinely missing dictionary key.
+> **Real-world example**
+>
+> A Coimbatore mechanic genuinely recognizes a car's specific real problem almost instantly from its particular sound alone, a grinding noise genuinely means one thing, a rattling noise genuinely means something else entirely, years of real, repeated experience make each sound instantly recognizable without needing to open the hood every single time. A Python developer genuinely develops the exact same real instinct, seeing "TypeError" instantly narrows the real cause to a wrong data type, seeing "KeyError" instantly narrows it to a genuinely missing dictionary key.
 
 ### 1.2 The business problem
 
-A genuinely unfamiliar error message forces a developer to read carefully and reason from scratch every single time, exactly the mechanic who has never actually heard a particular sound before.
+> **The business problem**
+>
+> A genuinely unfamiliar error message forces a developer to read carefully and reason from scratch every single time, exactly the mechanic who has never actually heard a particular sound before.
 
 ### 1.3 Why this concept is needed
 
-Recognizing this handful of genuine, recurring exception types instantly, exactly the mechanic's trained ear, dramatically speeds up real debugging across this entire course's worth of Python code.
+> **Why this concept matters**
+>
+> Recognizing this handful of genuine, recurring exception types instantly, exactly the mechanic's trained ear, dramatically speeds up real debugging across this entire course's worth of Python code.
 
 ---
 
@@ -62,7 +68,9 @@ AttributeError genuinely means an object lacks the real attribute or method bein
 
 ### 3.1 Step-by-step workflow
 
-An error message genuinely appears, its exception type name shown first.Match it against this topic's table, exactly seeing "KeyError" immediately.Recognize the real, likely cause, a genuinely missing dictionary key.Check that exact spot in the code first, before reading the rest of the real traceback.
+> **Step-by-step workflow, genuinely recognizing an error fast**
+>
+> An error message genuinely appears, its exception type name shown first.Match it against this topic's table, exactly seeing "KeyError" immediately.Recognize the real, likely cause, a genuinely missing dictionary key.Check that exact spot in the code first, before reading the rest of the real traceback.
 
 ![an error message appears, its genuine type name is the first fastest clue, recognizing it narrows down the real cause immediately](images/python-common-exception-types/1786106872050-740804437.png)
 
@@ -88,7 +96,9 @@ A single Module 13 try/except catching several genuinely different exception typ
 
 ### 5.3 A real-world production example
 
-A Coimbatore mechanic's booking system genuinely catches KeyError for a missing real customer field, ValueError for an invalid real phone number format, and FileNotFoundError for a missing real service record, exactly this topic's catalog, each handled with its own genuinely clear, specific real message.
+> **Real-world production example**
+>
+> A Coimbatore mechanic's booking system genuinely catches KeyError for a missing real customer field, ValueError for an invalid real phone number format, and FileNotFoundError for a missing real service record, exactly this topic's catalog, each handled with its own genuinely clear, specific real message.
 
 ---
 

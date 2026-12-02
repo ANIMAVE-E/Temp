@@ -16,15 +16,21 @@ This topic covers pytest, a genuinely popular, widely favored real alternative t
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely trains a new quality inspector faster with a short, plain real checklist rather than a thick, formal procedures manual, both genuinely verify the exact same real things, weight, color, tensile strength, one simply takes far less effort to actually write and read every single day. def test_discount_applies_correctly(): assert calculate_discount(100, 10) == 90 genuinely achieves the exact same real verification as the previous topic's unittest class, in far fewer real lines.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely trains a new quality inspector faster with a short, plain real checklist rather than a thick, formal procedures manual, both genuinely verify the exact same real things, weight, color, tensile strength, one simply takes far less effort to actually write and read every single day. def test_discount_applies_correctly(): assert calculate_discount(100, 10) == 90 genuinely achieves the exact same real verification as the previous topic's unittest class, in far fewer real lines.
 
 ### 1.2 The business problem
 
-The previous topic's unittest.TestCase, self.assertEqual(), and the required real class structure genuinely add noticeable ceremony for even the simplest, most straightforward possible check.
+> **The business problem**
+>
+> The previous topic's unittest.TestCase, self.assertEqual(), and the required real class structure genuinely add noticeable ceremony for even the simplest, most straightforward possible check.
 
 ### 1.3 Why this concept is needed
 
-pytest genuinely lets a test be written as a plain function with a plain assert, exactly the textile mill's quicker checklist, dramatically reducing the previous topic's real, required ceremony.
+> **Why this concept matters**
+>
+> pytest genuinely lets a test be written as a plain function with a plain assert, exactly the textile mill's quicker checklist, dramatically reducing the previous topic's real, required ceremony.
 
 ---
 
@@ -58,7 +64,9 @@ Running pytest directly in the terminal genuinely discovers and runs every test_
 
 ### 3.1 Step-by-step workflow
 
-pip install pytest, exactly Module 17's pip, one real, one-time setup step.Write def test_something(): with a plain assert inside, in a file genuinely named test_*.py.Run pytest in the terminal, no unittest.main() or class required at all.pytest genuinely discovers, runs, and clearly reports every matching test function.
+> **Step-by-step workflow, exactly what pytest genuinely does**
+>
+> pip install pytest, exactly Module 17's pip, one real, one-time setup step.Write def test_something(): with a plain assert inside, in a file genuinely named test_*.py.Run pytest in the terminal, no unittest.main() or class required at all.pytest genuinely discovers, runs, and clearly reports every matching test function.
 
 ![pytest command runs, genuinely finds every test underscore function, clear genuinely readable pass fail output per test](images/python-pytest-basics/1786107444205-70466585.png)
 
@@ -84,7 +92,9 @@ pytest.raises(), genuinely pytest's own equivalent of the previous topic's asser
 
 ### 5.3 A real-world production example
 
-The previous topic's TestPricing suite, testing Module 17's pricing.py, is genuinely rewritten here as plain pytest functions, exactly this topic's core comparison, achieving the exact same real verification with noticeably less code.
+> **Real-world production example**
+>
+> The previous topic's TestPricing suite, testing Module 17's pricing.py, is genuinely rewritten here as plain pytest functions, exactly this topic's core comparison, achieving the exact same real verification with noticeably less code.
 
 ---
 

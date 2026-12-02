@@ -16,15 +16,21 @@ This topic covers json.dump, json.load, json.dumps, and json.loads, the genuine 
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company's real parcel record genuinely nests a sender, a receiver, and a real list of package contents all together, something a flat CSV row from the previous topic genuinely cannot represent at all. json.dump(parcel_record, file), where parcel_record is a genuine nested Python dictionary, exactly Module 10's nested dictionaries, writes that entire real structure to disk intact, ready to be genuinely read back exactly as it was.
+> **Real-world example**
+>
+> A Coimbatore courier company's real parcel record genuinely nests a sender, a receiver, and a real list of package contents all together, something a flat CSV row from the previous topic genuinely cannot represent at all. json.dump(parcel_record, file), where parcel_record is a genuine nested Python dictionary, exactly Module 10's nested dictionaries, writes that entire real structure to disk intact, ready to be genuinely read back exactly as it was.
 
 ### 1.2 The business problem
 
-A genuinely nested Python structure, a dictionary containing a real list of dictionaries, exactly Module 10's nested dictionaries, has no real way to be written as a flat CSV row at all.
+> **The business problem**
+>
+> A genuinely nested Python structure, a dictionary containing a real list of dictionaries, exactly Module 10's nested dictionaries, has no real way to be written as a flat CSV row at all.
 
 ### 1.3 Why this concept is needed
 
-JSON genuinely preserves real nested structure, exactly the Coimbatore courier company's sender-receiver-contents record, converting a Python dictionary to text and back without losing any of that real structure at all.
+> **Why this concept matters**
+>
+> JSON genuinely preserves real nested structure, exactly the Coimbatore courier company's sender-receiver-contents record, converting a Python dictionary to text and back without losing any of that real structure at all.
 
 ---
 
@@ -58,7 +64,9 @@ A Python dict genuinely becomes a JSON object, a Module 8 list genuinely becomes
 
 ### 3.1 Step-by-step workflow
 
-Build parcel_record as a genuine nested Python dictionary, exactly Module 10's nested dictionaries.with open("parcel.json", "w") as file: opens it, exactly the with statement topic's pattern.json.dump(parcel_record, file) writes it as real JSON text.json.load(file), in a fresh with block, genuinely rebuilds the exact same nested dictionary later.
+> **Step-by-step workflow, saving the courier company's parcel record**
+>
+> Build parcel_record as a genuine nested Python dictionary, exactly Module 10's nested dictionaries.with open("parcel.json", "w") as file: opens it, exactly the with statement topic's pattern.json.dump(parcel_record, file) writes it as real JSON text.json.load(file), in a fresh with block, genuinely rebuilds the exact same nested dictionary later.
 
 ![json dot dump on a real dict, written as genuine JSON text, json dot load rebuilds the exact same dict](images/python-working-with-json-files/1786105513851-404461.png)
 
@@ -84,7 +92,9 @@ A genuinely nested dictionary, containing a real list of dictionaries inside it,
 
 ### 5.3 A real-world production example
 
-A Coimbatore courier company's booking system genuinely saves each parcel record, sender, receiver, and a real list of package contents, as its own parcel.json file, exactly this topic's real-life example, later reading it back to print a full, correctly nested dispatch slip.
+> **Real-world production example**
+>
+> A Coimbatore courier company's booking system genuinely saves each parcel record, sender, receiver, and a real list of package contents, as its own parcel.json file, exactly this topic's real-life example, later reading it back to print a full, correctly nested dispatch slip.
 
 ---
 

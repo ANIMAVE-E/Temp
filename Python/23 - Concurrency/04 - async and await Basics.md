@@ -16,15 +16,21 @@ This topic introduces async and await, a genuinely third, distinct approach to c
 
 ### 1.1 A real-life example
 
-A single Coimbatore courier office receptionist genuinely handles several ongoing customer conversations entirely by herself, moving to whichever customer is genuinely ready to talk right now, while others are still thinking or filling out a real form, without ever hiring extra real staff, exactly one real person managing many waiting conversations. async def check_status(): await fetch_data() genuinely does the same thing, one single thread switching between several waiting real tasks, without the previous two topics' overhead of extra threads or processes.
+> **Real-world example**
+>
+> A single Coimbatore courier office receptionist genuinely handles several ongoing customer conversations entirely by herself, moving to whichever customer is genuinely ready to talk right now, while others are still thinking or filling out a real form, without ever hiring extra real staff, exactly one real person managing many waiting conversations. async def check_status(): await fetch_data() genuinely does the same thing, one single thread switching between several waiting real tasks, without the previous two topics' overhead of extra threads or processes.
 
 ### 1.2 The business problem
 
-The previous two topics' threading and multiprocessing both genuinely carry real overhead, creating a new thread or process for every single waiting task feels genuinely heavy for something as light as one network request.
+> **The business problem**
+>
+> The previous two topics' threading and multiprocessing both genuinely carry real overhead, creating a new thread or process for every single waiting task feels genuinely heavy for something as light as one network request.
 
 ### 1.3 Why this concept is needed
 
-async and await genuinely let one single thread manage many waiting tasks efficiently, exactly the receptionist juggling several conversations herself, without the previous two topics' real thread or process overhead.
+> **Why this concept matters**
+>
+> async and await genuinely let one single thread manage many waiting tasks efficiently, exactly the receptionist juggling several conversations herself, without the previous two topics' real thread or process overhead.
 
 ---
 
@@ -57,7 +63,9 @@ await can genuinely only be used inside a function defined with async def, this 
 
 ### 3.1 Step-by-step workflow
 
-async def check_status(vehicle_id): defines a genuine coroutine.Inside it, await asyncio.sleep(1) genuinely simulates a real wait.While genuinely paused waiting, another coroutine can actually run on the exact same single thread.Once the wait genuinely finishes, execution resumes right where it paused.
+> **Step-by-step workflow, the receptionist juggling several conversations**
+>
+> async def check_status(vehicle_id): defines a genuine coroutine.Inside it, await asyncio.sleep(1) genuinely simulates a real wait.While genuinely paused waiting, another coroutine can actually run on the exact same single thread.Once the wait genuinely finishes, execution resumes right where it paused.
 
 ![await a slow real operation, genuinely yields control while waiting, another task genuinely runs during that exact wait](images/python-async-and-await-basics/1786107173947-204368136.png)
 
@@ -83,7 +91,9 @@ Two coroutines genuinely defined, called individually to show that calling one a
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier office's single receptionist genuinely handles several customer status checks using async def and await, exactly this topic's real-life example, switching between them efficiently without the previous two topics' extra thread or process overhead.
+> **Real-world production example**
+>
+> The Coimbatore courier office's single receptionist genuinely handles several customer status checks using async def and await, exactly this topic's real-life example, switching between them efficiently without the previous two topics' extra thread or process overhead.
 
 ---
 

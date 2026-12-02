@@ -16,15 +16,21 @@ This is a genuinely crucial distinction, printing shows something to a human, re
 
 ### 1.1 A real-life example
 
-A developer wrote a function that printed a calculated tax amount directly, but then genuinely needed to use that tax amount in a later calculation elsewhere in the program, and had no way to actually get it back, printing had only shown it on screen, not given the program a usable value. Rewriting the function to return tax_amount instead of printing it let the caller store the actual result in a variable and use it in further calculations, exactly what printing alone could never provide.
+> **Real-world example**
+>
+> A developer wrote a function that printed a calculated tax amount directly, but then genuinely needed to use that tax amount in a later calculation elsewhere in the program, and had no way to actually get it back, printing had only shown it on screen, not given the program a usable value. Rewriting the function to return tax_amount instead of printing it let the caller store the actual result in a variable and use it in further calculations, exactly what printing alone could never provide.
 
 ### 1.2 The business problem
 
-A function that only prints its result is genuinely a dead end, the value shown on screen cannot be stored, combined with other data, or used anywhere else in the program.
+> **The business problem**
+>
+> A function that only prints its result is genuinely a dead end, the value shown on screen cannot be stored, combined with other data, or used anywhere else in the program.
 
 ### 1.3 Why this concept is needed
 
-return sends an actual, usable value back to whatever called the function, exactly the tax amount fix in this topic's real-life example, letting that result be stored and used further, unlike print() alone.
+> **Why this concept matters**
+>
+> return sends an actual, usable value back to whatever called the function, exactly the tax amount fix in this topic's real-life example, letting that result be stored and used further, unlike print() alone.
 
 ---
 
@@ -57,7 +63,9 @@ The moment Python reaches a return statement, the function stops running entirel
 
 ### 3.1 Step-by-step workflow
 
-Calculate or determine the value your function should genuinely produce.Write return, followed by that value or expression.When calling the function, assign the call to a variable to capture the returned value.Use that variable anywhere afterward, exactly like any other real value.
+> **Step-by-step workflow, using return correctly**
+>
+> Calculate or determine the value your function should genuinely produce.Write return, followed by that value or expression.When calling the function, assign the call to a variable to capture the returned value.Use that variable anywhere afterward, exactly like any other real value.
 
 ![A function computing a result, return sending it back, the caller storing or using it](images/python-return-values/1786099159266-808542978.png)
 
@@ -83,7 +91,9 @@ The tax calculation fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A function validating a user's email format returns True or False rather than printing anything at all, letting the calling code decide exactly what to do with that result, show an error, proceed with registration, or log the attempt, exactly the flexible, composable design return values enable.
+> **Real-world production example**
+>
+> A function validating a user's email format returns True or False rather than printing anything at all, letting the calling code decide exactly what to do with that result, show an error, proceed with registration, or log the attempt, exactly the flexible, composable design return values enable.
 
 ---
 

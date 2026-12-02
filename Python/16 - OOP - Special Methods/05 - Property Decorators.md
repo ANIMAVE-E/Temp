@@ -16,15 +16,21 @@ This is exactly how you get the best of both worlds, the genuinely simple, plain
 
 ### 1.1 A real-life example
 
-A developer's BankAccount, from Module 14, correctly validated deposits and withdrawals through instance methods, but someone could still write account.balance = -5000 directly, completely bypassing every single validation check. Turning balance into a property with a genuine setter, checking the new value was not negative before genuinely storing it, meant account.balance = -5000 now raised a clear error immediately, with the exact same simple, plain attribute syntax still working correctly for every valid value.
+> **Real-world example**
+>
+> A developer's BankAccount, from Module 14, correctly validated deposits and withdrawals through instance methods, but someone could still write account.balance = -5000 directly, completely bypassing every single validation check. Turning balance into a property with a genuine setter, checking the new value was not negative before genuinely storing it, meant account.balance = -5000 now raised a clear error immediately, with the exact same simple, plain attribute syntax still working correctly for every valid value.
 
 ### 1.2 The business problem
 
-A plain attribute, from Module 14, can genuinely be set directly to any value at all, completely bypassing whatever validation your instance methods carefully enforce elsewhere.
+> **The business problem**
+>
+> A plain attribute, from Module 14, can genuinely be set directly to any value at all, completely bypassing whatever validation your instance methods carefully enforce elsewhere.
 
 ### 1.3 Why this concept is needed
 
-@property lets you add genuine validation directly to attribute access itself, exactly the balance protection fix in this topic's real-life example, without changing the familiar, plain attribute syntax at all.
+> **Why this concept matters**
+>
+> @property lets you add genuine validation directly to attribute access itself, exactly the balance protection fix in this topic's real-life example, without changing the familiar, plain attribute syntax at all.
 
 ---
 
@@ -57,7 +63,9 @@ Defining @property with no matching setter creates a genuinely read-only attribu
 
 ### 3.1 Step-by-step workflow
 
-Store the real value in a genuinely internal attribute, like self._balance.Define a method decorated with @property, returning that internal value.Define a matching method decorated with @balance.setter, validating before storing.Use plain attribute syntax, account.balance, both reading and writing work exactly as before.
+> **Step-by-step workflow, adding a validated property**
+>
+> Store the real value in a genuinely internal attribute, like self._balance.Define a method decorated with @property, returning that internal value.Define a matching method decorated with @balance.setter, validating before storing.Use plain attribute syntax, account.balance, both reading and writing work exactly as before.
 
 ![Assigning a new balance running the setter automatically, validating before genuinely storing it](images/python-property-decorators/1786104414406-621866741.png)
 
@@ -83,7 +91,9 @@ The balance protection fix from this topic's real-life example, worked out fully
 
 ### 5.3 A real-world production example
 
-A User class's email property genuinely validates the new value contains an @ symbol, exactly Module 12's string methods or regex, every single time user.email = new_value is assigned, guaranteeing no invalid email can ever be stored, even accidentally, while user.email continues to read exactly like a simple, plain attribute everywhere else in the codebase.
+> **Real-world production example**
+>
+> A User class's email property genuinely validates the new value contains an @ symbol, exactly Module 12's string methods or regex, every single time user.email = new_value is assigned, guaranteeing no invalid email can ever be stored, even accidentally, while user.email continues to read exactly like a simple, plain attribute everywhere else in the codebase.
 
 ---
 

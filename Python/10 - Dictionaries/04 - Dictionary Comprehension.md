@@ -16,15 +16,21 @@ If you are already comfortable with Module 8's list comprehension, this topic wi
 
 ### 1.1 A real-life example
 
-A developer had a list of product names and needed to build a genuinely quick lookup dictionary mapping each product name to its length, useful for a search feature sorting by name length. Writing the full loop, creating an empty dictionary and looping to add each entry, took several lines. Rewriting it as {name: len(name) for name in product_names} expressed the exact same logic in one single, genuinely readable line.
+> **Real-world example**
+>
+> A developer had a list of product names and needed to build a genuinely quick lookup dictionary mapping each product name to its length, useful for a search feature sorting by name length. Writing the full loop, creating an empty dictionary and looping to add each entry, took several lines. Rewriting it as {name: len(name) for name in product_names} expressed the exact same logic in one single, genuinely readable line.
 
 ### 1.2 The business problem
 
-The genuinely common pattern of building a new dictionary by transforming an existing list or dictionary takes several lines with a plain loop, adding real, repetitive ceremony for such a common task.
+> **The business problem**
+>
+> The genuinely common pattern of building a new dictionary by transforming an existing list or dictionary takes several lines with a plain loop, adding real, repetitive ceremony for such a common task.
 
 ### 1.3 Why this concept is needed
 
-Dictionary comprehension lets you build a new dictionary from an existing collection in a single, readable line, exactly the product name lookup in this topic's real-life example, replacing a longer, manual loop.
+> **Why this concept matters**
+>
+> Dictionary comprehension lets you build a new dictionary from an existing collection in a single, readable line, exactly the product name lookup in this topic's real-life example, replacing a longer, manual loop.
 
 ---
 
@@ -57,7 +63,9 @@ Exactly Module 8's guidance, a comprehension works best for a genuinely simple t
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely simple loop pattern building a new dictionary entry by entry.Write {key_expression: value_expression for item in collection}.Add if condition at the end if you also genuinely need to filter items.The comprehension produces the exact same new dictionary the longer loop would have.
+> **Step-by-step workflow, writing a dictionary comprehension**
+>
+> Identify a genuinely simple loop pattern building a new dictionary entry by entry.Write {key_expression: value_expression for item in collection}.Add if condition at the end if you also genuinely need to filter items.The comprehension produces the exact same new dictionary the longer loop would have.
 
 ![List comprehension producing a new list, versus dictionary comprehension producing a new dictionary](images/python-dictionary-comprehension/1786101597070-639114354.png)
 
@@ -83,7 +91,9 @@ The product name length lookup from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-A user management system converts a list of user records into a genuinely fast lookup dictionary keyed by user ID, {user["id"]: user for user in users}, letting the application find any specific user instantly instead of searching through the entire list every single time.
+> **Real-world production example**
+>
+> A user management system converts a list of user records into a genuinely fast lookup dictionary keyed by user ID, {user["id"]: user for user in users}, letting the application find any specific user instantly instead of searching through the entire list every single time.
 
 ---
 

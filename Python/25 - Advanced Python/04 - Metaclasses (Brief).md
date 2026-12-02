@@ -16,15 +16,21 @@ This topic gives a genuinely brief, honest look at metaclasses, an advanced, rar
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely operates two, real, distinctly different levels of manufacturing, one real factory builds the actual weaving machines themselves, a genuinely separate, one-level-higher process entirely, and those weaving machines then genuinely produce the actual cloth the mill sells. A metaclass genuinely works one level above a normal class the exact same way, type, Python's own default metaclass, genuinely builds every ordinary class, exactly like the machine-building factory sits one level above the cloth-weaving machines themselves.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely operates two, real, distinctly different levels of manufacturing, one real factory builds the actual weaving machines themselves, a genuinely separate, one-level-higher process entirely, and those weaving machines then genuinely produce the actual cloth the mill sells. A metaclass genuinely works one level above a normal class the exact same way, type, Python's own default metaclass, genuinely builds every ordinary class, exactly like the machine-building factory sits one level above the cloth-weaving machines themselves.
 
 ### 1.2 The business problem
 
-Module 16's __new__ genuinely controls how an instance of a class gets created, but nothing covered so far explained genuinely what controls how the class itself, exactly Point or BankAccount, gets built in the first place.
+> **The business problem**
+>
+> Module 16's __new__ genuinely controls how an instance of a class gets created, but nothing covered so far explained genuinely what controls how the class itself, exactly Point or BankAccount, gets built in the first place.
 
 ### 1.3 Why this concept is needed
 
-A metaclass genuinely explains the one level above Module 16's object model, exactly the textile mill's machine-building factory sitting above the actual weaving machines, even though it is genuinely rarely needed in everyday real code.
+> **Why this concept matters**
+>
+> A metaclass genuinely explains the one level above Module 16's object model, exactly the textile mill's machine-building factory sitting above the actual weaving machines, even though it is genuinely rarely needed in everyday real code.
 
 ---
 
@@ -58,7 +64,9 @@ Nearly every genuinely real problem a metaclass could solve, exactly Module 20's
 
 ### 3.1 Step-by-step workflow
 
-class MyMeta(type): def __new__(mcs, name, bases, namespace): defines a genuine, custom metaclass.class Point(metaclass=MyMeta): genuinely tells Python to use MyMeta instead of the default type.MyMeta.__new__ genuinely runs once, when the Point class itself is actually defined, not when an instance is created.Every real instance of Point, exactly point = Point(2, 3), still works normally afterward, unaffected further.
+> **Step-by-step workflow, exactly what a metaclass genuinely does**
+>
+> class MyMeta(type): def __new__(mcs, name, bases, namespace): defines a genuine, custom metaclass.class Point(metaclass=MyMeta): genuinely tells Python to use MyMeta instead of the default type.MyMeta.__new__ genuinely runs once, when the Point class itself is actually defined, not when an instance is created.Every real instance of Point, exactly point = Point(2, 3), still works normally afterward, unaffected further.
 
 ![class Point uses a metaclass, metaclass dot __new__ genuinely runs first, builds Point itself before any real instance ever exists](images/python-metaclasses-brief/1786107887717-170002211.png)
 
@@ -84,7 +92,9 @@ A minimal, genuinely custom metaclass that prints a message every time a class u
 
 ### 5.3 A real-world production example
 
-A framework building genuinely automatic model registration, exactly a database ORM automatically tracking every class representing a real table, commonly uses a metaclass to genuinely register each new class the instant it is actually defined.
+> **Real-world production example**
+>
+> A framework building genuinely automatic model registration, exactly a database ORM automatically tracking every class representing a real table, commonly uses a metaclass to genuinely register each new class the instant it is actually defined.
 
 ---
 

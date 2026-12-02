@@ -16,15 +16,21 @@ This feature surprises many experienced developers coming from other languages, 
 
 ### 1.1 A real-life example
 
-A password checker looped through a list of banned, commonly used passwords, breaking immediately if the user's chosen password matched one of them. Genuinely wanting to print "Password is safe to use" only when none of the banned passwords matched, the developer used a for-else, letting the else block run automatically only when the loop completed without ever hitting break, exactly the outcome they needed without a separate tracking variable.
+> **Real-world example**
+>
+> A password checker looped through a list of banned, commonly used passwords, breaking immediately if the user's chosen password matched one of them. Genuinely wanting to print "Password is safe to use" only when none of the banned passwords matched, the developer used a for-else, letting the else block run automatically only when the loop completed without ever hitting break, exactly the outcome they needed without a separate tracking variable.
 
 ### 1.2 The business problem
 
-Knowing whether a loop finished naturally versus exited early via break, from earlier in this module, normally requires a separate tracking variable set before the loop and checked afterward, genuinely extra bookkeeping for a fairly simple question.
+> **The business problem**
+>
+> Knowing whether a loop finished naturally versus exited early via break, from earlier in this module, normally requires a separate tracking variable set before the loop and checked afterward, genuinely extra bookkeeping for a fairly simple question.
 
 ### 1.3 Why this concept is needed
 
-The else clause on a loop runs automatically only if the loop finished naturally, without hitting break, exactly the safe password check in this topic's real-life example, removing the need for a separate tracking variable.
+> **Why this concept matters**
+>
+> The else clause on a loop runs automatically only if the loop finished naturally, without hitting break, exactly the safe password check in this topic's real-life example, removing the need for a separate tracking variable.
 
 ---
 
@@ -57,7 +63,9 @@ This feature's most genuinely common use is exactly the "search and confirm noth
 
 ### 3.1 Step-by-step workflow
 
-Write your for or while loop, including a break for the case you want to detect.Add else, at the loop's own indentation, directly after the loop's block.Indent the code that should run specifically when break never happened.Python runs that else block automatically, only if the loop genuinely completed without breaking.
+> **Step-by-step workflow, using else on a loop**
+>
+> Write your for or while loop, including a break for the case you want to detect.Add else, at the loop's own indentation, directly after the loop's block.Indent the code that should run specifically when break never happened.Python runs that else block automatically, only if the loop genuinely completed without breaking.
 
 ![A loop finishing naturally running its else block, a loop exiting via break skipping it entirely](images/python-else-clause-on-loops/1786098685676-35514803.png)
 
@@ -83,7 +91,9 @@ The password safety checker from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A network connectivity checker loops through several known servers trying to reach at least one, breaking the moment a connection succeeds, and uses the loop's else clause to print "All servers unreachable" specifically and only when every single attempt genuinely failed.
+> **Real-world production example**
+>
+> A network connectivity checker loops through several known servers trying to reach at least one, breaking the moment a connection succeeds, and uses the loop's else clause to print "All servers unreachable" specifically and only when every single attempt genuinely failed.
 
 ---
 

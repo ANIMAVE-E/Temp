@@ -16,15 +16,21 @@ This is exactly what you have been using without realizing it, print() itself ac
 
 ### 1.1 A real-life example
 
-A developer wanted a function that could sum any number of grocery item prices, sometimes 3 items, sometimes 8, with no way to know the exact count in advance when writing the function. Writing def sum_prices(*prices): let the function accept genuinely any number of positional arguments, sum_prices(50, 120) and sum_prices(50, 120, 30, 15, 200) both working correctly with the exact same function definition.
+> **Real-world example**
+>
+> A developer wanted a function that could sum any number of grocery item prices, sometimes 3 items, sometimes 8, with no way to know the exact count in advance when writing the function. Writing def sum_prices(*prices): let the function accept genuinely any number of positional arguments, sum_prices(50, 120) and sum_prices(50, 120, 30, 15, 200) both working correctly with the exact same function definition.
 
 ### 1.2 The business problem
 
-A function with a fixed number of parameters genuinely cannot handle a situation where the number of real inputs varies from one call to the next, forcing an awkward workaround like passing in a list every time instead.
+> **The business problem**
+>
+> A function with a fixed number of parameters genuinely cannot handle a situation where the number of real inputs varies from one call to the next, forcing an awkward workaround like passing in a list every time instead.
 
 ### 1.3 Why this concept is needed
 
-*args and **kwargs let a function accept a genuinely flexible number of positional or keyword arguments, exactly the varying grocery item count in this topic's real-life example, with no fixed limit set in advance.
+> **Why this concept matters**
+>
+> *args and **kwargs let a function accept a genuinely flexible number of positional or keyword arguments, exactly the varying grocery item count in this topic's real-life example, with no fixed limit set in advance.
 
 ---
 
@@ -57,7 +63,9 @@ A function can mix regular, required parameters with *args and **kwargs together
 
 ### 3.1 Step-by-step workflow
 
-Add *args to a function's parameters to accept any number of positional values.Add **kwargs to accept any number of keyword values.Loop over args, or iterate kwargs, inside the function to process whatever was genuinely passed in.Call the function with however many arguments the situation genuinely requires.
+> **Step-by-step workflow, using args and kwargs**
+>
+> Add *args to a function's parameters to accept any number of positional values.Add **kwargs to accept any number of keyword values.Loop over args, or iterate kwargs, inside the function to process whatever was genuinely passed in.Call the function with however many arguments the situation genuinely requires.
 
 ![*args collecting any number of positional values, **kwargs collecting any number of keyword values](images/python-args-and-kwargs/1786099098836-422637092.png)
 
@@ -83,7 +91,9 @@ The grocery price summing example from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-A logging wrapper function used throughout a real application uses **kwargs to accept and forward any additional, genuinely optional context, like a user ID or a request ID, to the underlying logging system, without needing to know in advance every single possible piece of context a caller might want to include.
+> **Real-world production example**
+>
+> A logging wrapper function used throughout a real application uses **kwargs to accept and forward any additional, genuinely optional context, like a user ID or a request ID, to the underlying logging system, without needing to know in advance every single possible piece of context a caller might want to include.
 
 ---
 

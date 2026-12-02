@@ -16,15 +16,21 @@ This is exactly the tool for "stop as soon as you find what you are looking for,
 
 ### 1.1 A real-life example
 
-A system searching through a list of ten thousand customer records for one specific email address did not need to check all ten thousand once it genuinely found the matching one. Using break the moment a match was found stopped the search immediately, avoiding thousands of completely unnecessary comparisons and making the search noticeably faster.
+> **Real-world example**
+>
+> A system searching through a list of ten thousand customer records for one specific email address did not need to check all ten thousand once it genuinely found the matching one. Using break the moment a match was found stopped the search immediately, avoiding thousands of completely unnecessary comparisons and making the search noticeably faster.
 
 ### 1.2 The business problem
 
-Continuing to loop through every remaining item after you have already found what you were looking for wastes real, unnecessary time, especially for a genuinely large collection.
+> **The business problem**
+>
+> Continuing to loop through every remaining item after you have already found what you were looking for wastes real, unnecessary time, especially for a genuinely large collection.
 
 ### 1.3 Why this concept is needed
 
-break lets you exit a loop immediately the moment you no longer need to continue, exactly the customer search in this topic's real-life example, avoiding wasted work on remaining items.
+> **Why this concept matters**
+>
+> break lets you exit a loop immediately the moment you no longer need to continue, exactly the customer search in this topic's real-life example, avoiding wasted work on remaining items.
 
 ---
 
@@ -56,7 +62,9 @@ If you have nested loops, covered later in this module, break only exits the loo
 
 ### 3.1 Step-by-step workflow
 
-Write your for or while loop normally.Inside it, check the specific condition that means you should genuinely stop.Call break inside that if statement.Python immediately exits the entire loop the moment that condition is true.
+> **Step-by-step workflow, using break to stop a loop early**
+>
+> Write your for or while loop normally.Inside it, check the specific condition that means you should genuinely stop.Call break inside that if statement.Python immediately exits the entire loop the moment that condition is true.
 
 ![Searching item by item, finding it, then break stopping the search immediately](images/python-break-statement/1786098579701-770822747.png)
 
@@ -82,7 +90,9 @@ The customer email search from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A file processing script scanning a genuinely huge log file line by line for the first occurrence of a specific error message uses break the moment it is found, avoiding the need to read through potentially millions of remaining lines that are no longer relevant.
+> **Real-world production example**
+>
+> A file processing script scanning a genuinely huge log file line by line for the first occurrence of a specific error message uses break the moment it is found, avoiding the need to read through potentially millions of remaining lines that are no longer relevant.
 
 ---
 

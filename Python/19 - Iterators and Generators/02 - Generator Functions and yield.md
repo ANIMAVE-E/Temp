@@ -16,15 +16,21 @@ This topic covers yield and generator functions, the genuine, standard, far shor
 
 ### 1.1 A real-life example
 
-A Coimbatore bus conductor genuinely picks up right where they left off with each new passenger, no need to restart from the beginning of the bus every single time. def countdown(n): with yield n inside a while loop genuinely does the same thing, each call to next() genuinely resumes the function exactly where it last paused, rather than starting over, exactly like the conductor moving naturally to the very next passenger.
+> **Real-world example**
+>
+> A Coimbatore bus conductor genuinely picks up right where they left off with each new passenger, no need to restart from the beginning of the bus every single time. def countdown(n): with yield n inside a while loop genuinely does the same thing, each call to next() genuinely resumes the function exactly where it last paused, rather than starting over, exactly like the conductor moving naturally to the very next passenger.
 
 ### 1.2 The business problem
 
-The previous topic's Countdown class needed a real __init__, __iter__, and __next__, genuinely a lot of boilerplate code just to count down from one number to zero.
+> **The business problem**
+>
+> The previous topic's Countdown class needed a real __init__, __iter__, and __next__, genuinely a lot of boilerplate code just to count down from one number to zero.
 
 ### 1.3 Why this concept is needed
 
-yield genuinely lets a plain function pause and resume, exactly the bus conductor picking up right where they left off, automatically building the previous topic's entire iterator protocol with far less real code.
+> **Why this concept matters**
+>
+> yield genuinely lets a plain function pause and resume, exactly the bus conductor picking up right where they left off, automatically building the previous topic's entire iterator protocol with far less real code.
 
 ---
 
@@ -57,7 +63,9 @@ A generator function can genuinely contain several yield statements, or one insi
 
 ### 3.1 Step-by-step workflow
 
-Calling countdown(5) genuinely does not run any code yet, it returns a real generator object.The first next() call genuinely runs until the first yield, returning that value.The function genuinely pauses right there, all its local variables remembered.The next next() call genuinely resumes from that exact paused point, continuing forward.
+> **Step-by-step workflow, exactly what a generator genuinely does**
+>
+> Calling countdown(5) genuinely does not run any code yet, it returns a real generator object.The first next() call genuinely runs until the first yield, returning that value.The function genuinely pauses right there, all its local variables remembered.The next next() call genuinely resumes from that exact paused point, continuing forward.
 
 ![next of the generator runs until the next yield then pauses, resumes right there on the following next call](images/python-generator-functions-and-yield/1786105703554-960085877.png)
 
@@ -83,7 +91,9 @@ A generator function yielding an infinite sequence of numbers, genuinely stopped
 
 ### 5.3 A real-world production example
 
-A Coimbatore bus company's route-stop generator genuinely yields one stop name at a time as the bus genuinely progresses along its real route, letting a live tracking display update stop by stop, exactly this topic's core pause-and-resume behavior applied to a real, live system.
+> **Real-world production example**
+>
+> A Coimbatore bus company's route-stop generator genuinely yields one stop name at a time as the bus genuinely progresses along its real route, letting a live tracking display update stop by stop, exactly this topic's core pause-and-resume behavior applied to a real, live system.
 
 ---
 

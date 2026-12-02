@@ -16,15 +16,21 @@ This entire course builds up Python from the very first line of code to genuinel
 
 ### 1.1 A real-life example
 
-A college student wanted to automatically rename two hundred photo files on their laptop instead of doing it by hand. In a language like C or Java, this would need a fair amount of setup code just to open a folder and loop through files. In Python, the same task took under ten lines of code and ran in a few seconds, because Python was designed to make ordinary tasks like this genuinely simple to write.
+> **Real-world example**
+>
+> A college student wanted to automatically rename two hundred photo files on their laptop instead of doing it by hand. In a language like C or Java, this would need a fair amount of setup code just to open a folder and loop through files. In Python, the same task took under ten lines of code and ran in a few seconds, because Python was designed to make ordinary tasks like this genuinely simple to write.
 
 ### 1.2 The business problem
 
-Many real tasks, from data analysis to website backends to small automation scripts, do not need the low-level control that languages like C give you. They need something that a person can write quickly, read later, and trust to work correctly.
+> **The business problem**
+>
+> Many real tasks, from data analysis to website backends to small automation scripts, do not need the low-level control that languages like C give you. They need something that a person can write quickly, read later, and trust to work correctly.
 
 ### 1.3 Why this concept is needed
 
-Python exists to let a person turn an idea into working code with the least possible friction, using plain, readable syntax instead of complicated setup or strict low-level rules.
+> **Why this concept matters**
+>
+> Python exists to let a person turn an idea into working code with the least possible friction, using plain, readable syntax instead of complicated setup or strict low-level rules.
 
 ---
 
@@ -58,7 +64,9 @@ Python is not built for just one job. The same language that writes a ten-line a
 
 ### 3.1 Step-by-step workflow
 
-You write your code in a plain text file with a .py extension.You run that file using the Python interpreter, typing python filename.py.The interpreter reads your code, line by line, and executes it immediately.You see the result right away, with no separate build or link step.
+> **Step-by-step workflow, running a Python program**
+>
+> You write your code in a plain text file with a .py extension.You run that file using the Python interpreter, typing python filename.py.The interpreter reads your code, line by line, and executes it immediately.You see the result right away, with no separate build or link step.
 
 ![A .py file read line by line by the interpreter, run immediately with no separate compile step](images/python-what-is-python/1786096196549-105077980.png)
 
@@ -84,7 +92,9 @@ A short script that adds two numbers a user types in and shows the result.
 
 ### 5.3 A real-world production example
 
-Instagram, one of the world's largest social media platforms, runs its backend on Python, specifically the Django framework. Despite handling hundreds of millions of users, the engineering team has repeatedly said Python's readability made it far easier for a large team to work on the same codebase together.
+> **Real-world production example**
+>
+> Instagram, one of the world's largest social media platforms, runs its backend on Python, specifically the Django framework. Despite handling hundreds of millions of users, the engineering team has repeatedly said Python's readability made it far easier for a large team to work on the same codebase together.
 
 ---
 

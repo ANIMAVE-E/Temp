@@ -16,15 +16,21 @@ This topic covers assert, Python's own built-in tool for catching a genuinely im
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's quality control station genuinely has a real, hard rule, a bolt's measured weight must genuinely be positive, if it is not, the line stops immediately right there, rather than letting a genuinely broken measurement travel further down the real production process undetected. assert weight_kg > 0, "Weight must be positive" genuinely does the exact same thing in code, halting the program immediately the instant an impossible real value is actually detected, exactly at the point it happened.
+> **Real-world example**
+>
+> A Coimbatore textile mill's quality control station genuinely has a real, hard rule, a bolt's measured weight must genuinely be positive, if it is not, the line stops immediately right there, rather than letting a genuinely broken measurement travel further down the real production process undetected. assert weight_kg > 0, "Weight must be positive" genuinely does the exact same thing in code, halting the program immediately the instant an impossible real value is actually detected, exactly at the point it happened.
 
 ### 1.2 The business problem
 
-A genuinely impossible value, exactly a negative weight, can silently flow deep into a real program before finally causing a confusing, hard-to-trace failure somewhere else entirely.
+> **The business problem**
+>
+> A genuinely impossible value, exactly a negative weight, can silently flow deep into a real program before finally causing a confusing, hard-to-trace failure somewhere else entirely.
 
 ### 1.3 Why this concept is needed
 
-assert genuinely stops a program immediately at the exact point an impossible condition is detected, exactly the textile mill's quality control station halting the line right there, rather than letting a real bug travel further downstream.
+> **Why this concept matters**
+>
+> assert genuinely stops a program immediately at the exact point an impossible condition is detected, exactly the textile mill's quality control station halting the line right there, rather than letting a real bug travel further downstream.
 
 ---
 
@@ -57,7 +63,9 @@ Running Python with the -O flag genuinely strips out every assert statement enti
 
 ### 3.1 Step-by-step workflow
 
-assert weight_kg > 0, "Weight must be positive" genuinely evaluates the condition first.If genuinely True, execution genuinely continues to the very next line, completely silently.If genuinely False, Python genuinely raises AssertionError immediately, right there.The real message, if given, genuinely appears alongside that error for a fast, clear diagnosis.
+> **Step-by-step workflow, exactly what assert genuinely does**
+>
+> assert weight_kg > 0, "Weight must be positive" genuinely evaluates the condition first.If genuinely True, execution genuinely continues to the very next line, completely silently.If genuinely False, Python genuinely raises AssertionError immediately, right there.The real message, if given, genuinely appears alongside that error for a fast, clear diagnosis.
 
 ![assert weight greater than 0, True genuinely lets the program continue silently, False genuinely raises AssertionError right there](images/python-assertions/1786106752377-548431595.png)
 
@@ -83,7 +91,9 @@ assert genuinely used inside a function to verify its own real internal calculat
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's quality control script genuinely uses assert to check a measured bolt weight is positive before it is ever recorded, exactly this topic's real-life example, catching a genuinely impossible sensor reading right at the source.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's quality control script genuinely uses assert to check a measured bolt weight is positive before it is ever recorded, exactly this topic's real-life example, catching a genuinely impossible sensor reading right at the source.
 
 ---
 

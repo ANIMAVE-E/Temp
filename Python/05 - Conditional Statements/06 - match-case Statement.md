@@ -16,15 +16,21 @@ This is one of Python's newer features, and while elif remains perfectly valid a
 
 ### 1.1 A real-life example
 
-A developer building a command-line tool needed to respond differently to several exact commands, "start", "stop", "restart", and "status", and their elif ladder checking command == "start", command == "stop", and so on, felt repetitive for what was fundamentally just checking one value against several exact possibilities. Rewriting it with match-case expressed the same logic more directly, each case reading almost like a label rather than a repeated comparison.
+> **Real-world example**
+>
+> A developer building a command-line tool needed to respond differently to several exact commands, "start", "stop", "restart", and "status", and their elif ladder checking command == "start", command == "stop", and so on, felt repetitive for what was fundamentally just checking one value against several exact possibilities. Rewriting it with match-case expressed the same logic more directly, each case reading almost like a label rather than a repeated comparison.
 
 ### 1.2 The business problem
 
-An elif ladder repeatedly comparing the exact same variable against several different exact values can feel genuinely repetitive, since the variable name is written again and again for every single condition.
+> **The business problem**
+>
+> An elif ladder repeatedly comparing the exact same variable against several different exact values can feel genuinely repetitive, since the variable name is written again and again for every single condition.
 
 ### 1.3 Why this concept is needed
 
-match-case lets you compare one value against several exact patterns cleanly, exactly the command-checking scenario in this topic's real-life example, without repeating the same comparison over and over.
+> **Why this concept matters**
+>
+> match-case lets you compare one value against several exact patterns cleanly, exactly the command-checking scenario in this topic's real-life example, without repeating the same comparison over and over.
 
 ---
 
@@ -57,7 +63,9 @@ match-case genuinely shines for checking one value against several exact possibi
 
 ### 3.1 Step-by-step workflow
 
-Write match, followed by the value you want to check, and a colon.Add a case line for each exact possible value, indented, with its own colon.Indent the code to run for each matching case beneath it.Add case _: at the end to catch anything that did not match.
+> **Step-by-step workflow, writing a match-case statement**
+>
+> Write match, followed by the value you want to check, and a colon.Add a case line for each exact possible value, indented, with its own colon.Indent the code to run for each matching case beneath it.Add case _: at the end to catch anything that did not match.
 
 ![A value compared against each case in order, the first matching case running](images/python-match-case-statement/1786098285803-316298775.png)
 
@@ -83,7 +91,9 @@ The command-line tool example from this topic's real-life example, handling four
 
 ### 5.3 A real-world production example
 
-An HTTP request handler might use match-case to branch based on the exact HTTP method received, "GET", "POST", "PUT", or "DELETE", cleanly expressing each distinct case without repeating the method variable's name in every single comparison, exactly this topic's core benefit applied to real web server code.
+> **Real-world production example**
+>
+> An HTTP request handler might use match-case to branch based on the exact HTTP method received, "GET", "POST", "PUT", or "DELETE", cleanly expressing each distinct case without repeating the method variable's name in every single comparison, exactly this topic's core benefit applied to real web server code.
 
 ---
 

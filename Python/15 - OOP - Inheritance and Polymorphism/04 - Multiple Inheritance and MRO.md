@@ -16,15 +16,21 @@ This is a genuinely more advanced pattern, useful but worth using carefully, and
 
 ### 1.1 A real-life example
 
-A developer building a company's internal tools needed a SalariedContractor class that was genuinely both a kind of Employee and a kind of Contractor, each with its own genuinely distinct behavior. Writing class SalariedContractor(Employee, Contractor): let it inherit from both parents at once, and Python's MRO correctly determined that if both parents happened to define a method with the exact same name, Employee's version, listed first, would genuinely take priority.
+> **Real-world example**
+>
+> A developer building a company's internal tools needed a SalariedContractor class that was genuinely both a kind of Employee and a kind of Contractor, each with its own genuinely distinct behavior. Writing class SalariedContractor(Employee, Contractor): let it inherit from both parents at once, and Python's MRO correctly determined that if both parents happened to define a method with the exact same name, Employee's version, listed first, would genuinely take priority.
 
 ### 1.2 The business problem
 
-Some genuinely real-world things authentically belong to more than one category at once, and a class limited to exactly one parent cannot naturally represent that genuine, dual relationship.
+> **The business problem**
+>
+> Some genuinely real-world things authentically belong to more than one category at once, and a class limited to exactly one parent cannot naturally represent that genuine, dual relationship.
 
 ### 1.3 Why this concept is needed
 
-Multiple inheritance lets a class genuinely inherit from more than one parent, exactly the SalariedContractor in this topic's real-life example, while MRO provides a clear, predictable rule for resolving any genuine conflict.
+> **Why this concept matters**
+>
+> Multiple inheritance lets a class genuinely inherit from more than one parent, exactly the SalariedContractor in this topic's real-life example, while MRO provides a clear, predictable rule for resolving any genuine conflict.
 
 ---
 
@@ -57,7 +63,9 @@ Multiple inheritance genuinely adds real complexity, use it deliberately and spa
 
 ### 3.1 Step-by-step workflow
 
-Confirm the class genuinely, authentically belongs to more than one real category.List parents in class Child(ParentOne, ParentTwo): in the genuine order of priority you intend.Check ClassName.__mro__ to confirm exactly which order Python will actually use.Test carefully if any parents genuinely define a method with the exact same name.
+> **Step-by-step workflow, using multiple inheritance safely**
+>
+> Confirm the class genuinely, authentically belongs to more than one real category.List parents in class Child(ParentOne, ParentTwo): in the genuine order of priority you intend.Check ClassName.__mro__ to confirm exactly which order Python will actually use.Test carefully if any parents genuinely define a method with the exact same name.
 
 ![Two parents both defining the same method, MRO checking left to right, the first match winning](images/python-multiple-inheritance-and-mro/1786103894329-730909633.png)
 
@@ -83,7 +91,9 @@ The SalariedContractor example from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-Python's own standard library uses multiple inheritance in a few genuinely well-designed cases, like mixing a JSON-serializable capability into several genuinely unrelated classes through a shared mixin class, a common, deliberate pattern for adding one specific, reusable capability across multiple, otherwise unrelated types.
+> **Real-world production example**
+>
+> Python's own standard library uses multiple inheritance in a few genuinely well-designed cases, like mixing a JSON-serializable capability into several genuinely unrelated classes through a shared mixin class, a common, deliberate pattern for adding one specific, reusable capability across multiple, otherwise unrelated types.
 
 ---
 

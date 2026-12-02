@@ -16,15 +16,21 @@ These two methods are exactly how you convert between text and Module 8's lists,
 
 ### 1.1 A real-life example
 
-A developer received a customer's full name as one single string, "Priya Sharma Kumar", and genuinely needed each part separately, first name, middle name, and last name, to store in a database. name.split() broke it into a list of three separate names instantly, no manual character scanning needed at all, and " ".join(parts) could rebuild the exact same full name back together whenever genuinely needed.
+> **Real-world example**
+>
+> A developer received a customer's full name as one single string, "Priya Sharma Kumar", and genuinely needed each part separately, first name, middle name, and last name, to store in a database. name.split() broke it into a list of three separate names instantly, no manual character scanning needed at all, and " ".join(parts) could rebuild the exact same full name back together whenever genuinely needed.
 
 ### 1.2 The business problem
 
-Real data genuinely arrives as one combined string more often than not, a full name, a comma-separated list, a file path, and extracting its genuinely separate parts manually would be tedious and error-prone.
+> **The business problem**
+>
+> Real data genuinely arrives as one combined string more often than not, a full name, a comma-separated list, a file path, and extracting its genuinely separate parts manually would be tedious and error-prone.
 
 ### 1.3 Why this concept is needed
 
-.split() and .join() convert between one combined string and a list of separate pieces, exactly the full name breakdown in this topic's real-life example, in both directions reliably.
+> **Why this concept matters**
+>
+> .split() and .join() convert between one combined string and a list of separate pieces, exactly the full name breakdown in this topic's real-life example, in both directions reliably.
 
 ---
 
@@ -57,7 +63,9 @@ A genuinely common beginner confusion, .join() is called on the separator string
 
 ### 3.1 Step-by-step workflow
 
-Identify one combined string genuinely representing several separate pieces.Use .split() with the appropriate separator to break it into a list.Process each piece, exactly Module 8's list operations, as genuinely needed.Use separator.join(list) to combine pieces back into one string when needed.
+> **Step-by-step workflow, splitting and joining text**
+>
+> Identify one combined string genuinely representing several separate pieces.Use .split() with the appropriate separator to break it into a list.Process each piece, exactly Module 8's list operations, as genuinely needed.Use separator.join(list) to combine pieces back into one string when needed.
 
 ![One long string split into a list, then joined back into one string again](images/python-splitting-and-joining-strings/1786102363474-404605776.png)
 
@@ -83,7 +91,9 @@ The full name breakdown from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A CSV data importer splits each line of a file on commas, line.split(","), to extract individual field values, then later uses ",".join() to rebuild a corrected line, exactly this topic's split-then-join pattern applied to real, everyday data file processing.
+> **Real-world production example**
+>
+> A CSV data importer splits each line of a file on commas, line.split(","), to extract individual field values, then later uses ",".join() to rebuild a corrected line, exactly this topic's split-then-join pattern applied to real, everyday data file processing.
 
 ---
 

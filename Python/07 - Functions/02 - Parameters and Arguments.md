@@ -16,15 +16,21 @@ This topic also clarifies a distinction many beginners blur together, parameters
 
 ### 1.1 A real-life example
 
-The previous topic's greet_customer() function always printed the exact same generic message, unable to greet a specific customer by their actual name. Rewriting it as def greet_customer(name): let it accept a genuinely different name every single time it was called, greet_customer("Priya") and greet_customer("Rohan") each producing a personalized message from the exact same function.
+> **Real-world example**
+>
+> The previous topic's greet_customer() function always printed the exact same generic message, unable to greet a specific customer by their actual name. Rewriting it as def greet_customer(name): let it accept a genuinely different name every single time it was called, greet_customer("Priya") and greet_customer("Rohan") each producing a personalized message from the exact same function.
 
 ### 1.2 The business problem
 
-A function that always does the exact same thing, with no way to accept different input, is genuinely limited, forcing you to write a nearly identical, separate function for every slightly different situation.
+> **The business problem**
+>
+> A function that always does the exact same thing, with no way to accept different input, is genuinely limited, forcing you to write a nearly identical, separate function for every slightly different situation.
 
 ### 1.3 Why this concept is needed
 
-Parameters let a function accept genuinely different input each time it is called, exactly the personalized greeting in this topic's real-life example, making one function flexible enough to handle many different situations.
+> **Why this concept matters**
+>
+> Parameters let a function accept genuinely different input each time it is called, exactly the personalized greeting in this topic's real-life example, making one function flexible enough to handle many different situations.
 
 ---
 
@@ -57,7 +63,9 @@ By default, arguments are matched to parameters strictly by their position, the 
 
 ### 3.1 Step-by-step workflow
 
-Write def, the function name, and one or more parameter names inside the parentheses.Use those parameter names directly inside the function's code, exactly like any other variable.When calling the function, pass in the real arguments, matched by position.Python runs the function with the parameters genuinely holding those specific argument values.
+> **Step-by-step workflow, defining and calling a function with parameters**
+>
+> Write def, the function name, and one or more parameter names inside the parentheses.Use those parameter names directly inside the function's code, exactly like any other variable.When calling the function, pass in the real arguments, matched by position.Python runs the function with the parameters genuinely holding those specific argument values.
 
 ![A function defined with a name parameter, called with Priya as the actual argument](images/python-parameters-and-arguments/1786098932021-520227481.png)
 
@@ -83,7 +91,9 @@ The personalized greeting from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A shipping cost calculator function accepts weight and destination as parameters, letting the exact same function correctly calculate a genuinely different shipping cost for every single order, based on that order's own specific weight and destination.
+> **Real-world production example**
+>
+> A shipping cost calculator function accepts weight and destination as parameters, letting the exact same function correctly calculate a genuinely different shipping cost for every single order, based on that order's own specific weight and destination.
 
 ---
 

@@ -16,15 +16,21 @@ This is exactly what lets two genuinely separate BankAccount objects, both repre
 
 ### 1.1 A real-life example
 
-A developer comparing two Product objects, both genuinely representing the exact same product loaded separately from a database, found product1 == product2 returned False, exactly Module 3's identity-based default, even though both had genuinely identical name and price. Defining __eq__ to compare self.name and self.price directly made product1 == product2 correctly return True whenever the actual, meaningful data genuinely matched.
+> **Real-world example**
+>
+> A developer comparing two Product objects, both genuinely representing the exact same product loaded separately from a database, found product1 == product2 returned False, exactly Module 3's identity-based default, even though both had genuinely identical name and price. Defining __eq__ to compare self.name and self.price directly made product1 == product2 correctly return True whenever the actual, meaningful data genuinely matched.
 
 ### 1.2 The business problem
 
-Python's default == comparison, exactly Module 3's identity check, considers two genuinely separate objects unequal even if they represent the exact same real-world data, which is often not what your actual program logic genuinely needs.
+> **The business problem**
+>
+> Python's default == comparison, exactly Module 3's identity check, considers two genuinely separate objects unequal even if they represent the exact same real-world data, which is often not what your actual program logic genuinely needs.
 
 ### 1.3 Why this concept is needed
 
-__eq__ lets you define genuine equality based on an object's actual data, exactly the Product comparison fix in this topic's real-life example, rather than Module 3's default identity-only comparison.
+> **Why this concept matters**
+>
+> __eq__ lets you define genuine equality based on an object's actual data, exactly the Product comparison fix in this topic's real-life example, rather than Module 3's default identity-only comparison.
 
 ---
 
@@ -57,7 +63,9 @@ return hash((self.name, self.price)), using a genuine tuple, from Module 9, of t
 
 ### 3.1 Step-by-step workflow
 
-Identify exactly which fields genuinely determine equality for your class.Define __eq__(self, other), comparing those genuine fields.Define __hash__ using the exact same fields, wrapped in a tuple from Module 9.Test that equal objects genuinely compare as == True and hash identically.
+> **Step-by-step workflow, implementing genuine equality**
+>
+> Identify exactly which fields genuinely determine equality for your class.Define __eq__(self, other), comparing those genuine fields.Define __hash__ using the exact same fields, wrapped in a tuple from Module 9.Test that equal objects genuinely compare as == True and hash identically.
 
 ![Default equality checking only the same object in memory, custom eq checking genuinely equal meaningful data](images/python-eq-and-hash/1786104163777-749165304.png)
 
@@ -83,7 +91,9 @@ The Product comparison fix from this topic's real-life example, with both __eq__
 
 ### 5.3 A real-world production example
 
-A Point class representing a 2D coordinate defines __eq__ comparing x and y, and __hash__ matching, letting genuinely duplicate points be correctly removed using a set, from Module 11, or used reliably as dictionary keys, from Module 10, exactly this topic's pattern applied to real, everyday geometric data.
+> **Real-world production example**
+>
+> A Point class representing a 2D coordinate defines __eq__ comparing x and y, and __hash__ matching, letting genuinely duplicate points be correctly removed using a set, from Module 11, or used reliably as dictionary keys, from Module 10, exactly this topic's pattern applied to real, everyday geometric data.
 
 ---
 

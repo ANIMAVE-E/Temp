@@ -16,15 +16,21 @@ Understanding __init__ deeply is exactly what lets you design a class guaranteei
 
 ### 1.1 A real-life example
 
-A developer's early Car class had no __init__ at all, requiring every single car object to be manually assigned its brand and model right after creation, and a genuinely forgotten assignment left a car object with missing, broken data that crashed the program later, far from where the actual mistake happened. Adding __init__(self, brand, model): guaranteed every single Car object was genuinely complete and valid the very moment it was created, with absolutely no way to forget.
+> **Real-world example**
+>
+> A developer's early Car class had no __init__ at all, requiring every single car object to be manually assigned its brand and model right after creation, and a genuinely forgotten assignment left a car object with missing, broken data that crashed the program later, far from where the actual mistake happened. Adding __init__(self, brand, model): guaranteed every single Car object was genuinely complete and valid the very moment it was created, with absolutely no way to forget.
 
 ### 1.2 The business problem
 
-Without a genuine, guaranteed setup step, an object can be created with missing or incomplete data, a real mistake that often only causes a confusing failure much later, far from its actual, true source.
+> **The business problem**
+>
+> Without a genuine, guaranteed setup step, an object can be created with missing or incomplete data, a real mistake that often only causes a confusing failure much later, far from its actual, true source.
 
 ### 1.3 Why this concept is needed
 
-__init__ guarantees every object starts in a genuinely complete, valid state the moment it is created, exactly the missing-data fix in this topic's real-life example, with no way to accidentally forget essential setup.
+> **Why this concept matters**
+>
+> __init__ guarantees every object starts in a genuinely complete, valid state the moment it is created, exactly the missing-data fix in this topic's real-life example, with no way to accidentally forget essential setup.
 
 ---
 
@@ -56,7 +62,9 @@ Because __init__ genuinely always runs, you can trust every single object of tha
 
 ### 3.1 Step-by-step workflow
 
-Define def __init__(self, ...): with self genuinely first, followed by any needed parameters.Inside it, assign each parameter to an attribute, exactly self.brand = brand.Create an object, passing the required arguments exactly like calling a function.Trust the object is genuinely fully set up the instant it is created.
+> **Step-by-step workflow, writing a genuinely correct __init__**
+>
+> Define def __init__(self, ...): with self genuinely first, followed by any needed parameters.Inside it, assign each parameter to an attribute, exactly self.brand = brand.Create an object, passing the required arguments exactly like calling a function.Trust the object is genuinely fully set up the instant it is created.
 
 ![Car brand and model passed in, init running automatically, producing a fully set-up object ready to use](images/python-the-init-constructor/1786103199048-641361068.png)
 
@@ -82,7 +90,9 @@ The Car class's complete __init__ from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-A User class's __init__ genuinely validates that an email address contains an @ symbol, exactly Module 12's regex or simple string check, raising an error immediately, from Module 13, if a genuinely invalid User object would otherwise be created, guaranteeing every User object that exists is genuinely valid from the very start.
+> **Real-world production example**
+>
+> A User class's __init__ genuinely validates that an email address contains an @ symbol, exactly Module 12's regex or simple string check, raising an error immediately, from Module 13, if a genuinely invalid User object would otherwise be created, guaranteeing every User object that exists is genuinely valid from the very start.
 
 ---
 

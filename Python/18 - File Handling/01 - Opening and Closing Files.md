@@ -16,15 +16,21 @@ This topic covers open() and close(), the genuine first and last steps of workin
 
 ### 1.1 A real-life example
 
-A Pune kirana shop owner genuinely opens the real, physical ledger book each morning, uses it throughout the day, and genuinely closes it again before locking up, never leaving it lying open and vulnerable overnight. open("ledger.txt") genuinely does the same thing for a Python program, ledger.txt becomes a usable file object, and file.close() genuinely releases it again once the work is done.
+> **Real-world example**
+>
+> A Pune kirana shop owner genuinely opens the real, physical ledger book each morning, uses it throughout the day, and genuinely closes it again before locking up, never leaving it lying open and vulnerable overnight. open("ledger.txt") genuinely does the same thing for a Python program, ledger.txt becomes a usable file object, and file.close() genuinely releases it again once the work is done.
 
 ### 1.2 The business problem
 
-Every variable and data structure used since Module 1, lists, dictionaries, objects, genuinely disappears the instant a program ends, with no real record left behind on disk at all.
+> **The business problem**
+>
+> Every variable and data structure used since Module 1, lists, dictionaries, objects, genuinely disappears the instant a program ends, with no real record left behind on disk at all.
 
 ### 1.3 Why this concept is needed
 
-open() genuinely connects a Python program to a real file living on disk, exactly the Pune shop owner reaching for the physical ledger, letting data genuinely survive beyond a single program run.
+> **Why this concept matters**
+>
+> open() genuinely connects a Python program to a real file living on disk, exactly the Pune shop owner reaching for the physical ledger, letting data genuinely survive beyond a single program run.
 
 ---
 
@@ -59,7 +65,9 @@ An open file object genuinely behaves a little like Module 8's lists, it can gen
 
 ### 3.1 Step-by-step workflow
 
-Call open("ledger.txt", "r"), Python genuinely asks the operating system for access.The operating system genuinely hands back a real file handle, wrapped as a Python file object.Read or write through that object, exactly the next two topics cover.Call file.close(), genuinely releasing the handle back to the operating system.
+> **Step-by-step workflow, exactly what open and close genuinely do**
+>
+> Call open("ledger.txt", "r"), Python genuinely asks the operating system for access.The operating system genuinely hands back a real file handle, wrapped as a Python file object.Read or write through that object, exactly the next two topics cover.Call file.close(), genuinely releasing the handle back to the operating system.
 
 ![open equals open of ledger dot txt, the operating system hands over a real file handle, file dot close releases it](images/python-opening-and-closing-files/1786105236294-523074415.png)
 
@@ -85,7 +93,9 @@ Opening the exact same file first in "w" mode, then reopening it in "r" mode, to
 
 ### 5.3 A real-world production example
 
-A Pune kirana shop's billing program genuinely opens a real sales_log.txt file in append mode at the end of every single sale, writing one line, and closing it again, exactly this topic's real-life example, building up a genuine permanent record over many real days.
+> **Real-world production example**
+>
+> A Pune kirana shop's billing program genuinely opens a real sales_log.txt file in append mode at the end of every single sale, writing one line, and closing it again, exactly this topic's real-life example, building up a genuine permanent record over many real days.
 
 ---
 

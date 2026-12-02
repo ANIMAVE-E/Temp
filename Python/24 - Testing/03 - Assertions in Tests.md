@@ -16,15 +16,21 @@ This topic looks closely at exactly how assertions genuinely behave inside pytes
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's quality inspector genuinely never just writes "failed" on a rejected bolt's tag, they record the exact real measurement taken, "weight 42kg", right alongside the exact real standard expected, "should be 45kg", giving anyone reviewing it later an immediate, real, clear diagnosis. assert final_amount(1000, 10) == 945.0 failing inside a pytest test genuinely does the exact same thing automatically, showing both the real, actual computed value and the real, expected one side by side.
+> **Real-world example**
+>
+> A Coimbatore textile mill's quality inspector genuinely never just writes "failed" on a rejected bolt's tag, they record the exact real measurement taken, "weight 42kg", right alongside the exact real standard expected, "should be 45kg", giving anyone reviewing it later an immediate, real, clear diagnosis. assert final_amount(1000, 10) == 945.0 failing inside a pytest test genuinely does the exact same thing automatically, showing both the real, actual computed value and the real, expected one side by side.
 
 ### 1.2 The business problem
 
-A genuinely bare AssertionError with no real detail, exactly Module 22's plain assert without a message, forces a developer to manually add print() statements just to see what actually went wrong.
+> **The business problem**
+>
+> A genuinely bare AssertionError with no real detail, exactly Module 22's plain assert without a message, forces a developer to manually add print() statements just to see what actually went wrong.
 
 ### 1.3 Why this concept is needed
 
-pytest genuinely rewrites a failing assert to show both the real, actual and real, expected values automatically, exactly the textile mill inspector's side-by-side comparison, without needing a manually written message at all.
+> **Why this concept matters**
+>
+> pytest genuinely rewrites a failing assert to show both the real, actual and real, expected values automatically, exactly the textile mill inspector's side-by-side comparison, without needing a manually written message at all.
 
 ---
 
@@ -57,7 +63,9 @@ assert result == expected, "A genuinely clear, custom explanation" still genuine
 
 ### 3.1 Step-by-step workflow
 
-Write assert final_amount(1000, 10) == 945.0 inside a real test function.If the real function genuinely returns 950.0 instead, the assert genuinely fails.pytest genuinely shows "assert 950.0 == 945.0" directly in its output.The real, exact mismatch is immediately visible, no manual print() debugging needed.
+> **Step-by-step workflow, exactly what a failing pytest assert genuinely shows**
+>
+> Write assert final_amount(1000, 10) == 945.0 inside a real test function.If the real function genuinely returns 950.0 instead, the assert genuinely fails.pytest genuinely shows "assert 950.0 == 945.0" directly in its output.The real, exact mismatch is immediately visible, no manual print() debugging needed.
 
 ![assert result equals expected fails, pytest genuinely rewrites it internally, shows the real actual left and right values side by side](images/python-assertions-in-tests/1786107504044-184155742.png)
 
@@ -83,7 +91,9 @@ pytest.approx() genuinely used to correctly compare two real floating-point resu
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's pricing tests from earlier in this module genuinely use pytest.approx() to correctly compare computed real tax amounts, exactly this topic's core lesson, avoiding a false test failure from Module 2's floating-point rounding quirks.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's pricing tests from earlier in this module genuinely use pytest.approx() to correctly compare computed real tax amounts, exactly this topic's core lesson, avoiding a false test failure from Module 2's floating-point rounding quirks.
 
 ---
 

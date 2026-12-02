@@ -16,15 +16,21 @@ This is exactly the pattern behind every simple two-way decision your program ne
 
 ### 1.1 A real-life example
 
-An online exam system needed to show "Congratulations, you passed!" when a student scored 40 or above, and "Unfortunately, you did not pass" otherwise, with every single student seeing exactly one of these two messages, never both, never neither. Writing if score >= 40: followed by else: captured this exact two-way decision cleanly in just a few lines.
+> **Real-world example**
+>
+> An online exam system needed to show "Congratulations, you passed!" when a student scored 40 or above, and "Unfortunately, you did not pass" otherwise, with every single student seeing exactly one of these two messages, never both, never neither. Writing if score >= 40: followed by else: captured this exact two-way decision cleanly in just a few lines.
 
 ### 1.2 The business problem
 
-A plain if statement alone leaves you with no clean way to handle the "otherwise" case, forcing you to write a second, separate if statement checking the exact opposite condition, which is genuinely more error-prone and repetitive.
+> **The business problem**
+>
+> A plain if statement alone leaves you with no clean way to handle the "otherwise" case, forcing you to write a second, separate if statement checking the exact opposite condition, which is genuinely more error-prone and repetitive.
 
 ### 1.3 Why this concept is needed
 
-if-else lets your program run exactly one of two blocks, guaranteeing every single case is covered, exactly the pass-or-fail decision in this topic's exam system example.
+> **Why this concept matters**
+>
+> if-else lets your program run exactly one of two blocks, guaranteeing every single case is covered, exactly the pass-or-fail decision in this topic's exam system example.
 
 ---
 
@@ -57,7 +63,9 @@ Writing two separate if statements checking opposite conditions technically work
 
 ### 3.1 Step-by-step workflow
 
-Write your if condition and its indented block exactly as before.Add else, at the same indentation as if, followed by a colon.Indent the block that should run specifically when the condition is false.Python runs exactly one of the two blocks, guaranteed, every single time.
+> **Step-by-step workflow, writing an if-else statement**
+>
+> Write your if condition and its indented block exactly as before.Add else, at the same indentation as if, followed by a colon.Indent the block that should run specifically when the condition is false.Python runs exactly one of the two blocks, guaranteed, every single time.
 
 ![A condition checked, the if block running when true, the else block running instead when false](images/python-if-else-statement/1786098068989-478933395.png)
 
@@ -83,7 +91,9 @@ The exam pass or fail example from this topic's real-life example.
 
 ### 5.3 A real-world production example
 
-A payment processing system uses if-else to determine whether a transaction succeeds or fails based on available balance, running entirely different code paths, confirming the purchase or displaying a decline message, exactly the same two-way decision pattern this topic teaches, handling something as important as a real financial transaction.
+> **Real-world production example**
+>
+> A payment processing system uses if-else to determine whether a transaction succeeds or fails based on available balance, running entirely different code paths, confirming the purchase or displaying a decline message, exactly the same two-way decision pattern this topic teaches, handling something as important as a real financial transaction.
 
 ---
 

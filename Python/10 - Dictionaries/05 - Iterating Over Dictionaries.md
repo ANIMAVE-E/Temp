@@ -16,15 +16,21 @@ Choosing the right pattern for what you actually need keeps your loop genuinely 
 
 ### 1.1 A real-life example
 
-A developer needed to print a genuinely formatted inventory report, showing every product name alongside its current stock count together, and had been writing for product in inventory: print(product, inventory[product]), an extra, genuinely unnecessary lookup on every single pass. Switching to for product, stock in inventory.items(): got both values directly in one clean step, with no repeated lookup needed at all.
+> **Real-world example**
+>
+> A developer needed to print a genuinely formatted inventory report, showing every product name alongside its current stock count together, and had been writing for product in inventory: print(product, inventory[product]), an extra, genuinely unnecessary lookup on every single pass. Switching to for product, stock in inventory.items(): got both values directly in one clean step, with no repeated lookup needed at all.
 
 ### 1.2 The business problem
 
-Looping over just a dictionary's keys and then separately looking up each value inside the loop, exactly this topic's inventory example, adds a genuinely unnecessary, repeated lookup for every single item.
+> **The business problem**
+>
+> Looping over just a dictionary's keys and then separately looking up each value inside the loop, exactly this topic's inventory example, adds a genuinely unnecessary, repeated lookup for every single item.
 
 ### 1.3 Why this concept is needed
 
-Choosing the right iteration pattern, exactly the .items() fix in this topic's real-life example, gets you exactly the data you genuinely need in each loop pass, without unnecessary repeated lookups.
+> **Why this concept matters**
+>
+> Choosing the right iteration pattern, exactly the .items() fix in this topic's real-life example, gets you exactly the data you genuinely need in each loop pass, without unnecessary repeated lookups.
 
 ---
 
@@ -58,7 +64,9 @@ Use plain keys when you only genuinely need the names, .values() when you only g
 
 ### 3.1 Step-by-step workflow
 
-Ask what you genuinely need on each pass, just the key, just the value, or both.Use plain for key in dictionary: for keys alone.Use for value in dictionary.values(): for values alone.Use for key, value in dictionary.items(): whenever you genuinely need both together.
+> **Step-by-step workflow, choosing the right iteration pattern**
+>
+> Ask what you genuinely need on each pass, just the key, just the value, or both.Use plain for key in dictionary: for keys alone.Use for value in dictionary.values(): for values alone.Use for key, value in dictionary.items(): whenever you genuinely need both together.
 
 ![Looping over keys alone as the default, versus looping over key and value together with items](images/python-iterating-over-dictionaries/1786101653446-554777771.png)
 
@@ -84,7 +92,9 @@ The inventory report fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A sales dashboard looping through a dictionary of monthly revenue figures uses for month, revenue in monthly_data.items(): to build a genuinely formatted report, exactly this topic's core pattern, showing every month alongside its actual revenue figure cleanly.
+> **Real-world production example**
+>
+> A sales dashboard looping through a dictionary of monthly revenue figures uses for month, revenue in monthly_data.items(): to build a genuinely formatted report, exactly this topic's core pattern, showing every month alongside its actual revenue figure cleanly.
 
 ---
 

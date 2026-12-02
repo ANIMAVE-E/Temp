@@ -16,15 +16,21 @@ You already used variables briefly in Module 1's examples. This topic explains e
 
 ### 1.1 A real-life example
 
-A shopkeeper tracking daily sales manually kept rewriting the same total on paper every time a new sale came in, crossing out the old number each time. A variable in a program works exactly like that piece of paper, holding today's running total, except updating it is as simple as writing total = total + new_sale, with Python handling the actual bookkeeping instantly and without any crossed-out mess.
+> **Real-world example**
+>
+> A shopkeeper tracking daily sales manually kept rewriting the same total on paper every time a new sale came in, crossing out the old number each time. A variable in a program works exactly like that piece of paper, holding today's running total, except updating it is as simple as writing total = total + new_sale, with Python handling the actual bookkeeping instantly and without any crossed-out mess.
 
 ### 1.2 The business problem
 
-A program that only works with values written directly into the code itself, called hardcoding, cannot adapt to new input or changing data, exactly the flexibility a variable provides.
+> **The business problem**
+>
+> A program that only works with values written directly into the code itself, called hardcoding, cannot adapt to new input or changing data, exactly the flexibility a variable provides.
 
 ### 1.3 Why this concept is needed
 
-A variable gives you a name you can use to store, refer to, and update a piece of data throughout your program, instead of hardcoding a fixed value everywhere it is needed.
+> **Why this concept matters**
+>
+> A variable gives you a name you can use to store, refer to, and update a piece of data throughout your program, instead of hardcoding a fixed value everywhere it is needed.
 
 ---
 
@@ -58,7 +64,9 @@ Python lets you assign several variables in one line, either giving them all the
 
 ### 3.1 Step-by-step workflow
 
-Choose a clear, descriptive name following the identifier rules from Module 1.Write the name, an equals sign, and the value you want to store.Use that name anywhere later in your program to refer to the stored value.Reassign the same name to a new value whenever you need to update it.
+> **Step-by-step workflow, creating and updating a variable**
+>
+> Choose a clear, descriptive name following the identifier rules from Module 1.Write the name, an equals sign, and the value you want to store.Use that name anywhere later in your program to refer to the stored value.Reassign the same name to a new value whenever you need to update it.
 
 ![x assigned 5, pointing to 5, then reassigned to 10, now pointing to 10](images/python-variables-and-assignment/1786096627183-860186587.png)
 
@@ -84,7 +92,9 @@ Reassigning a variable to accumulate a running total, exactly this topic's shopk
 
 ### 5.3 A real-world production example
 
-An e-commerce checkout system uses variables to track a shopping cart's running total, updating it every single time a customer adds or removes an item, exactly the same reassignment pattern you just learned, just applied to a real, live shopping cart instead of a simple example.
+> **Real-world production example**
+>
+> An e-commerce checkout system uses variables to track a shopping cart's running total, updating it every single time a customer adds or removes an item, exactly the same reassignment pattern you just learned, just applied to a real, live shopping cart instead of a simple example.
 
 ---
 

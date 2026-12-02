@@ -16,15 +16,21 @@ This topic covers the six bitwise operators Python offers, and gives you a genui
 
 ### 1.1 A real-life example
 
-A file system needed to store several permissions, read, write, and execute, for a single file as efficiently as possible. Rather than three separate boolean variables, engineers commonly represent each permission as a single bit inside one number, combined using the bitwise OR operator. Checking whether a specific permission is set uses the bitwise AND operator, a technique still genuinely used in real operating systems today.
+> **Real-world example**
+>
+> A file system needed to store several permissions, read, write, and execute, for a single file as efficiently as possible. Rather than three separate boolean variables, engineers commonly represent each permission as a single bit inside one number, combined using the bitwise OR operator. Checking whether a specific permission is set uses the bitwise AND operator, a technique still genuinely used in real operating systems today.
 
 ### 1.2 The business problem
 
-Some genuinely low-level situations, like combining several flags into one compact number, need to work directly with the individual bits inside a value rather than treating it as a whole.
+> **The business problem**
+>
+> Some genuinely low-level situations, like combining several flags into one compact number, need to work directly with the individual bits inside a value rather than treating it as a whole.
 
 ### 1.3 Why this concept is needed
 
-Bitwise operators let you work directly with the individual binary bits inside a number, exactly the technique file permission systems use to combine several flags into one compact value.
+> **Why this concept matters**
+>
+> Bitwise operators let you work directly with the individual binary bits inside a number, exactly the technique file permission systems use to combine several flags into one compact value.
 
 ---
 
@@ -58,7 +64,9 @@ Bitwise operators let you work directly with the individual binary bits inside a
 
 ### 3.1 Step-by-step workflow
 
-Assign each flag a distinct bit position, like 1, 2, and 4.Combine several flags into one number using the bitwise OR operator.Check if a specific flag is set using the bitwise AND operator against that flag's value.Store or transmit the single combined number instead of several separate values.
+> **Step-by-step workflow, combining flags with bitwise operators**
+>
+> Assign each flag a distinct bit position, like 1, 2, and 4.Combine several flags into one number using the bitwise OR operator.Check if a specific flag is set using the bitwise AND operator against that flag's value.Store or transmit the single combined number instead of several separate values.
 
 ![Read permission combined with write permission using OR, both stored in one number](images/python-bitwise-operators/1786097493013-812418349.png)
 
@@ -84,7 +92,9 @@ Combining and checking permission flags, exactly this topic's file system exampl
 
 ### 5.3 A real-world production example
 
-Networking protocols represent IP address subnet masks using bitwise AND operations to quickly determine which network a given address belongs to, an extremely fast, low-level calculation that bitwise operators are genuinely built for.
+> **Real-world production example**
+>
+> Networking protocols represent IP address subnet masks using bitwise AND operations to quickly determine which network a given address belongs to, an extremely fast, low-level calculation that bitwise operators are genuinely built for.
 
 ---
 

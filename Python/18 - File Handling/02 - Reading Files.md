@@ -16,15 +16,21 @@ This topic covers all three genuine ways to pull content out of an opened file, 
 
 ### 1.1 A real-life example
 
-A Pune librarian checking one specific entry genuinely turns real pages one at a time rather than photocopying an entire thick register at once. for line in file, opened on a genuinely large log file, does exactly this, pulling one real line into memory at a time, instead of file.read() loading the entire file at once.
+> **Real-world example**
+>
+> A Pune librarian checking one specific entry genuinely turns real pages one at a time rather than photocopying an entire thick register at once. for line in file, opened on a genuinely large log file, does exactly this, pulling one real line into memory at a time, instead of file.read() loading the entire file at once.
 
 ### 1.2 The business problem
 
-file.read(), used without thought on a genuinely huge real file, loads every single byte into memory at once, a real risk for a file far larger than available memory.
+> **The business problem**
+>
+> file.read(), used without thought on a genuinely huge real file, loads every single byte into memory at once, a real risk for a file far larger than available memory.
 
 ### 1.3 Why this concept is needed
 
-Python genuinely offers multiple ways to read a file, exactly the librarian's choice between photocopying everything or turning one real page at a time, matching the real approach to the real size of the file.
+> **Why this concept matters**
+>
+> Python genuinely offers multiple ways to read a file, exactly the librarian's choice between photocopying everything or turning one real page at a time, matching the real approach to the real size of the file.
 
 ---
 
@@ -59,7 +65,9 @@ for line in file: genuinely pulls one real line at a time without ever loading t
 
 ### 3.1 Step-by-step workflow
 
-Open the file in "r" mode, exactly the previous topic.Write for line in file:, no read() or readlines() needed at all.Python genuinely fetches one real line at a time from disk as the loop runs.Process each line, then close(), memory use genuinely stays small the entire time.
+> **Step-by-step workflow, looping through a genuinely large log file**
+>
+> Open the file in "r" mode, exactly the previous topic.Write for line in file:, no read() or readlines() needed at all.Python genuinely fetches one real line at a time from disk as the loop runs.Process each line, then close(), memory use genuinely stays small the entire time.
 
 ![for line in file, Python pulls one real line at a time, memory efficient even for a genuinely huge file](images/python-reading-files/1786105287077-58836529.png)
 
@@ -85,7 +93,9 @@ The exact same file, now read with readlines() and looped over as a real list, v
 
 ### 5.3 A real-world production example
 
-A Pune shop's year-end report script genuinely loops directly over sales_log.txt, exactly this topic's memory-efficient approach, tallying real totals line by line, even once the file has genuinely grown to hundreds of thousands of lines over many years.
+> **Real-world production example**
+>
+> A Pune shop's year-end report script genuinely loops directly over sales_log.txt, exactly this topic's memory-efficient approach, tallying real totals line by line, even once the file has genuinely grown to hundreds of thousands of lines over many years.
 
 ---
 

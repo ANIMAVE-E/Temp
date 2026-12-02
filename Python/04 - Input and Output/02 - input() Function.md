@@ -16,15 +16,21 @@ This topic covers exactly how input() works, and one critical detail that trips 
 
 ### 1.1 A real-life example
 
-A student building a simple calculator asked the user to type two numbers using input(), then tried adding them directly with +, only to get a genuinely confusing result, the numbers were joined together as text instead of added mathematically, "5" + "3" became "53", not 8. This is exactly the type casting lesson from Module 2 in action, input() always returns a string, requiring an explicit int() or float() conversion before any real math can happen.
+> **Real-world example**
+>
+> A student building a simple calculator asked the user to type two numbers using input(), then tried adding them directly with +, only to get a genuinely confusing result, the numbers were joined together as text instead of added mathematically, "5" + "3" became "53", not 8. This is exactly the type casting lesson from Module 2 in action, input() always returns a string, requiring an explicit int() or float() conversion before any real math can happen.
 
 ### 1.2 The business problem
 
-A program that only works with fixed, hardcoded values cannot respond to what a real user actually wants, input() is what makes a program genuinely interactive.
+> **The business problem**
+>
+> A program that only works with fixed, hardcoded values cannot respond to what a real user actually wants, input() is what makes a program genuinely interactive.
 
 ### 1.3 Why this concept is needed
 
-input() lets your program pause and receive real information from the person running it, always as text, which you then convert using the type casting techniques from Module 2 whenever you need a genuine number.
+> **Why this concept matters**
+>
+> input() lets your program pause and receive real information from the person running it, always as text, which you then convert using the type casting techniques from Module 2 whenever you need a genuine number.
 
 ---
 
@@ -58,7 +64,9 @@ Wrapping input() directly with int() or float(), like int(input("Enter your age:
 
 ### 3.1 Step-by-step workflow
 
-Call input() with a clear prompt message explaining what you want.Your program pauses until the user types something and presses Enter.The typed text is returned to you as a string, always.Cast it with int() or float() immediately if you genuinely need a number.
+> **Step-by-step workflow, getting real input from a user**
+>
+> Call input() with a clear prompt message explaining what you want.Your program pauses until the user types something and presses Enter.The typed text is returned to you as a string, always.Cast it with int() or float() immediately if you genuinely need a number.
 
 ![The program pausing, the user typing something, the text returned as a str](images/python-input-function/1786097783101-664730396.png)
 
@@ -84,7 +92,9 @@ The calculator bug from this topic's real-life example, shown broken and then fi
 
 ### 5.3 A real-world production example
 
-Command-line setup wizards, used by countless developer tools during installation, rely entirely on input() to ask a series of configuration questions, storing each typed answer, cast to the correct type where needed, to build a working configuration file for the tool.
+> **Real-world production example**
+>
+> Command-line setup wizards, used by countless developer tools during installation, rely entirely on input() to ask a series of configuration questions, storing each typed answer, cast to the correct type where needed, to build a working configuration file for the tool.
 
 ---
 

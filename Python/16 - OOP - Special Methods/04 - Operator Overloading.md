@@ -16,15 +16,21 @@ This is exactly what lets a genuinely custom Money class, or a Vector class, use
 
 ### 1.1 A real-life example
 
-A developer building a genuinely simple 2D game needed to combine two Point objects, representing movement, into a new, combined Point, and writing point1 + point2 directly raised a genuine TypeError, since Python had no idea how to add two custom objects together. Defining __add__(self, other) to return a genuinely new Point with combined x and y coordinates let point1 + point2 work exactly as naturally and intuitively as adding two numbers.
+> **Real-world example**
+>
+> A developer building a genuinely simple 2D game needed to combine two Point objects, representing movement, into a new, combined Point, and writing point1 + point2 directly raised a genuine TypeError, since Python had no idea how to add two custom objects together. Defining __add__(self, other) to return a genuinely new Point with combined x and y coordinates let point1 + point2 work exactly as naturally and intuitively as adding two numbers.
 
 ### 1.2 The business problem
 
-Python genuinely has no idea how two custom objects should combine using +, or compare using <, unless your own class explicitly tells it, forcing a genuinely awkward method call instead of natural, familiar operator syntax.
+> **The business problem**
+>
+> Python genuinely has no idea how two custom objects should combine using +, or compare using <, unless your own class explicitly tells it, forcing a genuinely awkward method call instead of natural, familiar operator syntax.
 
 ### 1.3 Why this concept is needed
 
-Operator overloading lets your own class define exactly what + and other operators genuinely mean for its objects, exactly the Point addition fix in this topic's real-life example, using natural, familiar syntax.
+> **Why this concept matters**
+>
+> Operator overloading lets your own class define exactly what + and other operators genuinely mean for its objects, exactly the Point addition fix in this topic's real-life example, using natural, familiar syntax.
 
 ---
 
@@ -58,7 +64,9 @@ Overload + specifically when "adding" two objects of your class genuinely has an
 
 ### 3.1 Step-by-step workflow
 
-Identify an operator with a genuinely intuitive, sensible meaning for your class, exactly this topic's Point addition.Define the matching special method, exactly __add__ for plus.Return a genuinely new object representing the correct result.Use the operator naturally, object1 plus object2, exactly like any built-in type.
+> **Step-by-step workflow, overloading an operator meaningfully**
+>
+> Identify an operator with a genuinely intuitive, sensible meaning for your class, exactly this topic's Point addition.Define the matching special method, exactly __add__ for plus.Return a genuinely new object representing the correct result.Use the operator naturally, object1 plus object2, exactly like any built-in type.
 
 ![point1 plus point2 calling the add method, returning a genuinely new combined Point](images/python-operator-overloading/1786104352092-23171921.png)
 
@@ -84,7 +92,9 @@ The Point addition fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A Money class in a genuinely real financial application overloads __add__ and __sub__, letting code write total = price1 + price2 naturally, while internally guaranteeing genuinely correct decimal precision, exactly Module 2's money-handling lesson, hidden safely behind familiar, intuitive operator syntax.
+> **Real-world production example**
+>
+> A Money class in a genuinely real financial application overloads __add__ and __sub__, letting code write total = price1 + price2 naturally, while internally guaranteeing genuinely correct decimal precision, exactly Module 2's money-handling lesson, hidden safely behind familiar, intuitive operator syntax.
 
 ---
 

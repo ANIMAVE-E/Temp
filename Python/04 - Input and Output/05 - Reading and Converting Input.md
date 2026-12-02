@@ -16,15 +16,21 @@ A real program cannot simply trust that a user will always type exactly what is 
 
 ### 1.1 A real-life example
 
-A student built a simple age verification program that crashed completely the moment a user typed "twenty" instead of "20". A real, professional program needs to genuinely anticipate this kind of mistake, checking whether the input can actually be converted before trying, rather than assuming every user will always type a perfectly valid number.
+> **Real-world example**
+>
+> A student built a simple age verification program that crashed completely the moment a user typed "twenty" instead of "20". A real, professional program needs to genuinely anticipate this kind of mistake, checking whether the input can actually be converted before trying, rather than assuming every user will always type a perfectly valid number.
 
 ### 1.2 The business problem
 
-Real users make genuine typing mistakes, and a program that crashes completely the moment input does not match exactly what was expected provides a genuinely poor, fragile experience.
+> **The business problem**
+>
+> Real users make genuine typing mistakes, and a program that crashes completely the moment input does not match exactly what was expected provides a genuinely poor, fragile experience.
 
 ### 1.3 Why this concept is needed
 
-Combining input(), careful casting, and basic validation lets your program handle genuinely unexpected user input gracefully, rather than crashing the moment something does not match exactly what you expected.
+> **Why this concept matters**
+>
+> Combining input(), careful casting, and basic validation lets your program handle genuinely unexpected user input gracefully, rather than crashing the moment something does not match exactly what you expected.
 
 ---
 
@@ -58,7 +64,9 @@ A genuinely robust input-reading pattern combines strip(), a validation check, a
 
 ### 3.1 Step-by-step workflow
 
-Read the raw input with a clear prompt message.Strip any accidental extra whitespace with strip().Check whether the text looks genuinely valid before casting it.Only proceed with the converted value once it has passed your validation check.
+> **Step-by-step workflow, reading input robustly**
+>
+> Read the raw input with a clear prompt message.Strip any accidental extra whitespace with strip().Check whether the text looks genuinely valid before casting it.Only proceed with the converted value once it has passed your validation check.
 
 ![A user typing something, an attempt to convert it, and using it safely once confirmed valid](images/python-reading-and-converting-input/1786097945955-671745807.png)
 
@@ -84,7 +92,9 @@ The age verification fix from this topic's real-life example, checking validity 
 
 ### 5.3 A real-world production example
 
-Command-line tools accepting a configuration value from a user commonly validate it thoroughly before proceeding, checking a port number is genuinely numeric and within a valid range, rather than blindly trusting whatever was typed and potentially crashing or misconfiguring the entire application later.
+> **Real-world production example**
+>
+> Command-line tools accepting a configuration value from a user commonly validate it thoroughly before proceeding, checking a port number is genuinely numeric and within a valid range, rather than blindly trusting whatever was typed and potentially crashing or misconfiguring the entire application later.
 
 ---
 

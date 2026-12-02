@@ -16,15 +16,21 @@ This is arguably the single most important concept in this entire course, nearly
 
 ### 1.1 A real-life example
 
-An ATM machine needs to display a low balance warning only when a customer's account balance genuinely falls below a certain amount, not every single time someone checks their balance. Writing if balance < 1000: print("Low balance warning") captures exactly this logic, the warning message only ever runs when the condition is genuinely true, staying silent otherwise.
+> **Real-world example**
+>
+> An ATM machine needs to display a low balance warning only when a customer's account balance genuinely falls below a certain amount, not every single time someone checks their balance. Writing if balance < 1000: print("Low balance warning") captures exactly this logic, the warning message only ever runs when the condition is genuinely true, staying silent otherwise.
 
 ### 1.2 The business problem
 
-A program that always runs the exact same code regardless of the actual data it is working with cannot respond intelligently to different real situations.
+> **The business problem**
+>
+> A program that always runs the exact same code regardless of the actual data it is working with cannot respond intelligently to different real situations.
 
 ### 1.3 Why this concept is needed
 
-The if statement lets your program run a specific block of code only when a condition is genuinely true, exactly the low balance warning in this topic's ATM example.
+> **Why this concept matters**
+>
+> The if statement lets your program run a specific block of code only when a condition is genuinely true, exactly the low balance warning in this topic's ATM example.
 
 ---
 
@@ -57,7 +63,9 @@ If the condition is False and there is no else, covered in the next topic, Pytho
 
 ### 3.1 Step-by-step workflow
 
-Write if, followed by a condition using comparison or logical operators.End the line with a colon.Indent the code that should run only when the condition is true.Any code after the indented block, back at the original level, always runs regardless.
+> **Step-by-step workflow, writing your first if statement**
+>
+> Write if, followed by a condition using comparison or logical operators.End the line with a colon.Indent the code that should run only when the condition is true.Any code after the indented block, back at the original level, always runs regardless.
 
 ![A condition checked, the block running if true, skipped entirely if false](images/python-if-statement/1786098018592-425668933.png)
 
@@ -83,7 +91,9 @@ The ATM low balance warning from this topic's real-life example.
 
 ### 5.3 A real-world production example
 
-Every login system uses an if statement to check whether an entered password matches the stored one, running the "access granted" code only when that specific condition is genuinely true, exactly the same fundamental pattern this topic teaches, protecting something as important as a real user account.
+> **Real-world production example**
+>
+> Every login system uses an if statement to check whether an entered password matches the stored one, running the "access granted" code only when that specific condition is genuinely true, exactly the same fundamental pattern this topic teaches, protecting something as important as a real user account.
 
 ---
 

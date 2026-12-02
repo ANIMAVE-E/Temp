@@ -16,15 +16,21 @@ This is exactly how real, professional classes produce genuinely readable, usefu
 
 ### 1.1 A real-life example
 
-A developer debugging their BankAccount class from Module 14 kept printing account objects to check their state, but seeing only  told them genuinely nothing useful at all. Adding def __str__(self): return f"BankAccount({self.owner_name}, Rs. {self.balance})" made print(account) instantly show exactly the genuinely useful information they actually needed to see.
+> **Real-world example**
+>
+> A developer debugging their BankAccount class from Module 14 kept printing account objects to check their state, but seeing only  told them genuinely nothing useful at all. Adding def __str__(self): return f"BankAccount({self.owner_name}, Rs. {self.balance})" made print(account) instantly show exactly the genuinely useful information they actually needed to see.
 
 ### 1.2 The business problem
 
-Python's default way of displaying an object, exactly the cryptic memory address shown by default, is genuinely useless for actually understanding what that object represents or currently contains.
+> **The business problem**
+>
+> Python's default way of displaying an object, exactly the cryptic memory address shown by default, is genuinely useless for actually understanding what that object represents or currently contains.
 
 ### 1.3 Why this concept is needed
 
-__str__ and __repr__ let you control exactly how an object genuinely displays, exactly the BankAccount fix in this topic's real-life example, replacing Python's cryptic default with real, useful information.
+> **Why this concept matters**
+>
+> __str__ and __repr__ let you control exactly how an object genuinely displays, exactly the BankAccount fix in this topic's real-life example, replacing Python's cryptic default with real, useful information.
 
 ---
 
@@ -57,7 +63,9 @@ Both methods must genuinely return a string, exactly like any function's return 
 
 ### 3.1 Step-by-step workflow
 
-Define def __str__(self): returning a genuinely friendly, readable description.Define def __repr__(self): returning a genuinely precise, developer-focused description.print(object) and str(object) automatically use __str__.The REPL and lists automatically use __repr__ when displaying the object.
+> **Step-by-step workflow, adding __str__ and __repr__**
+>
+> Define def __str__(self): returning a genuinely friendly, readable description.Define def __repr__(self): returning a genuinely precise, developer-focused description.print(object) and str(object) automatically use __str__.The REPL and lists automatically use __repr__ when displaying the object.
 
 ![str for a genuine human reader, friendly and readable, repr for a genuine developer, precise and unambiguous](images/python-str-and-repr/1786104099917-933981539.png)
 
@@ -83,7 +91,9 @@ The BankAccount fix from this topic's real-life example, with both __str__ and _
 
 ### 5.3 A real-world production example
 
-Every well-designed Python library class, exactly like the ones you have used throughout this course, defines __repr__ so that when you print a list of objects, from Module 8, while debugging, you genuinely see meaningful information about each one instead of a list of cryptic memory addresses.
+> **Real-world production example**
+>
+> Every well-designed Python library class, exactly like the ones you have used throughout this course, defines __repr__ so that when you print a list of objects, from Module 8, while debugging, you genuinely see meaningful information about each one instead of a list of cryptic memory addresses.
 
 ---
 

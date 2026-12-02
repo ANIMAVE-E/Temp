@@ -16,15 +16,21 @@ This is exactly how you will access individual pieces of data from any collectio
 
 ### 1.1 A real-life example
 
-A leaderboard system needed to display just the top 3 scorers from a list of fifty ranked players, without genuinely needing to loop through and manually collect the first three. Writing top_scorers = leaderboard[0:3] sliced out exactly the first three items directly, instantly getting the genuinely needed subset without any manual loop at all.
+> **Real-world example**
+>
+> A leaderboard system needed to display just the top 3 scorers from a list of fifty ranked players, without genuinely needing to loop through and manually collect the first three. Writing top_scorers = leaderboard[0:3] sliced out exactly the first three items directly, instantly getting the genuinely needed subset without any manual loop at all.
 
 ### 1.2 The business problem
 
-Sometimes you genuinely need just one specific item from a list, or a specific range of items, not the entire collection, and looping through everything just to grab a small piece feels like real overkill.
+> **The business problem**
+>
+> Sometimes you genuinely need just one specific item from a list, or a specific range of items, not the entire collection, and looping through everything just to grab a small piece feels like real overkill.
 
 ### 1.3 Why this concept is needed
 
-Indexing and slicing let you access exactly one item, or a genuine range of items, from a list directly, exactly the top-3 leaderboard example in this topic's real-life example, without needing a manual loop.
+> **Why this concept matters**
+>
+> Indexing and slicing let you access exactly one item, or a genuine range of items, from a list directly, exactly the top-3 leaderboard example in this topic's real-life example, without needing a manual loop.
 
 ---
 
@@ -58,7 +64,9 @@ Leaving out start, like list[:3], genuinely starts from the beginning, and leavi
 
 ### 3.1 Step-by-step workflow
 
-Use list[index] to get exactly one item at a specific position.Use a negative index to count from the end instead of the beginning.Use list[start:stop] to get a genuine range of items as a new list.Omit start or stop to slice from the very beginning or all the way to the very end.
+> **Step-by-step workflow, accessing items with indexing and slicing**
+>
+> Use list[index] to get exactly one item at a specific position.Use a negative index to count from the end instead of the beginning.Use list[start:stop] to get a genuine range of items as a new list.Omit start or stop to slice from the very beginning or all the way to the very end.
 
 ![Index 0 giving the first item, index -1 giving the last item](images/python-indexing-and-slicing/1786100648403-279619148.png)
 
@@ -84,7 +92,9 @@ The top-3 leaderboard slice from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A news website displaying "the 5 most recent articles" uses slicing directly, articles[:5], to grab exactly the needed subset from a genuinely much larger list of all published articles, exactly this topic's pattern applied to real, live website content.
+> **Real-world production example**
+>
+> A news website displaying "the 5 most recent articles" uses slicing directly, articles[:5], to grab exactly the needed subset from a genuinely much larger list of all published articles, exactly this topic's pattern applied to real, live website content.
 
 ---
 

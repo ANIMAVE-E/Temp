@@ -16,15 +16,21 @@ This topic covers exactly how nested loops execute, and a genuinely important de
 
 ### 1.1 A real-life example
 
-A teacher wanted to print a seating chart for a classroom with 5 rows and 6 seats per row, needing to process every single seat in every single row. An outer loop iterating over each row, with an inner loop iterating over each seat within that row, correctly printed all thirty seats, exactly one row at a time, exactly the two-dimensional structure a nested loop naturally represents.
+> **Real-world example**
+>
+> A teacher wanted to print a seating chart for a classroom with 5 rows and 6 seats per row, needing to process every single seat in every single row. An outer loop iterating over each row, with an inner loop iterating over each seat within that row, correctly printed all thirty seats, exactly one row at a time, exactly the two-dimensional structure a nested loop naturally represents.
 
 ### 1.2 The business problem
 
-A single loop can only process one dimension of data at a time, but real data, like a grid, a table, or a seating chart, often genuinely has two dimensions, rows and columns, both needing to be processed together.
+> **The business problem**
+>
+> A single loop can only process one dimension of data at a time, but real data, like a grid, a table, or a seating chart, often genuinely has two dimensions, rows and columns, both needing to be processed together.
 
 ### 1.3 Why this concept is needed
 
-Nested loops let you process genuinely two-dimensional data, like the classroom seating chart in this topic's real-life example, with an inner loop running completely for every single pass of an outer loop.
+> **Why this concept matters**
+>
+> Nested loops let you process genuinely two-dimensional data, like the classroom seating chart in this topic's real-life example, with an inner loop running completely for every single pass of an outer loop.
 
 ---
 
@@ -57,7 +63,9 @@ Exactly as noted in the earlier break topic, a break or continue inside the inne
 
 ### 3.1 Step-by-step workflow
 
-Write your outer for or while loop for the larger dimension.Indent one further level and write the inner loop for the smaller dimension.The inner loop runs completely for each single pass of the outer loop.Once the inner loop finishes, the outer loop advances to its next item.
+> **Step-by-step workflow, writing a nested loop**
+>
+> Write your outer for or while loop for the larger dimension.Indent one further level and write the inner loop for the smaller dimension.The inner loop runs completely for each single pass of the outer loop.Once the inner loop finishes, the outer loop advances to its next item.
 
 ![The outer loop on one row, the inner loop running completely, then the outer loop moving to the next row](images/python-nested-loops/1786098738034-276091308.png)
 
@@ -83,7 +91,9 @@ The classroom seating chart from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A spreadsheet processing tool uses nested loops to read every cell in a table, an outer loop for each row and an inner loop for each column within that row, exactly this topic's seating chart pattern, applied to real, genuine tabular business data.
+> **Real-world production example**
+>
+> A spreadsheet processing tool uses nested loops to read every cell in a table, an outer loop for each row and an inner loop for each column within that row, exactly this topic's seating chart pattern, applied to real, genuine tabular business data.
 
 ---
 

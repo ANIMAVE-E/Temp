@@ -16,15 +16,21 @@ This is exactly how a real API response, a user database record, or a genuinely 
 
 ### 1.1 A real-life example
 
-A developer needed to store multiple users, each with their own genuinely structured profile of name, email, and address, where address itself was a further structured record of street, city, and postal code. A nested dictionary, users = {"priya": {"name": "Priya", "address": {"city": "Mumbai", "postal_code": "400001"}}}, represented this naturally, mirroring the genuine, real hierarchy of the actual data.
+> **Real-world example**
+>
+> A developer needed to store multiple users, each with their own genuinely structured profile of name, email, and address, where address itself was a further structured record of street, city, and postal code. A nested dictionary, users = {"priya": {"name": "Priya", "address": {"city": "Mumbai", "postal_code": "400001"}}}, represented this naturally, mirroring the genuine, real hierarchy of the actual data.
 
 ### 1.2 The business problem
 
-Real data often genuinely has more than one level of structure, a user with an address, an order with several line items, and a single flat dictionary cannot naturally represent that genuine hierarchy.
+> **The business problem**
+>
+> Real data often genuinely has more than one level of structure, a user with an address, an order with several line items, and a single flat dictionary cannot naturally represent that genuine hierarchy.
 
 ### 1.3 Why this concept is needed
 
-A nested dictionary lets you represent genuinely multi-level, real-world data naturally, exactly the user profile with a nested address in this topic's real-life example, mirroring the data's own real structure.
+> **Why this concept matters**
+>
+> A nested dictionary lets you represent genuinely multi-level, real-world data naturally, exactly the user profile with a nested address in this topic's real-life example, mirroring the data's own real structure.
 
 ---
 
@@ -57,7 +63,9 @@ Processing every value in a nested dictionary typically combines this module's .
 
 ### 3.1 Step-by-step workflow
 
-Create a nested dictionary, mirroring the genuine, real hierarchy of your actual data.Access an entire inner dictionary with a single key, exactly like any dictionary.Chain accesses together to reach a specific, genuinely deep value.Use chained .get() calls for genuinely safe access at any level that might be missing.
+> **Step-by-step workflow, working with a nested dictionary**
+>
+> Create a nested dictionary, mirroring the genuine, real hierarchy of your actual data.Access an entire inner dictionary with a single key, exactly like any dictionary.Chain accesses together to reach a specific, genuinely deep value.Use chained .get() calls for genuinely safe access at any level that might be missing.
 
 ![Users indexed at priya giving her entire profile, then indexed at email giving one specific field](images/python-nested-dictionaries/1786101709851-49440034.png)
 
@@ -83,7 +91,9 @@ The user profile with a nested address from this topic's real-life example, work
 
 ### 5.3 A real-world production example
 
-A real e-commerce order confirmation typically arrives as a genuinely nested dictionary, an order containing customer details, a list of line items, and a shipping address, all nested together, exactly the real, multi-level structure this topic's pattern is built to represent naturally.
+> **Real-world production example**
+>
+> A real e-commerce order confirmation typically arrives as a genuinely nested dictionary, an order containing customer details, a list of line items, and a shipping address, all nested together, exactly the real, multi-level structure this topic's pattern is built to represent naturally.
 
 ---
 

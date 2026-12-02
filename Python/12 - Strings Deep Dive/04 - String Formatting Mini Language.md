@@ -16,15 +16,21 @@ This is exactly what turns a plain, functional number into a genuinely polished,
 
 ### 1.1 A real-life example
 
-A developer building a sales report needed to display a revenue figure of 1250000 as a genuinely readable "Rs. 1,250,000.00", not the plain, hard-to-read raw number. Writing f"Rs. {revenue:,.2f}" applied both a thousands separator and exactly two decimal places in one single, compact format specification, producing a genuinely professional, readable result instantly.
+> **Real-world example**
+>
+> A developer building a sales report needed to display a revenue figure of 1250000 as a genuinely readable "Rs. 1,250,000.00", not the plain, hard-to-read raw number. Writing f"Rs. {revenue:,.2f}" applied both a thousands separator and exactly two decimal places in one single, compact format specification, producing a genuinely professional, readable result instantly.
 
 ### 1.2 The business problem
 
-A raw number, printed directly, is genuinely hard to read at a glance, especially a large one, and manually formatting it with commas and fixed decimal places by hand would be tedious and error-prone.
+> **The business problem**
+>
+> A raw number, printed directly, is genuinely hard to read at a glance, especially a large one, and manually formatting it with commas and fixed decimal places by hand would be tedious and error-prone.
 
 ### 1.3 Why this concept is needed
 
-The format specification mini-language lets you control exactly how a value displays, exactly the readable revenue figure in this topic's real-life example, directly within an f-string's curly braces.
+> **Why this concept matters**
+>
+> The format specification mini-language lets you control exactly how a value displays, exactly the readable revenue figure in this topic's real-life example, directly within an f-string's curly braces.
 
 ---
 
@@ -58,7 +64,9 @@ The format specification mini-language lets you control exactly how a value disp
 
 ### 3.1 Step-by-step workflow
 
-Write your f-string with the value inside curly braces, exactly Module 4's syntax.Add a colon followed by the specific format you genuinely need.Combine specifiers, like :,.2f, for multiple formatting rules together.Test the result directly to confirm it displays exactly as genuinely intended.
+> **Step-by-step workflow, formatting a value precisely**
+>
+> Write your f-string with the value inside curly braces, exactly Module 4's syntax.Add a colon followed by the specific format you genuinely need.Combine specifiers, like :,.2f, for multiple formatting rules together.Test the result directly to confirm it displays exactly as genuinely intended.
 
 ![Decimal places using point 2 f, thousands separator using a comma, both format specifiers](images/python-string-formatting-mini-language/1786102424779-770583623.png)
 
@@ -84,7 +92,9 @@ The readable revenue figure from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A financial dashboard displaying quarterly growth uses {growth:.1%} to show a raw decimal like 0.127 as a genuinely clear "12.7%" directly in the interface, exactly this topic's percentage formatting applied to real, everyday business reporting.
+> **Real-world production example**
+>
+> A financial dashboard displaying quarterly growth uses {growth:.1%} to show a raw decimal like 0.127 as a genuinely clear "12.7%" directly in the interface, exactly this topic's percentage formatting applied to real, everyday business reporting.
 
 ---
 

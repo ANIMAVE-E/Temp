@@ -16,15 +16,21 @@ Understanding the difference, and Python's actual rules for valid identifiers, p
 
 ### 1.1 A real-life example
 
-A beginner tried to name a variable class to store which class a student belonged to, and got a confusing SyntaxError with no obvious explanation. It turned out class is a reserved keyword in Python, used for defining classes, a concept covered much later in this course, and cannot be used as a variable name. Renaming it to student_class fixed the error immediately.
+> **Real-world example**
+>
+> A beginner tried to name a variable class to store which class a student belonged to, and got a confusing SyntaxError with no obvious explanation. It turned out class is a reserved keyword in Python, used for defining classes, a concept covered much later in this course, and cannot be used as a variable name. Renaming it to student_class fixed the error immediately.
 
 ### 1.2 The business problem
 
-Without knowing which words Python has reserved for its own use, you can accidentally try to use one as a variable name and hit a confusing error with no obvious cause.
+> **The business problem**
+>
+> Without knowing which words Python has reserved for its own use, you can accidentally try to use one as a variable name and hit a confusing error with no obvious cause.
 
 ### 1.3 Why this concept is needed
 
-Knowing Python's reserved keywords, and the actual rules for valid identifiers, prevents confusing naming errors and helps you choose clear, valid names for everything you create in your programs.
+> **Why this concept matters**
+>
+> Knowing Python's reserved keywords, and the actual rules for valid identifiers, prevents confusing naming errors and helps you choose clear, valid names for everything you create in your programs.
 
 ---
 
@@ -57,7 +63,9 @@ Python treats uppercase and lowercase letters as genuinely different, meaning to
 
 ### 3.1 Step-by-step workflow
 
-Start your name with a letter or an underscore, never a digit.Use only letters, digits, and underscores for the rest of the name.Check it is not one of Python's reserved keywords.Choose a name that clearly describes what it represents.
+> **Step-by-step workflow, choosing a valid identifier**
+>
+> Start your name with a letter or an underscore, never a digit.Use only letters, digits, and underscores for the rest of the name.Check it is not one of Python's reserved keywords.Choose a name that clearly describes what it represents.
 
 ![An identifier starting with a letter or underscore, containing only letters digits and underscores, and not a reserved keyword](images/python-python-keywords-and-identifiers/1786096551653-486606566.png)
 
@@ -83,7 +91,9 @@ Listing Python's reserved keywords using the built-in keyword module.
 
 ### 5.3 A real-world production example
 
-Professional Python style guides commonly recommend descriptive, lowercase identifiers with underscores between words, like calculate_monthly_total, rather than short, unclear names like x or cmt, precisely because clear identifiers make a large, real codebase genuinely easier for a whole team to navigate.
+> **Real-world production example**
+>
+> Professional Python style guides commonly recommend descriptive, lowercase identifiers with underscores between words, like calculate_monthly_total, rather than short, unclear names like x or cmt, precisely because clear identifiers make a large, real codebase genuinely easier for a whole team to navigate.
 
 ---
 

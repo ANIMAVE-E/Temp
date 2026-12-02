@@ -16,15 +16,21 @@ This final topic in Module 22 covers writing defensive code, genuinely combining
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's quality control station genuinely checks every single bolt's measurement right at the entrance of the production line, before it is ever allowed to proceed any further, rather than genuinely waiting for a defective bolt to reach an actual customer before anyone notices a real problem. def process_order(order): if "quantity" not in order or order["quantity"] <= 0: return "Invalid order" genuinely does the exact same thing, checking real input at the very front door, before the rest of the function ever trusts it.
+> **Real-world example**
+>
+> A Coimbatore textile mill's quality control station genuinely checks every single bolt's measurement right at the entrance of the production line, before it is ever allowed to proceed any further, rather than genuinely waiting for a defective bolt to reach an actual customer before anyone notices a real problem. def process_order(order): if "quantity" not in order or order["quantity"] <= 0: return "Invalid order" genuinely does the exact same thing, checking real input at the very front door, before the rest of the function ever trusts it.
 
 ### 1.2 The business problem
 
-A function genuinely trusting its real input without checking it first can crash deep inside its own logic, exactly this module's previous topic's common exception types, far from the actual real, root cause.
+> **The business problem**
+>
+> A function genuinely trusting its real input without checking it first can crash deep inside its own logic, exactly this module's previous topic's common exception types, far from the actual real, root cause.
 
 ### 1.3 Why this concept is needed
 
-Defensive code genuinely checks real input before using it, exactly the textile mill's quality control station at the production line's entrance, preventing an error rather than merely reacting to one after it has already happened.
+> **Why this concept matters**
+>
+> Defensive code genuinely checks real input before using it, exactly the textile mill's quality control station at the production line's entrance, preventing an error rather than merely reacting to one after it has already happened.
 
 ---
 
@@ -58,7 +64,9 @@ Defensive code genuinely uses Module 13's raise for expected real failures, this
 
 ### 3.1 Step-by-step workflow
 
-List every genuine assumption the function makes about its real input.Check each one explicitly at the very top, exactly the quality control station's entrance.Raise a clear, real exception, Module 13, or log a warning, this module's earlier topic, the instant something fails.Only genuinely proceed to the real core logic once every input has actually been validated.
+> **Step-by-step workflow, writing a genuinely defensive function**
+>
+> List every genuine assumption the function makes about its real input.Check each one explicitly at the very top, exactly the quality control station's entrance.Raise a clear, real exception, Module 13, or log a warning, this module's earlier topic, the instant something fails.Only genuinely proceed to the real core logic once every input has actually been validated.
 
 ![validate first then process, genuinely catches bad data at the real front door, the rest of the function trusts genuinely clean input](images/python-writing-defensive-code/1786106932308-905280010.png)
 
@@ -84,7 +92,9 @@ A function combining Module 13's raise for expected failures and this module's a
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's order-processing system genuinely validates every incoming order at the real front door, exactly this topic's core idea, rejecting a genuinely missing quantity or an invalid color before that order is ever allowed to reach the real production line.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's order-processing system genuinely validates every incoming order at the real front door, exactly this topic's core idea, rejecting a genuinely missing quantity or an invalid color before that order is ever allowed to reach the real production line.
 
 ---
 

@@ -16,15 +16,21 @@ You have actually already used keyword arguments a few times in this course with
 
 ### 1.1 A real-life example
 
-A function booking a flight, def book_flight(origin, destination, passengers):, was called as book_flight("Mumbai", "Delhi", 2) in one part of a codebase, and a new developer, genuinely unfamiliar with the exact parameter order, accidentally called it as book_flight("Delhi", "Mumbai", 2) elsewhere, silently booking the flight in reverse. Using keyword arguments instead, book_flight(origin="Mumbai", destination="Delhi", passengers=2), would have made the mistake immediately obvious just by reading the call.
+> **Real-world example**
+>
+> A function booking a flight, def book_flight(origin, destination, passengers):, was called as book_flight("Mumbai", "Delhi", 2) in one part of a codebase, and a new developer, genuinely unfamiliar with the exact parameter order, accidentally called it as book_flight("Delhi", "Mumbai", 2) elsewhere, silently booking the flight in reverse. Using keyword arguments instead, book_flight(origin="Mumbai", destination="Delhi", passengers=2), would have made the mistake immediately obvious just by reading the call.
 
 ### 1.2 The business problem
 
-Relying purely on positional order for a function with several similar-looking parameters, exactly this topic's origin-and-destination example, creates a genuine, easy-to-make mistake that produces no error at all, just a silently wrong result.
+> **The business problem**
+>
+> Relying purely on positional order for a function with several similar-looking parameters, exactly this topic's origin-and-destination example, creates a genuine, easy-to-make mistake that produces no error at all, just a silently wrong result.
 
 ### 1.3 Why this concept is needed
 
-Keyword arguments let you pass each argument by its parameter's actual name, exactly the flight booking fix in this topic's real-life example, removing any risk of a silent, order-based mistake.
+> **Why this concept matters**
+>
+> Keyword arguments let you pass each argument by its parameter's actual name, exactly the flight booking fix in this topic's real-life example, removing any risk of a silent, order-based mistake.
 
 ---
 
@@ -57,7 +63,9 @@ Even when order would technically be correct, keyword arguments make a function 
 
 ### 3.1 Step-by-step workflow
 
-Identify a function call where the argument order might genuinely be confusing or error-prone.Write parameter_name=value for each argument instead of a bare value.Arrange them in whatever order genuinely reads clearest, order no longer matters.Mix with positional arguments if needed, keeping every positional one before any keyword one.
+> **Step-by-step workflow, using keyword arguments**
+>
+> Identify a function call where the argument order might genuinely be confusing or error-prone.Write parameter_name=value for each argument instead of a bare value.Arrange them in whatever order genuinely reads clearest, order no longer matters.Mix with positional arguments if needed, keeping every positional one before any keyword one.
 
 ![Positional arguments where order matters and swapping is easy, versus keyword arguments that are clear and safe in any order](images/python-keyword-arguments/1786099044620-342236832.png)
 
@@ -83,7 +91,9 @@ The flight booking fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-Configuration functions across real applications, setting up a database connection with host, port, username, and password parameters, are almost always called using keyword arguments specifically, since several of these parameters are strings that could otherwise be silently swapped by mistake with genuinely serious consequences.
+> **Real-world production example**
+>
+> Configuration functions across real applications, setting up a database connection with host, port, username, and password parameters, are almost always called using keyword arguments specifically, since several of these parameters are strings that could otherwise be silently swapped by mistake with genuinely serious consequences.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers generator expressions, the genuine, shortest way to write a si
 
 ### 1.1 A real-life example
 
-A Coimbatore wholesale trader genuinely wants a quick, one-line running total of item prices with 5 percent tax added, without writing an entire separate function just for that, exactly the kind of genuinely simple transformation Module 8's list comprehension already handled for building a real list. sum(price * 1.05 for price in prices) genuinely does the same transformation as a comprehension, but as a generator expression, computing one price at a time rather than building the entire real list first.
+> **Real-world example**
+>
+> A Coimbatore wholesale trader genuinely wants a quick, one-line running total of item prices with 5 percent tax added, without writing an entire separate function just for that, exactly the kind of genuinely simple transformation Module 8's list comprehension already handled for building a real list. sum(price * 1.05 for price in prices) genuinely does the same transformation as a comprehension, but as a generator expression, computing one price at a time rather than building the entire real list first.
 
 ### 1.2 The business problem
 
-The previous topic's full generator function, def with yield, genuinely feels like real overkill for a transformation as simple as squaring every number in a genuine range.
+> **The business problem**
+>
+> The previous topic's full generator function, def with yield, genuinely feels like real overkill for a transformation as simple as squaring every number in a genuine range.
 
 ### 1.3 Why this concept is needed
 
-A generator expression genuinely gives the previous topic's pause-and-resume behavior in one single, compact line, exactly Module 8's comprehension syntax, but genuinely lazy rather than building an entire list upfront.
+> **Why this concept matters**
+>
+> A generator expression genuinely gives the previous topic's pause-and-resume behavior in one single, compact line, exactly Module 8's comprehension syntax, but genuinely lazy rather than building an entire list upfront.
 
 ---
 
@@ -57,7 +63,9 @@ sum(price * 1.05 for price in prices) genuinely omits the extra parentheses when
 
 ### 3.1 Step-by-step workflow
 
-squares = (x * x for x in range(5)) genuinely creates the generator, computing nothing at all yet.next(squares) genuinely computes and returns only the first value, 0.Each following next() call genuinely computes exactly one more value, on demand.Looping with for genuinely drives this exact same next() process automatically.
+> **Step-by-step workflow, exactly what a generator expression genuinely does**
+>
+> squares = (x * x for x in range(5)) genuinely creates the generator, computing nothing at all yet.next(squares) genuinely computes and returns only the first value, 0.Each following next() call genuinely computes exactly one more value, on demand.Looping with for genuinely drives this exact same next() process automatically.
 
 ![x times x for x in range, nothing computed yet at all, each value genuinely computed only when next is called](images/python-generator-expressions/1786105759351-390026961.png)
 
@@ -83,7 +91,9 @@ sum() and max() genuinely called directly on a generator expression, no intermed
 
 ### 5.3 A real-world production example
 
-A Coimbatore wholesale trader's billing script genuinely computes sum(price * 1.05 for price in prices) directly, exactly this topic's real-life example, never building an intermediate real list of taxed prices at all, just the one final total needed.
+> **Real-world production example**
+>
+> A Coimbatore wholesale trader's billing script genuinely computes sum(price * 1.05 for price in prices) directly, exactly this topic's real-life example, never building an intermediate real list of taxed prices at all, just the one final total needed.
 
 ---
 

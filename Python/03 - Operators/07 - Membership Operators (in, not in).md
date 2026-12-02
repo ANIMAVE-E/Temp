@@ -16,15 +16,21 @@ This is genuinely one of the most frequently used operators in real Python code,
 
 ### 1.1 A real-life example
 
-A ticket booking system needed to check whether a customer's selected seat number was already in a list of booked seats before confirming a new booking. Writing if seat_number in booked_seats answered this instantly and clearly, with no need to manually loop through every single booked seat comparing each one individually.
+> **Real-world example**
+>
+> A ticket booking system needed to check whether a customer's selected seat number was already in a list of booked seats before confirming a new booking. Writing if seat_number in booked_seats answered this instantly and clearly, with no need to manually loop through every single booked seat comparing each one individually.
 
 ### 1.2 The business problem
 
-Checking whether a value exists inside a collection by manually writing a loop and comparing each item individually is genuinely repetitive and adds unnecessary complexity for such a common task.
+> **The business problem**
+>
+> Checking whether a value exists inside a collection by manually writing a loop and comparing each item individually is genuinely repetitive and adds unnecessary complexity for such a common task.
 
 ### 1.3 Why this concept is needed
 
-Membership operators let you check whether a value exists inside a collection in one clean, readable line, exactly the seat availability check in this topic's booking system example.
+> **Why this concept matters**
+>
+> Membership operators let you check whether a value exists inside a collection in one clean, readable line, exactly the seat availability check in this topic's booking system example.
 
 ---
 
@@ -58,7 +64,9 @@ When used with a dictionary, in checks the dictionary's keys by default, not its
 
 ### 3.1 Step-by-step workflow
 
-Identify the collection you want to search inside.Write value in collection to check for presence.Write value not in collection to check for absence instead.Use the resulting boolean directly in an if statement or store it in a variable.
+> **Step-by-step workflow, checking membership**
+>
+> Identify the collection you want to search inside.Write value in collection to check for presence.Write value not in collection to check for absence instead.Use the resulting boolean directly in an if statement or store it in a variable.
 
 ![Checking if mango is in the fruit list, producing True or False, with no manual loop needed](images/python-membership-operators-in-not-in/1786097597123-483900098.png)
 
@@ -84,7 +92,9 @@ The seat booking check from this topic's real-life example, using in against a l
 
 ### 5.3 A real-world production example
 
-A username registration system checks if username in existing_usernames before allowing a new account to be created, exactly this topic's membership pattern, preventing two different users from ever registering the exact same username.
+> **Real-world production example**
+>
+> A username registration system checks if username in existing_usernames before allowing a new account to be created, exactly this topic's membership pattern, preventing two different users from ever registering the exact same username.
 
 ---
 

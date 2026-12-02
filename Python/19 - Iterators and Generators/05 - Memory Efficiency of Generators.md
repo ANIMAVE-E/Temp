@@ -16,15 +16,21 @@ This topic measures the genuine, real memory difference between a list and a gen
 
 ### 1.1 A real-life example
 
-A Coimbatore wholesale trader tallying a million real transaction receipts genuinely processes one at a time, notes the running total, and discards it, rather than genuinely piling every single receipt onto the counter simultaneously before starting to add. sum(amount for amount in transactions) genuinely works the exact same way, one amount is held in memory at a time, exactly the opposite of sum([amount for amount in transactions]), which genuinely builds the entire real list first.
+> **Real-world example**
+>
+> A Coimbatore wholesale trader tallying a million real transaction receipts genuinely processes one at a time, notes the running total, and discards it, rather than genuinely piling every single receipt onto the counter simultaneously before starting to add. sum(amount for amount in transactions) genuinely works the exact same way, one amount is held in memory at a time, exactly the opposite of sum([amount for amount in transactions]), which genuinely builds the entire real list first.
 
 ### 1.2 The business problem
 
-A Module 8 list comprehension over a genuinely huge real dataset, a million transactions, builds and holds every single value in memory simultaneously, even when only one final total is truly ever needed.
+> **The business problem**
+>
+> A Module 8 list comprehension over a genuinely huge real dataset, a million transactions, builds and holds every single value in memory simultaneously, even when only one final total is truly ever needed.
 
 ### 1.3 Why this concept is needed
 
-Measuring the genuine, real memory difference proves exactly why a generator, exactly the wholesale trader processing one receipt at a time, scales to a dataset a list comprehension genuinely cannot handle at all.
+> **Why this concept matters**
+>
+> Measuring the genuine, real memory difference proves exactly why a generator, exactly the wholesale trader processing one receipt at a time, scales to a dataset a list comprehension genuinely cannot handle at all.
 
 ---
 
@@ -57,7 +63,9 @@ A generator trades genuinely real, repeated re-computation and single-use limita
 
 ### 3.1 Step-by-step workflow
 
-Build transactions_list = [i for i in range(1000000)], a genuinely full, real list.Build transactions_gen = (i for i in range(1000000)), a genuinely lazy generator.Compare sys.getsizeof() on both, the real, dramatic difference becomes obvious immediately.sum() over either genuinely produces the exact same correct final total either way.
+> **Step-by-step workflow, measuring the wholesale trader's tally**
+>
+> Build transactions_list = [i for i in range(1000000)], a genuinely full, real list.Build transactions_gen = (i for i in range(1000000)), a genuinely lazy generator.Compare sys.getsizeof() on both, the real, dramatic difference becomes obvious immediately.sum() over either genuinely produces the exact same correct final total either way.
 
 ![sum of squares as a list genuinely builds all million values first, sum of squares as a generator genuinely one value at a time](images/python-memory-efficiency-of-generators/1786105874746-648539914.png)
 
@@ -83,7 +91,9 @@ The exact same comparison, now genuinely scaled up to a million items, showing t
 
 ### 5.3 A real-world production example
 
-The Coimbatore wholesale trader's year-end tallying script genuinely switches from a list comprehension to a generator expression once the real transaction count crosses into the hundreds of thousands, exactly this topic's core measurement, keeping real memory use flat regardless of how large the dataset genuinely grows.
+> **Real-world production example**
+>
+> The Coimbatore wholesale trader's year-end tallying script genuinely switches from a list comprehension to a generator expression once the real transaction count crosses into the hundreds of thousands, exactly this topic's core measurement, keeping real memory use flat regardless of how large the dataset genuinely grows.
 
 ---
 

@@ -16,15 +16,21 @@ This is genuinely one of the most transformative ideas in this entire course, le
 
 ### 1.1 A real-life example
 
-A teacher needed to print a report card comment for every student in a class of thirty, and writing thirty nearly identical print() statements by hand felt genuinely absurd. A for loop let them write the exact printing logic once, then automatically run it for every single name in a list of students, producing all thirty comments from just a few lines of code.
+> **Real-world example**
+>
+> A teacher needed to print a report card comment for every student in a class of thirty, and writing thirty nearly identical print() statements by hand felt genuinely absurd. A for loop let them write the exact printing logic once, then automatically run it for every single name in a list of students, producing all thirty comments from just a few lines of code.
 
 ### 1.2 The business problem
 
-Writing out the exact same operation repeatedly for every item in a collection, by hand, does not scale, it becomes genuinely impossible once the collection grows beyond a handful of items.
+> **The business problem**
+>
+> Writing out the exact same operation repeatedly for every item in a collection, by hand, does not scale, it becomes genuinely impossible once the collection grows beyond a handful of items.
 
 ### 1.3 Why this concept is needed
 
-The for loop lets you run the same block of code once for every item in a collection automatically, exactly the report card comment problem in this topic's classroom example, no matter how many items there genuinely are.
+> **Why this concept matters**
+>
+> The for loop lets you run the same block of code once for every item in a collection automatically, exactly the report card comment problem in this topic's classroom example, no matter how many items there genuinely are.
 
 ---
 
@@ -57,7 +63,9 @@ A for loop automatically stops once it has processed every single item, with no 
 
 ### 3.1 Step-by-step workflow
 
-Write for, a name for your loop variable, and in.Add the collection you want to loop over, and a colon.Indent the code that should run once per item.Python automatically repeats that block for every item, then continues after the loop.
+> **Step-by-step workflow, writing your first for loop**
+>
+> Write for, a name for your loop variable, and in.Add the collection you want to loop over, and a colon.Indent the code that should run once per item.Python automatically repeats that block for every item, then continues after the loop.
 
 ![The next item existing, the block running for it, looping back until no more items remain, then the loop ending](images/python-for-loop/1786098417622-577734110.png)
 
@@ -83,7 +91,9 @@ The report card comment example from this topic's real-life example.
 
 ### 5.3 A real-world production example
 
-An e-commerce system sending order confirmation emails loops over every item in a customer's order using a for loop, building a detailed receipt listing each product, exactly the same one-block-runs-many-times pattern this topic teaches, applied to a real, everyday online purchase.
+> **Real-world production example**
+>
+> An e-commerce system sending order confirmation emails loops over every item in a customer's order using a for loop, building a detailed receipt listing each product, exactly the same one-block-runs-many-times pattern this topic teaches, applied to a real, everyday online purchase.
 
 ---
 

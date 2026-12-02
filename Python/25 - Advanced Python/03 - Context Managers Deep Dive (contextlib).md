@@ -16,15 +16,21 @@ This topic covers writing a custom context manager, both the class-based __enter
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill genuinely locks and unlocks its raw materials storeroom automatically around every single withdrawal, the door genuinely opens right before an authorized staff member enters, and genuinely locks again right after they leave, whether the withdrawal went smoothly or something genuinely went wrong midway through. class StoreroomAccess: def __enter__(self): unlock(); def __exit__(self, *args): lock() genuinely gives code that exact same real guarantee, exactly Module 18's with open(...) as file:, but for any real resource at all.
+> **Real-world example**
+>
+> A Coimbatore textile mill genuinely locks and unlocks its raw materials storeroom automatically around every single withdrawal, the door genuinely opens right before an authorized staff member enters, and genuinely locks again right after they leave, whether the withdrawal went smoothly or something genuinely went wrong midway through. class StoreroomAccess: def __enter__(self): unlock(); def __exit__(self, *args): lock() genuinely gives code that exact same real guarantee, exactly Module 18's with open(...) as file:, but for any real resource at all.
 
 ### 1.2 The business problem
 
-Module 18's with statement worked genuinely well for files, but a genuinely different resource, a database connection, a storeroom lock, a real network session, needed the exact same open-then-close guarantee too.
+> **The business problem**
+>
+> Module 18's with statement worked genuinely well for files, but a genuinely different resource, a database connection, a storeroom lock, a real network session, needed the exact same open-then-close guarantee too.
 
 ### 1.3 Why this concept is needed
 
-A custom context manager genuinely extends Module 18's with guarantee to any real resource, exactly the textile mill's automatically locking storeroom, not merely files.
+> **Why this concept matters**
+>
+> A custom context manager genuinely extends Module 18's with guarantee to any real resource, exactly the textile mill's automatically locking storeroom, not merely files.
 
 ---
 
@@ -57,7 +63,9 @@ __exit__ genuinely receives details of any real exception that occurred, exactly
 
 ### 3.1 Step-by-step workflow
 
-with StoreroomAccess() as room: genuinely calls __enter__ first, unlocking the door.The indented block genuinely runs, withdrawing raw materials.Whether it finishes normally or a real error occurs, __exit__ genuinely runs next.__exit__ genuinely locks the door again, exactly Module 18's guaranteed cleanup.
+> **Step-by-step workflow, the textile mill's automatically locking storeroom**
+>
+> with StoreroomAccess() as room: genuinely calls __enter__ first, unlocking the door.The indented block genuinely runs, withdrawing raw materials.Whether it finishes normally or a real error occurs, __exit__ genuinely runs next.__exit__ genuinely locks the door again, exactly Module 18's guaranteed cleanup.
 
 ![with my custom manager as x, __enter__ genuinely runs first returns x, __exit__ genuinely always runs after even on a real error](images/python-context-managers-deep-dive-contextlib/1786107826474-531255826.png)
 
@@ -83,7 +91,9 @@ The exact same behavior rewritten using @contextmanager and yield, comparing bot
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's StoreroomAccess context manager from this topic's real-life example is worked out fully here, genuinely guaranteeing the storeroom locks again even if a real error occurs during a withdrawal.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's StoreroomAccess context manager from this topic's real-life example is worked out fully here, genuinely guaranteeing the storeroom locks again even if a real error occurs during a withdrawal.
 
 ---
 

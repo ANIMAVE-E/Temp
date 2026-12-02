@@ -16,15 +16,21 @@ finally, in particular, is exactly the tool for genuinely essential cleanup, clo
 
 ### 1.1 A real-life example
 
-A developer connecting to a database needed to genuinely guarantee the connection was closed properly, whether the actual query succeeded or failed with an error. Placing connection.close() inside a finally block guaranteed it genuinely ran every single time, success or failure, preventing a real, serious resource leak that could eventually exhaust the database's available connections.
+> **Real-world example**
+>
+> A developer connecting to a database needed to genuinely guarantee the connection was closed properly, whether the actual query succeeded or failed with an error. Placing connection.close() inside a finally block guaranteed it genuinely ran every single time, success or failure, preventing a real, serious resource leak that could eventually exhaust the database's available connections.
 
 ### 1.2 The business problem
 
-Some cleanup, closing a file, releasing a connection, genuinely must happen no matter what, and placing it only after the try block risks it being skipped entirely if an error was genuinely raised and never reached that point.
+> **The business problem**
+>
+> Some cleanup, closing a file, releasing a connection, genuinely must happen no matter what, and placing it only after the try block risks it being skipped entirely if an error was genuinely raised and never reached that point.
 
 ### 1.3 Why this concept is needed
 
-finally guarantees genuinely essential cleanup code runs no matter what happened, exactly the database connection closing in this topic's real-life example, while else runs code specifically only when nothing went wrong.
+> **Why this concept matters**
+>
+> finally guarantees genuinely essential cleanup code runs no matter what happened, exactly the database connection closing in this topic's real-life example, while else runs code specifically only when nothing went wrong.
 
 ---
 
@@ -57,7 +63,9 @@ Even if a function genuinely returns from inside a try or except block, from Mod
 
 ### 3.1 Step-by-step workflow
 
-Write your try and except blocks exactly as this module has already covered.Add else for code that should run genuinely only on success.Add finally for genuinely essential cleanup that must always happen.Trust finally to run even if the function returns early from inside try or except.
+> **Step-by-step workflow, using else and finally correctly**
+>
+> Write your try and except blocks exactly as this module has already covered.Add else for code that should run genuinely only on success.Add finally for genuinely essential cleanup that must always happen.Trust finally to run even if the function returns early from inside try or except.
 
 ![The try block succeeding runs else, while try or except finishing either way always runs finally](images/python-else-and-finally/1786102766248-98500242.png)
 
@@ -83,7 +91,9 @@ The database connection cleanup from this topic's real-life example, worked out 
 
 ### 5.3 A real-world production example
 
-A file processing script uses finally to guarantee a genuinely opened file handle is always closed, whether reading its contents succeeded or a genuine error occurred partway through, preventing the file from being left open and potentially locked or corrupted.
+> **Real-world production example**
+>
+> A file processing script uses finally to guarantee a genuinely opened file handle is always closed, whether reading its contents succeeded or a genuine error occurred partway through, preventing the file from being left open and potentially locked or corrupted.
 
 ---
 

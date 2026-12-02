@@ -16,15 +16,21 @@ This becomes genuinely essential once you start working with Windows file paths 
 
 ### 1.1 A real-life example
 
-A developer on Windows tried storing a file path, "C:\new_folder\test.txt", and was genuinely confused why Python seemed to corrupt it, since \n was being interpreted as a newline character, not the literal folder name "new_folder". Prefixing the string with r, exactly r"C:\new_folder\test.txt", turned off escape interpretation entirely, keeping every backslash exactly as typed.
+> **Real-world example**
+>
+> A developer on Windows tried storing a file path, "C:\new_folder\test.txt", and was genuinely confused why Python seemed to corrupt it, since \n was being interpreted as a newline character, not the literal folder name "new_folder". Prefixing the string with r, exactly r"C:\new_folder\test.txt", turned off escape interpretation entirely, keeping every backslash exactly as typed.
 
 ### 1.2 The business problem
 
-A backslash inside a plain Python string is genuinely interpreted as the start of a special escape code, which can silently corrupt text like a Windows file path that itself genuinely contains backslashes for a completely different reason.
+> **The business problem**
+>
+> A backslash inside a plain Python string is genuinely interpreted as the start of a special escape code, which can silently corrupt text like a Windows file path that itself genuinely contains backslashes for a completely different reason.
 
 ### 1.3 Why this concept is needed
 
-Understanding escape characters, and using a raw string when genuinely needed, exactly the Windows file path fix in this topic's real-life example, prevents Python from misinterpreting backslashes that were never meant as special codes.
+> **Why this concept matters**
+>
+> Understanding escape characters, and using a raw string when genuinely needed, exactly the Windows file path fix in this topic's real-life example, prevents Python from misinterpreting backslashes that were never meant as special codes.
 
 ---
 
@@ -58,7 +64,9 @@ Raw strings are genuinely essential for Windows file paths and regular expressio
 
 ### 3.1 Step-by-step workflow
 
-Use \n, \t, and similar codes deliberately when you genuinely want that special character.Use \\ when you genuinely need a literal backslash inside a normal string.Use a raw string, prefixed with r, whenever backslashes should genuinely all be treated literally.Reach for raw strings specifically for Windows paths and the next topic's regular expressions.
+> **Step-by-step workflow, handling backslashes correctly**
+>
+> Use \n, \t, and similar codes deliberately when you genuinely want that special character.Use \\ when you genuinely need a literal backslash inside a normal string.Use a raw string, prefixed with r, whenever backslashes should genuinely all be treated literally.Reach for raw strings specifically for Windows paths and the next topic's regular expressions.
 
 ![A normal string interpreting backslash sequences specially, a raw string keeping every backslash exactly as typed](images/python-raw-strings-and-escape-characters/1786102481212-487925050.png)
 
@@ -84,7 +92,9 @@ The Windows file path fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A log formatting function uses \n and \t deliberately to structure a multi-line, indented error report, while a genuinely separate file-handling function uses a raw string to correctly store a Windows-style file path without any accidental corruption, exactly this topic's two use cases applied side by side in real code.
+> **Real-world production example**
+>
+> A log formatting function uses \n and \t deliberately to structure a multi-line, indented error report, while a genuinely separate file-handling function uses a raw string to correctly store a Windows-style file path without any accidental corruption, exactly this topic's two use cases applied side by side in real code.
 
 ---
 

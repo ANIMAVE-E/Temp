@@ -16,15 +16,21 @@ Both functions remove the need for a manual counter variable or an awkward index
 
 ### 1.1 A real-life example
 
-A developer needed to print a numbered list of top scorers, "1. Aarav, 2. Priya, 3. Rohan," and had been manually managing a separate counter variable, incrementing it by one on every single pass of the loop. Switching to enumerate(names, start=1) gave both the position and the name together directly, removing the manual counter entirely and making the code noticeably shorter and clearer.
+> **Real-world example**
+>
+> A developer needed to print a numbered list of top scorers, "1. Aarav, 2. Priya, 3. Rohan," and had been manually managing a separate counter variable, incrementing it by one on every single pass of the loop. Switching to enumerate(names, start=1) gave both the position and the name together directly, removing the manual counter entirely and making the code noticeably shorter and clearer.
 
 ### 1.2 The business problem
 
-Manually tracking a counter variable across a loop, or looping over two related lists using a separate index variable, adds real, unnecessary bookkeeping for two genuinely common, everyday patterns.
+> **The business problem**
+>
+> Manually tracking a counter variable across a loop, or looping over two related lists using a separate index variable, adds real, unnecessary bookkeeping for two genuinely common, everyday patterns.
 
 ### 1.3 Why this concept is needed
 
-enumerate() and zip() clean up two extremely common loop patterns, needing a position and pairing two collections together, exactly the numbered scorer list in this topic's real-life example, with no manual counter needed.
+> **Why this concept matters**
+>
+> enumerate() and zip() clean up two extremely common loop patterns, needing a position and pairing two collections together, exactly the numbered scorer list in this topic's real-life example, with no manual counter needed.
 
 ---
 
@@ -57,7 +63,9 @@ If the collections passed to zip() have different lengths, it stops pairing once
 
 ### 3.1 Step-by-step workflow
 
-Use for index, item in enumerate(collection): when you genuinely need each item's position too.Use for a, b in zip(list_one, list_two): when you need to process two collections together, by position.Python unpacks each pair or index-item combination directly into your named variables.Both remove the need for a manual counter or a separate index-based loop.
+> **Step-by-step workflow, using enumerate and zip**
+>
+> Use for index, item in enumerate(collection): when you genuinely need each item's position too.Use for a, b in zip(list_one, list_two): when you need to process two collections together, by position.Python unpacks each pair or index-item combination directly into your named variables.Both remove the need for a manual counter or a separate index-based loop.
 
 ![enumerate adding an index to one collection, zip pairing items from two or more collections](images/python-enumerate-and-zip/1786098802589-708854736.png)
 
@@ -83,7 +91,9 @@ The numbered scorer list from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A payroll system uses zip() to pair employee names from one list with their corresponding salaries from a separate list, processing both together in a single, clean loop, exactly this topic's pairing pattern applied to real, genuine business data.
+> **Real-world production example**
+>
+> A payroll system uses zip() to pair employee names from one list with their corresponding salaries from a separate list, processing both together in a single, clean loop, exactly this topic's pairing pattern applied to real, genuine business data.
 
 ---
 

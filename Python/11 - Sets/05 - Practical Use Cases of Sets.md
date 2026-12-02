@@ -16,15 +16,21 @@ Recognizing these patterns quickly is exactly what turns knowing set syntax into
 
 ### 1.1 A real-life example
 
-A developer building a spell checker needed to check whether each word in a document existed in a genuinely massive dictionary of 100,000 valid words, and checking membership with a list, from Module 8, was noticeably slow, checking each word took longer as the dictionary genuinely grew. Converting the valid words into a set made every single membership check genuinely instant, regardless of the dictionary's actual size, exactly the performance benefit this topic's core use case relies on.
+> **Real-world example**
+>
+> A developer building a spell checker needed to check whether each word in a document existed in a genuinely massive dictionary of 100,000 valid words, and checking membership with a list, from Module 8, was noticeably slow, checking each word took longer as the dictionary genuinely grew. Converting the valid words into a set made every single membership check genuinely instant, regardless of the dictionary's actual size, exactly the performance benefit this topic's core use case relies on.
 
 ### 1.2 The business problem
 
-Checking whether an item exists in a genuinely large list gets slower as the list grows, since Python must potentially check every single item, a real performance problem for any program doing many such checks.
+> **The business problem**
+>
+> Checking whether an item exists in a genuinely large list gets slower as the list grows, since Python must potentially check every single item, a real performance problem for any program doing many such checks.
 
 ### 1.3 Why this concept is needed
 
-A set makes membership testing genuinely fast regardless of size, exactly the spell checker in this topic's real-life example, a real, meaningful performance advantage over a list for this specific, common task.
+> **Why this concept matters**
+>
+> A set makes membership testing genuinely fast regardless of size, exactly the spell checker in this topic's real-life example, a real, meaningful performance advantage over a list for this specific, common task.
 
 ---
 
@@ -58,7 +64,9 @@ A set is genuinely ideal for tracking items already processed or seen, like alre
 
 ### 3.1 Step-by-step workflow
 
-Ask if you genuinely need fast, repeated membership checks, exactly this topic's spell checker.Ask if the data genuinely should have no duplicates.Ask if you are genuinely comparing two groups for overlap or difference.If any answer is yes, a set, from this entire module, is genuinely the right collection to reach for.
+> **Step-by-step workflow, recognizing when a set is the right tool**
+>
+> Ask if you genuinely need fast, repeated membership checks, exactly this topic's spell checker.Ask if the data genuinely should have no duplicates.Ask if you are genuinely comparing two groups for overlap or difference.If any answer is yes, a set, from this entire module, is genuinely the right collection to reach for.
 
 ![Membership checking in a list slowing down as it grows, versus a set staying genuinely fast regardless of size](images/python-practical-use-cases-of-sets/1786102152453-141327653.png)
 
@@ -84,7 +92,9 @@ The spell checker word validation from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-A web crawler tracking which URLs it has genuinely already visited uses a set, checking url in visited_urls before crawling any new page, ensuring the exact same page is never processed twice, exactly this topic's already-seen tracking pattern applied to a real, large-scale crawling system.
+> **Real-world production example**
+>
+> A web crawler tracking which URLs it has genuinely already visited uses a set, checking url in visited_urls before crawling any new page, ensuring the exact same page is never processed twice, exactly this topic's already-seen tracking pattern applied to a real, large-scale crawling system.
 
 ---
 

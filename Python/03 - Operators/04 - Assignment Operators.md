@@ -16,15 +16,21 @@ These shortcuts do not add any new capability, they simply let you write the sam
 
 ### 1.1 A real-life example
 
-A developer building an inventory system kept writing stock_count = stock_count minus 1 every time an item sold, and their code was full of these repeated, slightly verbose lines. Switching to stock_count -= 1 expressed the exact same idea in a shorter, cleaner way, and once they started using loops in the next module, this shortcut genuinely made their code noticeably easier to read at a glance.
+> **Real-world example**
+>
+> A developer building an inventory system kept writing stock_count = stock_count minus 1 every time an item sold, and their code was full of these repeated, slightly verbose lines. Switching to stock_count -= 1 expressed the exact same idea in a shorter, cleaner way, and once they started using loops in the next module, this shortcut genuinely made their code noticeably easier to read at a glance.
 
 ### 1.2 The business problem
 
-Repeatedly writing variable = variable + something across a program adds real, unnecessary verbosity for a pattern that is genuinely extremely common.
+> **The business problem**
+>
+> Repeatedly writing variable = variable + something across a program adds real, unnecessary verbosity for a pattern that is genuinely extremely common.
 
 ### 1.3 Why this concept is needed
 
-Assignment operators give you a genuinely shorter way to update a variable based on its own current value, exactly the stock-counting pattern in this topic's real-life example.
+> **Why this concept matters**
+>
+> Assignment operators give you a genuinely shorter way to update a variable based on its own current value, exactly the stock-counting pattern in this topic's real-life example.
 
 ---
 
@@ -58,7 +64,9 @@ A plain = simply assigns a fresh value to a variable, with no reference to its c
 
 ### 3.1 Step-by-step workflow
 
-Identify a variable you are updating based on its own current value.Choose the matching shortcut, like += for addition.Write the variable, the shortcut operator, and the amount to change by.Python computes the new value and reassigns it in one clean step.
+> **Step-by-step workflow, using an assignment operator shortcut**
+>
+> Identify a variable you are updating based on its own current value.Choose the matching shortcut, like += for addition.Write the variable, the shortcut operator, and the amount to change by.Python computes the new value and reassigns it in one clean step.
 
 ![total = total + 5 written the long way, versus total += 5 giving the exact same result, shorter](images/python-assignment-operators/1786097437917-365217346.png)
 
@@ -84,7 +92,9 @@ The inventory stock-counting example from this topic, using -= as items are sold
 
 ### 5.3 A real-world production example
 
-A game keeping track of a player's score uses score += points_earned every time an action happens, exactly this topic's shortcut pattern, letting the game update a running score cleanly and constantly throughout gameplay.
+> **Real-world production example**
+>
+> A game keeping track of a player's score uses score += points_earned every time an action happens, exactly this topic's shortcut pattern, letting the game update a running score cleanly and constantly throughout gameplay.
 
 ---
 

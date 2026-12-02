@@ -16,15 +16,21 @@ This is one of the biggest differences between Python and languages like Java or
 
 ### 1.1 A real-life example
 
-A developer coming from Java was surprised that Python let them write count = 5 and later, in the very same program, write count = "unknown", with no error at all. In Java this would require declaring an entirely new variable of a different type. In Python, the same variable name can point to a completely different type of value at different points, exactly the flexibility dynamic typing provides, though using it carelessly, like this example, can genuinely confuse readers of your code.
+> **Real-world example**
+>
+> A developer coming from Java was surprised that Python let them write count = 5 and later, in the very same program, write count = "unknown", with no error at all. In Java this would require declaring an entirely new variable of a different type. In Python, the same variable name can point to a completely different type of value at different points, exactly the flexibility dynamic typing provides, though using it carelessly, like this example, can genuinely confuse readers of your code.
 
 ### 1.2 The business problem
 
-Requiring every variable's type to be explicitly declared up front, as some languages do, adds real ceremony to writing code, dynamic typing removes that friction, letting you focus on logic instead.
+> **The business problem**
+>
+> Requiring every variable's type to be explicitly declared up front, as some languages do, adds real ceremony to writing code, dynamic typing removes that friction, letting you focus on logic instead.
 
 ### 1.3 Why this concept is needed
 
-Dynamic typing lets Python figure out a variable's type automatically from its value, removing the need to declare types explicitly, while still letting you check a variable's current type any time with type().
+> **Why this concept matters**
+>
+> Dynamic typing lets Python figure out a variable's type automatically from its value, removing the need to declare types explicitly, while still letting you check a variable's current type any time with type().
 
 ---
 
@@ -57,7 +63,9 @@ A statically typed language checks types before the program even runs, catching 
 
 ### 3.1 Step-by-step workflow
 
-Assign a value to a variable, with no type declaration needed anywhere.Python automatically determines the type from the value at that moment.Check the current type any time with type(variable_name).Reassign the same variable to a different type only when it is genuinely intentional.
+> **Step-by-step workflow, understanding dynamic typing in practice**
+>
+> Assign a value to a variable, with no type declaration needed anywhere.Python automatically determines the type from the value at that moment.Check the current type any time with type(variable_name).Reassign the same variable to a different type only when it is genuinely intentional.
 
 ![x holding 5 as an int, then reassigned to text, now a str](images/python-dynamic-typing/1786096932613-211266328.png)
 
@@ -83,7 +91,9 @@ Reassigning the same variable to a different type, exactly this topic's real-lif
 
 ### 5.3 A real-world production example
 
-Large Python codebases at companies like Dropbox and Instagram have added type hints, a related but separate feature covered later in this course, specifically to catch type-related bugs earlier, showing that dynamic typing's flexibility is genuinely a tradeoff professional teams manage deliberately, not something to avoid entirely.
+> **Real-world production example**
+>
+> Large Python codebases at companies like Dropbox and Instagram have added type hints, a related but separate feature covered later in this course, specifically to catch type-related bugs earlier, showing that dynamic typing's flexibility is genuinely a tradeoff professional teams manage deliberately, not something to avoid entirely.
 
 ---
 

@@ -16,15 +16,21 @@ A ValueError and a genuinely missing file are two completely different problems 
 
 ### 1.1 A real-life example
 
-A developer building a data import tool needed to handle three genuinely different possible failures separately, a malformed number in the file, a genuinely missing file entirely, and a permission problem reading it, each needing a completely different, specific response to the user. Writing three separate except blocks, one each for ValueError, FileNotFoundError, and PermissionError, let the program respond with a genuinely accurate, specific message for whichever problem actually occurred.
+> **Real-world example**
+>
+> A developer building a data import tool needed to handle three genuinely different possible failures separately, a malformed number in the file, a genuinely missing file entirely, and a permission problem reading it, each needing a completely different, specific response to the user. Writing three separate except blocks, one each for ValueError, FileNotFoundError, and PermissionError, let the program respond with a genuinely accurate, specific message for whichever problem actually occurred.
 
 ### 1.2 The business problem
 
-Different kinds of failure genuinely need different responses, a missing file needs a completely different fix and message than genuinely invalid data within an existing file, and treating them identically confuses the person trying to fix the actual problem.
+> **The business problem**
+>
+> Different kinds of failure genuinely need different responses, a missing file needs a completely different fix and message than genuinely invalid data within an existing file, and treating them identically confuses the person trying to fix the actual problem.
 
 ### 1.3 Why this concept is needed
 
-Multiple except blocks let you respond to genuinely different kinds of failure appropriately and specifically, exactly the three distinct import errors in this topic's real-life example, rather than one generic response for everything.
+> **Why this concept matters**
+>
+> Multiple except blocks let you respond to genuinely different kinds of failure appropriately and specifically, exactly the three distinct import errors in this topic's real-life example, rather than one generic response for everything.
 
 ---
 
@@ -58,7 +64,9 @@ Exactly like Module 5's elif ladder, except blocks are checked top to bottom, a 
 
 ### 3.1 Step-by-step workflow
 
-Identify every genuinely different kind of failure your risky code could produce.Write a separate except block for each, from most to least specific.Use as e to capture the genuine error's details when a more informative response is needed.Python runs only the very first matching except block for any given failure.
+> **Step-by-step workflow, handling several distinct error types**
+>
+> Identify every genuinely different kind of failure your risky code could produce.Write a separate except block for each, from most to least specific.Use as e to capture the genuine error's details when a more informative response is needed.Python runs only the very first matching except block for any given failure.
 
 ![An error occurring, Python checking each except block in order, the first matching type running](images/python-multiple-except-blocks/1786102704406-270330466.png)
 
@@ -84,7 +92,9 @@ The three-way data import error handling from this topic's real-life example, wo
 
 ### 5.3 A real-world production example
 
-An API client library catches ConnectionError, TimeoutError, and a genuine authentication failure separately, retrying automatically for a timeout, alerting immediately for an authentication problem, and logging a connection issue for later investigation, exactly this topic's pattern of genuinely distinct responses for distinct failure types.
+> **Real-world production example**
+>
+> An API client library catches ConnectionError, TimeoutError, and a genuine authentication failure separately, retrying automatically for a timeout, alerting immediately for an authentication problem, and logging a connection issue for later investigation, exactly this topic's pattern of genuinely distinct responses for distinct failure types.
 
 ---
 

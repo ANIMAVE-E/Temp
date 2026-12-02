@@ -16,15 +16,21 @@ This topic covers dataclasses, genuinely combining the previous topic's type hin
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely uses a pre-printed parcel intake form, tracking ID, weight, destination already laid out, blank lines simply waiting to be filled in, rather than a staff member handwriting that exact same real form structure by hand for every single new parcel that arrives. @dataclass class Parcel: tracking_id: str; weight_kg: float; destination: str genuinely does the same thing, Python automatically generates __init__, __repr__, and __eq__, exactly Module 16's hand-written work, from the previous topic's type-hinted fields alone.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely uses a pre-printed parcel intake form, tracking ID, weight, destination already laid out, blank lines simply waiting to be filled in, rather than a staff member handwriting that exact same real form structure by hand for every single new parcel that arrives. @dataclass class Parcel: tracking_id: str; weight_kg: float; destination: str genuinely does the same thing, Python automatically generates __init__, __repr__, and __eq__, exactly Module 16's hand-written work, from the previous topic's type-hinted fields alone.
 
 ### 1.2 The business problem
 
-Module 14 through 16 genuinely hand-wrote __init__, __repr__, and __eq__ for every single class, real, correct, but genuinely repetitive boilerplate for a class that simply holds a few related, real values together.
+> **The business problem**
+>
+> Module 14 through 16 genuinely hand-wrote __init__, __repr__, and __eq__ for every single class, real, correct, but genuinely repetitive boilerplate for a class that simply holds a few related, real values together.
 
 ### 1.3 Why this concept is needed
 
-@dataclass genuinely generates __init__, __repr__, and __eq__ automatically from the previous topic's type-hinted fields, exactly the courier company's pre-printed form, eliminating Module 16's hand-written boilerplate.
+> **Why this concept matters**
+>
+> @dataclass genuinely generates __init__, __repr__, and __eq__ automatically from the previous topic's type-hinted fields, exactly the courier company's pre-printed form, eliminating Module 16's hand-written boilerplate.
 
 ---
 
@@ -58,7 +64,9 @@ insured: bool = False, inside a dataclass, genuinely works exactly like Module 7
 
 ### 3.1 Step-by-step workflow
 
-Write @dataclass directly above a plain class definition.List each real field as name: type, exactly the previous topic's hints.Python genuinely generates __init__, __repr__, and __eq__ automatically behind the scenes.Parcel("PCL1", 3.5, "Chennai") genuinely works immediately, no manual __init__ ever written.
+> **Step-by-step workflow, exactly what dataclass genuinely does**
+>
+> Write @dataclass directly above a plain class definition.List each real field as name: type, exactly the previous topic's hints.Python genuinely generates __init__, __repr__, and __eq__ automatically behind the scenes.Parcel("PCL1", 3.5, "Chennai") genuinely works immediately, no manual __init__ ever written.
 
 ![class Parcel with typed fields, dataclass genuinely writes init automatically, repr and eq genuinely come free too Module 16 manual work skipped](images/python-dataclasses/1786107769551-528632639.png)
 
@@ -84,7 +92,9 @@ A @dataclass with default values and a Module 8 list field, showing genuinely co
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's Parcel class from this topic's real-life example is rewritten fully here as a @dataclass, exactly this topic's core idea, gaining a clean __repr__ and correct __eq__ automatically, with none of Module 16's manual boilerplate.
+> **Real-world production example**
+>
+> The Coimbatore courier company's Parcel class from this topic's real-life example is rewritten fully here as a @dataclass, exactly this topic's core idea, gaining a clean __repr__ and correct __eq__ automatically, with none of Module 16's manual boilerplate.
 
 ---
 

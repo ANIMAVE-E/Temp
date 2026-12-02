@@ -16,15 +16,21 @@ These operations let you answer genuinely real questions instantly, what do two 
 
 ### 1.1 A real-life example
 
-A marketing team needed to know which customers had genuinely purchased both a laptop and a phone from their store, to target them with a genuinely relevant bundle offer. Using the intersection operator between laptop_buyers and phone_buyers found exactly the customers appearing in both sets instantly, a task that would have needed a genuinely manual, nested loop comparison otherwise.
+> **Real-world example**
+>
+> A marketing team needed to know which customers had genuinely purchased both a laptop and a phone from their store, to target them with a genuinely relevant bundle offer. Using the intersection operator between laptop_buyers and phone_buyers found exactly the customers appearing in both sets instantly, a task that would have needed a genuinely manual, nested loop comparison otherwise.
 
 ### 1.2 The business problem
 
-Finding what two groups genuinely have in common, or what is unique to just one of them, by manually comparing every item in one collection against every item in another is genuinely slow and repetitive to write by hand.
+> **The business problem**
+>
+> Finding what two groups genuinely have in common, or what is unique to just one of them, by manually comparing every item in one collection against every item in another is genuinely slow and repetitive to write by hand.
 
 ### 1.3 Why this concept is needed
 
-Set operations let you instantly find what two groups genuinely share, or how they differ, exactly the laptop-and-phone buyer overlap in this topic's real-life example, with no manual comparison loop needed.
+> **Why this concept matters**
+>
+> Set operations let you instantly find what two groups genuinely share, or how they differ, exactly the laptop-and-phone buyer overlap in this topic's real-life example, with no manual comparison loop needed.
 
 ---
 
@@ -58,7 +64,9 @@ The caret symbol between two sets, or .symmetric_difference(), returns items gen
 
 ### 3.1 Step-by-step workflow
 
-Identify two genuinely related groups of unique items, each as its own set.Use the ampersand symbol to find what they genuinely share in common.Use the minus symbol to find what is genuinely unique to just one of them.Use the pipe symbol to combine every unique item from both together.
+> **Step-by-step workflow, using set operations**
+>
+> Identify two genuinely related groups of unique items, each as its own set.Use the ampersand symbol to find what they genuinely share in common.Use the minus symbol to find what is genuinely unique to just one of them.Use the pipe symbol to combine every unique item from both together.
 
 ![Union combining everything from both, intersection keeping only what is genuinely shared](images/python-set-operations/1786101975531-935980295.png)
 
@@ -84,7 +92,9 @@ The laptop-and-phone buyer overlap from this topic's real-life example, worked o
 
 ### 5.3 A real-world production example
 
-A permissions system comparing a user's current role permissions against a required permission set uses the difference operation to instantly identify exactly which permissions are genuinely missing, required permissions minus user permissions, before granting or denying access to a sensitive feature.
+> **Real-world production example**
+>
+> A permissions system comparing a user's current role permissions against a required permission set uses the difference operation to instantly identify exactly which permissions are genuinely missing, required permissions minus user permissions, before granting or denying access to a sensitive feature.
 
 ---
 

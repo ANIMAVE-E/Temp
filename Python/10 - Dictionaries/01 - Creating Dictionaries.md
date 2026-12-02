@@ -16,15 +16,21 @@ The dictionary is one of Python's most powerful, most-used types, and understand
 
 ### 1.1 A real-life example
 
-A developer storing a user's profile as a list, ["Priya", "priya@example.com", 28], had to remember that position 0 was genuinely the name, position 1 the email, and position 2 the age, an easy detail to forget or misremember. Rewriting it as a dictionary, {"name": "Priya", "email": "priya@example.com", "age": 28}, let them write user["email"] directly, immediately clear about exactly what value it represented, with no need to remember any position at all.
+> **Real-world example**
+>
+> A developer storing a user's profile as a list, ["Priya", "priya@example.com", 28], had to remember that position 0 was genuinely the name, position 1 the email, and position 2 the age, an easy detail to forget or misremember. Rewriting it as a dictionary, {"name": "Priya", "email": "priya@example.com", "age": 28}, let them write user["email"] directly, immediately clear about exactly what value it represented, with no need to remember any position at all.
 
 ### 1.2 The business problem
 
-Organizing real, structured data purely by position, exactly a list's approach, genuinely requires remembering what each position means, a real, common source of confusion and mistakes as data grows more complex.
+> **The business problem**
+>
+> Organizing real, structured data purely by position, exactly a list's approach, genuinely requires remembering what each position means, a real, common source of confusion and mistakes as data grows more complex.
 
 ### 1.3 Why this concept is needed
 
-A dictionary lets you look up a value by a genuinely meaningful key instead of an unclear position, exactly the user profile fix in this topic's real-life example, making structured data immediately self-explanatory.
+> **Why this concept matters**
+>
+> A dictionary lets you look up a value by a genuinely meaningful key instead of an unclear position, exactly the user profile fix in this topic's real-life example, making structured data immediately self-explanatory.
 
 ---
 
@@ -57,7 +63,9 @@ Square brackets with a key, like user["email"], retrieve exactly the value store
 
 ### 3.1 Step-by-step workflow
 
-Identify data genuinely better represented by named fields than raw positions.Create it with curly braces, key colon value pairs separated by commas.Access a specific value with square brackets and the exact key.Use clear, descriptive keys, exactly this topic's name, email, age example.
+> **Step-by-step workflow, creating and using a dictionary**
+>
+> Identify data genuinely better represented by named fields than raw positions.Create it with curly braces, key colon value pairs separated by commas.Access a specific value with square brackets and the exact key.Use clear, descriptive keys, exactly this topic's name, email, age example.
 
 ![A list indexed by position meaning little on its own, versus a dictionary indexed by key being immediately clear](images/python-creating-dictionaries/1786101426455-210360367.png)
 
@@ -83,7 +91,9 @@ The user profile fix from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-Every response from a real web API, whether checking the weather or looking up a product, arrives as genuinely structured, key-value data that Python represents directly as a dictionary, exactly this topic's pattern, making API responses immediately readable by their actual field names.
+> **Real-world production example**
+>
+> Every response from a real web API, whether checking the weather or looking up a product, arrives as genuinely structured, key-value data that Python represents directly as a dictionary, exactly this topic's pattern, making API responses immediately readable by their actual field names.
 
 ---
 

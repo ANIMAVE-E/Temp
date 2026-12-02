@@ -16,15 +16,21 @@ If you are comfortable with either earlier comprehension type, this one will fee
 
 ### 1.1 A real-life example
 
-A developer needed a set of every genuinely unique domain name appearing across a large list of email addresses, to check which email providers their users actually used. Writing {email.split("@")[1] for email in emails} extracted and deduplicated every domain in one single, genuinely concise line, automatically discarding repeats without any extra effort.
+> **Real-world example**
+>
+> A developer needed a set of every genuinely unique domain name appearing across a large list of email addresses, to check which email providers their users actually used. Writing {email.split("@")[1] for email in emails} extracted and deduplicated every domain in one single, genuinely concise line, automatically discarding repeats without any extra effort.
 
 ### 1.2 The business problem
 
-Building a genuinely new, unique collection by transforming an existing list, exactly this topic's email domain example, takes several lines with a plain loop, adding real, repetitive ceremony for such a common task.
+> **The business problem**
+>
+> Building a genuinely new, unique collection by transforming an existing list, exactly this topic's email domain example, takes several lines with a plain loop, adding real, repetitive ceremony for such a common task.
 
 ### 1.3 Why this concept is needed
 
-Set comprehension lets you build a genuinely new, unique set from an existing collection in one readable line, exactly the email domain extraction in this topic's real-life example, replacing a longer manual loop.
+> **Why this concept matters**
+>
+> Set comprehension lets you build a genuinely new, unique set from an existing collection in one readable line, exactly the email domain extraction in this topic's real-life example, replacing a longer manual loop.
 
 ---
 
@@ -57,7 +63,9 @@ Use set comprehension specifically when you genuinely want the resulting collect
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely simple transformation where the result should have no duplicates.Write curly-brace comprehension syntax, exactly like Module 8's list comprehension.Add if condition at the end if you also genuinely need to filter items.The comprehension produces a genuinely new, automatically deduplicated set.
+> **Step-by-step workflow, writing a set comprehension**
+>
+> Identify a genuinely simple transformation where the result should have no duplicates.Write curly-brace comprehension syntax, exactly like Module 8's list comprehension.Add if condition at the end if you also genuinely need to filter items.The comprehension produces a genuinely new, automatically deduplicated set.
 
 ![List comprehension using square brackets and allowing duplicates, versus set comprehension using curly braces and staying genuinely unique](images/python-set-comprehension/1786102033451-884199862.png)
 
@@ -83,7 +91,9 @@ The email domain extraction from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-An analytics system extracting genuinely unique product categories from a large list of individual orders uses a set comprehension, {order["category"] for order in orders}, to instantly get the distinct category list in one line, without ever needing a separate deduplication step afterward.
+> **Real-world production example**
+>
+> An analytics system extracting genuinely unique product categories from a large list of individual orders uses a set comprehension, {order["category"] for order in orders}, to instantly get the distinct category list in one line, without ever needing a separate deduplication step afterward.
 
 ---
 

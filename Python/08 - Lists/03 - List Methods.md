@@ -16,15 +16,21 @@ Knowing this toolkit well means you rarely need to write manual, low-level code 
 
 ### 1.1 A real-life example
 
-A developer managing a customer support queue needed to add new tickets to the end, handle the very next ticket by removing it from the front, and check how many tickets currently remained. Rather than writing manual code to shift items around, Python's built-in .append(), .pop(0), and len() handled every single one of these operations directly, correctly, and efficiently, exactly the kind of everyday queue management this topic's methods are genuinely built for.
+> **Real-world example**
+>
+> A developer managing a customer support queue needed to add new tickets to the end, handle the very next ticket by removing it from the front, and check how many tickets currently remained. Rather than writing manual code to shift items around, Python's built-in .append(), .pop(0), and len() handled every single one of these operations directly, correctly, and efficiently, exactly the kind of everyday queue management this topic's methods are genuinely built for.
 
 ### 1.2 The business problem
 
-Manually writing code to add, remove, or search through a list's items, without using Python's own built-in tools, is genuinely more error-prone and less efficient than the well-tested methods already provided.
+> **The business problem**
+>
+> Manually writing code to add, remove, or search through a list's items, without using Python's own built-in tools, is genuinely more error-prone and less efficient than the well-tested methods already provided.
 
 ### 1.3 Why this concept is needed
 
-List methods give you genuinely reliable, efficient, built-in tools for common operations, exactly the support ticket queue in this topic's real-life example, without needing to write manual, error-prone code yourself.
+> **Why this concept matters**
+>
+> List methods give you genuinely reliable, efficient, built-in tools for common operations, exactly the support ticket queue in this topic's real-life example, without needing to write manual, error-prone code yourself.
 
 ---
 
@@ -59,7 +65,9 @@ List methods give you genuinely reliable, efficient, built-in tools for common o
 
 ### 3.1 Step-by-step workflow
 
-Use .append() to add a new item to the end of the list.Use .pop(0) to remove and get the very first item, exactly a queue's next-in-line item.Use len() to check how many items currently remain.Use in, from Module 3, to check whether a specific item is genuinely still present.
+> **Step-by-step workflow, using list methods for a queue**
+>
+> Use .append() to add a new item to the end of the list.Use .pop(0) to remove and get the very first item, exactly a queue's next-in-line item.Use len() to check how many items currently remain.Use in, from Module 3, to check whether a specific item is genuinely still present.
 
 ![Adding items with append insert and extend, removing items with remove pop and clear](images/python-list-methods/1786100700854-281484924.png)
 
@@ -85,7 +93,9 @@ The customer support queue from this topic's real-life example, worked out fully
 
 ### 5.3 A real-world production example
 
-A background job processing system uses .pop(0) to always process the oldest queued job first, and .append() to add newly submitted jobs to the end, exactly this topic's support queue pattern, applied to real, production job scheduling.
+> **Real-world production example**
+>
+> A background job processing system uses .pop(0) to always process the oldest queued job first, and .append() to add newly submitted jobs to the end, exactly this topic's support queue pattern, applied to real, production job scheduling.
 
 ---
 

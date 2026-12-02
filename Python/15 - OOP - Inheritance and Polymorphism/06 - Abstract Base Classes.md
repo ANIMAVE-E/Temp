@@ -16,15 +16,21 @@ This brings this module's two big ideas together, inheritance's formal structure
 
 ### 1.1 A real-life example
 
-A developer designing a Shape system, exactly the previous module's method overriding example, wanted to genuinely guarantee every single shape class implemented calculate_area(), but plain inheritance offered no real enforcement, a forgotten override would only fail much later, the actual moment someone genuinely called it. Using an abstract base class, defining calculate_area() as an abstract method, made Python itself immediately refuse to create any Shape subclass that genuinely forgot to implement it, catching the mistake the instant the class was defined.
+> **Real-world example**
+>
+> A developer designing a Shape system, exactly the previous module's method overriding example, wanted to genuinely guarantee every single shape class implemented calculate_area(), but plain inheritance offered no real enforcement, a forgotten override would only fail much later, the actual moment someone genuinely called it. Using an abstract base class, defining calculate_area() as an abstract method, made Python itself immediately refuse to create any Shape subclass that genuinely forgot to implement it, catching the mistake the instant the class was defined.
 
 ### 1.2 The business problem
 
-Plain inheritance genuinely offers no guarantee a child class actually implements an expected method, a forgotten override only fails much later, at the exact moment it is actually called, far from where the real mistake happened.
+> **The business problem**
+>
+> Plain inheritance genuinely offers no guarantee a child class actually implements an expected method, a forgotten override only fails much later, at the exact moment it is actually called, far from where the real mistake happened.
 
 ### 1.3 Why this concept is needed
 
-An abstract base class genuinely guarantees every child implements specific required methods, exactly the calculate_area() enforcement in this topic's real-life example, catching a missing implementation immediately rather than much later.
+> **Why this concept matters**
+>
+> An abstract base class genuinely guarantees every child implements specific required methods, exactly the calculate_area() enforcement in this topic's real-life example, catching a missing implementation immediately rather than much later.
 
 ---
 
@@ -57,7 +63,9 @@ Each child class still implements the abstract method exactly like the previous 
 
 ### 3.1 Step-by-step workflow
 
-Import ABC and abstractmethod from the abc module.Define a base class inheriting from ABC.Mark genuinely required methods with @abstractmethod, leaving their body empty or a pass.Every child must implement each one, or Python refuses to create its objects at all.
+> **Step-by-step workflow, defining and using an abstract base class**
+>
+> Import ABC and abstractmethod from the abc module.Define a base class inheriting from ABC.Mark genuinely required methods with @abstractmethod, leaving their body empty or a pass.Every child must implement each one, or Python refuses to create its objects at all.
 
 ![A child implementing the required method succeeding, a child skipping it genuinely failing immediately](images/python-abstract-base-classes/1786104013527-781462325.png)
 
@@ -83,7 +91,9 @@ The Shape system with enforced calculate_area() from this topic's real-life exam
 
 ### 5.3 A real-world production example
 
-A payment processing system defines an abstract PaymentProcessor base class requiring every specific processor, StripeProcessor, PayPalProcessor, to genuinely implement process_payment() and refund(), guaranteeing no incomplete payment processor can ever accidentally reach production and silently fail at the exact worst possible moment, handling real customer money.
+> **Real-world production example**
+>
+> A payment processing system defines an abstract PaymentProcessor base class requiring every specific processor, StripeProcessor, PayPalProcessor, to genuinely implement process_payment() and refund(), guaranteeing no incomplete payment processor can ever accidentally reach production and silently fail at the exact worst possible moment, handling real customer money.
 
 ---
 

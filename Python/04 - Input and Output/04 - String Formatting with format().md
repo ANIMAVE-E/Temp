@@ -16,15 +16,21 @@ You will likely reach for f-strings for your own new code, but understanding .fo
 
 ### 1.1 A real-life example
 
-A developer maintaining an older company codebase, written before Python 3.6, encountered lines like "Hello, {}! You have {} new messages.".format(name, count) throughout the project. Understanding .format()'s placeholder-filling syntax let them read and confidently modify that existing code, even though they would use f-strings for any brand new code they wrote themselves going forward.
+> **Real-world example**
+>
+> A developer maintaining an older company codebase, written before Python 3.6, encountered lines like "Hello, {}! You have {} new messages.".format(name, count) throughout the project. Understanding .format()'s placeholder-filling syntax let them read and confidently modify that existing code, even though they would use f-strings for any brand new code they wrote themselves going forward.
 
 ### 1.2 The business problem
 
-A large amount of real, existing Python code was written before f-strings existed, and understanding .format() is genuinely necessary to work confidently with that code.
+> **The business problem**
+>
+> A large amount of real, existing Python code was written before f-strings existed, and understanding .format() is genuinely necessary to work confidently with that code.
 
 ### 1.3 Why this concept is needed
 
-Understanding .format(), the string formatting approach used before f-strings, lets you read and maintain existing Python code confidently, exactly the older codebase scenario in this topic's real-life example.
+> **Why this concept matters**
+>
+> Understanding .format(), the string formatting approach used before f-strings, lets you read and maintain existing Python code confidently, exactly the older codebase scenario in this topic's real-life example.
 
 ---
 
@@ -58,7 +64,9 @@ f-strings and .format() ultimately achieve the same goal, embedding values into 
 
 ### 3.1 Step-by-step workflow
 
-Write your string with empty curly brace placeholders where values should go.Call .format() directly on that string, passing the values to insert.Python fills each placeholder in order, or by the position or name you specify.The result is a new, fully formatted string, exactly like an f-string produces.
+> **Step-by-step workflow, using .format()**
+>
+> Write your string with empty curly brace placeholders where values should go.Call .format() directly on that string, passing the values to insert.Python fills each placeholder in order, or by the position or name you specify.The result is a new, fully formatted string, exactly like an f-string produces.
 
 ![A string with curly brace placeholders, format called with values, placeholders replaced in order](images/python-string-formatting-with-format/1786097889477-596250912.png)
 
@@ -84,7 +92,9 @@ Using named placeholders and a number format specifier together.
 
 ### 5.3 A real-world production example
 
-Some widely used, long-standing Python libraries still use .format() internally in parts of their codebase written before f-strings existed, and gradually migrating that code to f-strings, while keeping full backward compatibility, is a genuinely common, ongoing maintenance task in real, mature open-source projects.
+> **Real-world production example**
+>
+> Some widely used, long-standing Python libraries still use .format() internally in parts of their codebase written before f-strings existed, and gradually migrating that code to f-strings, while keeping full backward compatibility, is a genuinely common, ongoing maintenance task in real, mature open-source projects.
 
 ---
 

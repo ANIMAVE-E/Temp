@@ -16,15 +16,21 @@ These methods are exactly what let you step back from individual key-value pairs
 
 ### 1.1 A real-life example
 
-A developer needed to merge a user's newly submitted profile updates into their existing stored profile, without genuinely losing any fields the user did not choose to update this time. Using existing_profile.update(new_data) merged the two dictionaries directly, overwriting only the fields genuinely present in new_data while leaving every other existing field completely untouched.
+> **Real-world example**
+>
+> A developer needed to merge a user's newly submitted profile updates into their existing stored profile, without genuinely losing any fields the user did not choose to update this time. Using existing_profile.update(new_data) merged the two dictionaries directly, overwriting only the fields genuinely present in new_data while leaving every other existing field completely untouched.
 
 ### 1.2 The business problem
 
-Working with a dictionary often means needing to see every key, every value, or every pair together, or merging one dictionary's data into another, tasks that would be genuinely awkward without dedicated tools.
+> **The business problem**
+>
+> Working with a dictionary often means needing to see every key, every value, or every pair together, or merging one dictionary's data into another, tasks that would be genuinely awkward without dedicated tools.
 
 ### 1.3 Why this concept is needed
 
-Dictionary methods give you genuinely reliable, built-in tools for working with an entire dictionary's structure, exactly the profile merge in this topic's real-life example, without writing manual, error-prone code yourself.
+> **Why this concept matters**
+>
+> Dictionary methods give you genuinely reliable, built-in tools for working with an entire dictionary's structure, exactly the profile merge in this topic's real-life example, without writing manual, error-prone code yourself.
 
 ---
 
@@ -58,7 +64,9 @@ Dictionary methods give you genuinely reliable, built-in tools for working with 
 
 ### 3.1 Step-by-step workflow
 
-Use .keys() when you only genuinely need to see or check field names.Use .values() when you only genuinely need the actual stored data.Use .items() when you genuinely need both together, exactly for looping.Use .update() to merge new data in, exactly this topic's profile merge example.
+> **Step-by-step workflow, using dictionary methods**
+>
+> Use .keys() when you only genuinely need to see or check field names.Use .values() when you only genuinely need the actual stored data.Use .items() when you genuinely need both together, exactly for looping.Use .update() to merge new data in, exactly this topic's profile merge example.
 
 ![keys returning every key alone, values returning every value alone, both simple views into the dictionary](images/python-dictionary-methods/1786101539633-846508147.png)
 
@@ -84,7 +92,9 @@ The profile merge example from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A configuration system merges a user's custom settings into a base set of application defaults using .update(), exactly this topic's pattern, letting a user override only the specific settings they genuinely care about while every other default remains completely intact.
+> **Real-world production example**
+>
+> A configuration system merges a user's custom settings into a base set of application defaults using .update(), exactly this topic's pattern, letting a user override only the specific settings they genuinely care about while every other default remains completely intact.
 
 ---
 

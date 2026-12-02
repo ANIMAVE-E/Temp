@@ -16,15 +16,21 @@ String slicing appears constantly in real text processing, extracting a substrin
 
 ### 1.1 A real-life example
 
-A developer needed to extract just the year from a date string formatted as "2026-08-14", and reverse a genuinely short confirmation code for a simple checksum calculation. date_string[:4] extracted exactly "2026" directly, and code[::-1] reversed the confirmation code entirely, both accomplished with slicing alone, no manual loop needed for either task.
+> **Real-world example**
+>
+> A developer needed to extract just the year from a date string formatted as "2026-08-14", and reverse a genuinely short confirmation code for a simple checksum calculation. date_string[:4] extracted exactly "2026" directly, and code[::-1] reversed the confirmation code entirely, both accomplished with slicing alone, no manual loop needed for either task.
 
 ### 1.2 The business problem
 
-Extracting a specific portion of text, or processing it in a genuinely non-standard order like reverse, by manually looping character by character is genuinely more code than necessary for such common tasks.
+> **The business problem**
+>
+> Extracting a specific portion of text, or processing it in a genuinely non-standard order like reverse, by manually looping character by character is genuinely more code than necessary for such common tasks.
 
 ### 1.3 Why this concept is needed
 
-String slicing lets you extract exactly the portion of text you genuinely need, or even reverse it entirely, exactly the date and confirmation code examples in this topic's real-life example, in one direct, concise expression.
+> **Why this concept matters**
+>
+> String slicing lets you extract exactly the portion of text you genuinely need, or even reverse it entirely, exactly the date and confirmation code examples in this topic's real-life example, in one direct, concise expression.
 
 ---
 
@@ -58,7 +64,9 @@ Exactly Module 8's negative indexing, text[-4:] extracts the genuinely last four
 
 ### 3.1 Step-by-step workflow
 
-Identify exactly the portion of text you genuinely need.Use text[start:stop] for a genuine range, exactly Module 8's pattern.Add a step for skipping characters, or use -1 to genuinely reverse the whole string.Combine with negative indices when counting from the end is genuinely more convenient.
+> **Step-by-step workflow, slicing a string effectively**
+>
+> Identify exactly the portion of text you genuinely need.Use text[start:stop] for a genuine range, exactly Module 8's pattern.Add a step for skipping characters, or use -1 to genuinely reverse the whole string.Combine with negative indices when counting from the end is genuinely more convenient.
 
 ![A slice with a step of 2 giving every second character, a step of -1 reversing the entire string](images/python-string-slicing-revisited/1786102295865-481633692.png)
 
@@ -84,7 +92,9 @@ The date year extraction and confirmation code reversal from this topic's real-l
 
 ### 5.3 A real-world production example
 
-A file processing system extracts a file's extension using filename[filename.rfind("."):], combining slicing with .rfind(), from this module's methods topic, to correctly identify whether an uploaded file is genuinely a .pdf, .jpg, or another accepted format.
+> **Real-world production example**
+>
+> A file processing system extracts a file's extension using filename[filename.rfind("."):], combining slicing with .rfind(), from this module's methods topic, to correctly identify whether an uploaded file is genuinely a .pdf, .jpg, or another accepted format.
 
 ---
 

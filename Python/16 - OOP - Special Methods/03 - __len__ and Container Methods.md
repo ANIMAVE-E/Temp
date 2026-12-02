@@ -16,15 +16,21 @@ This is exactly how you make a genuinely custom class feel like a natural, built
 
 ### 1.1 A real-life example
 
-A developer building a ShoppingCart class had been exposing an internal .items list directly, requiring users to write cart.items.append(...) and len(cart.items), genuinely clunky compared to how a real list feels. Defining __len__ and __getitem__ let len(cart) and cart[0] work directly on the cart object itself, exactly like a genuine Module 8 list, hiding the internal implementation completely.
+> **Real-world example**
+>
+> A developer building a ShoppingCart class had been exposing an internal .items list directly, requiring users to write cart.items.append(...) and len(cart.items), genuinely clunky compared to how a real list feels. Defining __len__ and __getitem__ let len(cart) and cart[0] work directly on the cart object itself, exactly like a genuine Module 8 list, hiding the internal implementation completely.
 
 ### 1.2 The business problem
 
-Forcing users of your class to reach into an internal attribute, like cart.items, just to use familiar operations like len() or indexing, is genuinely clunkier and less natural than letting the object itself support that syntax directly.
+> **The business problem**
+>
+> Forcing users of your class to reach into an internal attribute, like cart.items, just to use familiar operations like len() or indexing, is genuinely clunkier and less natural than letting the object itself support that syntax directly.
 
 ### 1.3 Why this concept is needed
 
-__len__ and related container methods let your own class support len(), indexing, and in directly, exactly the ShoppingCart fix in this topic's real-life example, feeling genuinely natural to anyone already familiar with Module 8's lists.
+> **Why this concept matters**
+>
+> __len__ and related container methods let your own class support len(), indexing, and in directly, exactly the ShoppingCart fix in this topic's real-life example, feeling genuinely natural to anyone already familiar with Module 8's lists.
 
 ---
 
@@ -58,7 +64,9 @@ Implementing all three, exactly this topic's ShoppingCart fix, makes your custom
 
 ### 3.1 Step-by-step workflow
 
-Identify a class genuinely wrapping an internal collection, like a list.Define __len__ delegating to the internal collection's own length.Define __getitem__ delegating to the internal collection's own indexing.Define __contains__ delegating to the internal collection's own membership check.
+> **Step-by-step workflow, making a class behave like a container**
+>
+> Identify a class genuinely wrapping an internal collection, like a list.Define __len__ delegating to the internal collection's own length.Define __getitem__ delegating to the internal collection's own indexing.Define __contains__ delegating to the internal collection's own membership check.
 
 ![The len method powering the built-in len function, the getitem method powering square-bracket indexing](images/python-len-and-container-methods/1786104226776-798407037.png)
 
@@ -84,7 +92,9 @@ The ShoppingCart fix from this topic's real-life example, with all three contain
 
 ### 5.3 A real-world production example
 
-A Playlist class in a music application implements __len__, __getitem__, and __contains__, letting code check len(playlist), access playlist[0] for the first song, and check "Song Name" in playlist, all feeling exactly like working with a genuine Module 8 list, while the Playlist class itself might genuinely track additional data like play counts internally.
+> **Real-world production example**
+>
+> A Playlist class in a music application implements __len__, __getitem__, and __contains__, letting code check len(playlist), access playlist[0] for the first song, and check "Song Name" in playlist, all feeling exactly like working with a genuine Module 8 list, while the Playlist class itself might genuinely track additional data like play counts internally.
 
 ---
 

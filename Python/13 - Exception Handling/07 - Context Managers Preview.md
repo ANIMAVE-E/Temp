@@ -16,15 +16,21 @@ The with statement is exactly what real, professional Python code uses instead o
 
 ### 1.1 A real-life example
 
-A developer had been manually writing try-finally, from earlier in this module, every single time they opened a file, remembering to call file.close() in the finally block every time, genuinely repetitive and easy to forget in a hurry. Switching to with open("data.txt") as file: handled the exact same guaranteed cleanup automatically, closing the file the moment the with block finished, with no finally or manual .close() call needed anywhere.
+> **Real-world example**
+>
+> A developer had been manually writing try-finally, from earlier in this module, every single time they opened a file, remembering to call file.close() in the finally block every time, genuinely repetitive and easy to forget in a hurry. Switching to with open("data.txt") as file: handled the exact same guaranteed cleanup automatically, closing the file the moment the with block finished, with no finally or manual .close() call needed anywhere.
 
 ### 1.2 The business problem
 
-Manually writing try-finally for the genuinely common pattern of "set something up, guarantee it is cleaned up" is repetitive, and genuinely easy to forget or get wrong in a hurry.
+> **The business problem**
+>
+> Manually writing try-finally for the genuinely common pattern of "set something up, guarantee it is cleaned up" is repetitive, and genuinely easy to forget or get wrong in a hurry.
 
 ### 1.3 Why this concept is needed
 
-The with statement automatically guarantees cleanup, exactly the file closing in this topic's real-life example, without needing to manually write a try-finally block, from earlier in this module, yourself.
+> **Why this concept matters**
+>
+> The with statement automatically guarantees cleanup, exactly the file closing in this topic's real-life example, without needing to manually write a try-finally block, from earlier in this module, yourself.
 
 ---
 
@@ -57,7 +63,9 @@ This topic is genuinely just a preview, Module 18's file handling covers with an
 
 ### 3.1 Step-by-step workflow
 
-Identify a resource genuinely needing guaranteed setup and cleanup, exactly a file.Write with resource() as variable: instead of manual try-finally.Use variable normally inside the indented block.Trust cleanup to happen automatically the moment the block ends, success or failure.
+> **Step-by-step workflow, using the with statement**
+>
+> Identify a resource genuinely needing guaranteed setup and cleanup, exactly a file.Write with resource() as variable: instead of manual try-finally.Use variable normally inside the indented block.Trust cleanup to happen automatically the moment the block ends, success or failure.
 
 ![Manual try-finally requiring you to write cleanup yourself, versus with handling cleanup automatically](images/python-context-managers-preview/1786103023533-311624871.png)
 
@@ -83,7 +91,9 @@ Comparing the manual try-finally pattern directly against the equivalent with st
 
 ### 5.3 A real-world production example
 
-Database connection libraries commonly support the with statement directly, with connection.cursor() as cursor:, guaranteeing the database cursor is genuinely closed properly even if the query inside it raises an error, exactly this topic's guaranteed-cleanup pattern applied to real, production database code.
+> **Real-world production example**
+>
+> Database connection libraries commonly support the with statement directly, with connection.cursor() as cursor:, guaranteeing the database cursor is genuinely closed properly even if the query inside it raises an error, exactly this topic's guaranteed-cleanup pattern applied to real, production database code.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers how to write comments in Python, and just as importantly, when
 
 ### 1.1 A real-life example
 
-A developer returned to a script they had written six months earlier and could not remember why a specific calculation subtracted a strange, seemingly arbitrary number. If they had left a single comment explaining that the number accounted for a known rounding issue in their data source, they would have understood their own code instantly instead of spending twenty minutes puzzling over it.
+> **Real-world example**
+>
+> A developer returned to a script they had written six months earlier and could not remember why a specific calculation subtracted a strange, seemingly arbitrary number. If they had left a single comment explaining that the number accounted for a known rounding issue in their data source, they would have understood their own code instantly instead of spending twenty minutes puzzling over it.
 
 ### 1.2 The business problem
 
-Code that works perfectly today can become genuinely confusing later, to you or to someone else, if the reasoning behind a specific decision is not written down anywhere.
+> **The business problem**
+>
+> Code that works perfectly today can become genuinely confusing later, to you or to someone else, if the reasoning behind a specific decision is not written down anywhere.
 
 ### 1.3 Why this concept is needed
 
-Comments let you leave a note explaining why your code does something a certain way, information that is genuinely useful to a future reader but has no place in the code's actual logic.
+> **Why this concept matters**
+>
+> Comments let you leave a note explaining why your code does something a certain way, information that is genuinely useful to a future reader but has no place in the code's actual logic.
 
 ---
 
@@ -57,7 +63,9 @@ A comment that no longer matches what the code actually does is genuinely mislea
 
 ### 3.1 Step-by-step workflow
 
-Write your code as normal.Ask yourself if the reasoning behind this line is genuinely obvious just from reading it.If it is not obvious, add a # comment explaining the why.Keep comments updated whenever the code they describe changes.
+> **Step-by-step workflow, writing a useful comment**
+>
+> Write your code as normal.Ask yourself if the reasoning behind this line is genuinely obvious just from reading it.If it is not obvious, add a # comment explaining the why.Keep comments updated whenever the code they describe changes.
 
 ![Single-line comments with a hash symbol for a quick note, triple quotes for a longer, multi-line note](images/python-comments-in-python/1786096501845-85847054.png)
 
@@ -83,7 +91,9 @@ A comment explaining a slightly unusual calculation, exactly this topic's real-l
 
 ### 5.3 A real-world production example
 
-Large open-source Python projects, like the Django web framework, use comments extensively throughout their codebase to explain non-obvious decisions, workarounds for specific bugs, and warnings about code that should not be changed without understanding the full context first.
+> **Real-world production example**
+>
+> Large open-source Python projects, like the Django web framework, use comments extensively throughout their codebase to explain non-obvious decisions, workarounds for specific bugs, and warnings about code that should not be changed without understanding the full context first.
 
 ---
 

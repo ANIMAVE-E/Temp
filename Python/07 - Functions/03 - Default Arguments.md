@@ -16,15 +16,21 @@ This is genuinely useful for a parameter that has one sensible value most of the
 
 ### 1.1 A real-life example
 
-A restaurant's bill calculator function needed a tax rate parameter, but the tax rate was genuinely the same 5 percent for the overwhelming majority of orders, with only occasional special cases needing something different. Writing def calculate_bill(food_cost, tax_rate=0.05): let most calls simply omit the tax rate entirely, calculate_bill(500), while still allowing a specific call to override it when genuinely needed, calculate_bill(500, tax_rate=0.08).
+> **Real-world example**
+>
+> A restaurant's bill calculator function needed a tax rate parameter, but the tax rate was genuinely the same 5 percent for the overwhelming majority of orders, with only occasional special cases needing something different. Writing def calculate_bill(food_cost, tax_rate=0.05): let most calls simply omit the tax rate entirely, calculate_bill(500), while still allowing a specific call to override it when genuinely needed, calculate_bill(500, tax_rate=0.08).
 
 ### 1.2 The business problem
 
-Forcing every single caller of a function to specify a parameter that almost always has the exact same, sensible value is genuinely repetitive and adds unnecessary friction to using that function.
+> **The business problem**
+>
+> Forcing every single caller of a function to specify a parameter that almost always has the exact same, sensible value is genuinely repetitive and adds unnecessary friction to using that function.
 
 ### 1.3 Why this concept is needed
 
-Default arguments let a parameter fall back to a sensible value when the caller does not provide one, exactly the tax rate in this topic's restaurant bill example, while still allowing it to be overridden when genuinely needed.
+> **Why this concept matters**
+>
+> Default arguments let a parameter fall back to a sensible value when the caller does not provide one, exactly the tax rate in this topic's restaurant bill example, while still allowing it to be overridden when genuinely needed.
 
 ---
 
@@ -57,7 +63,9 @@ Python requires every parameter with a default value to come after every paramet
 
 ### 3.1 Step-by-step workflow
 
-Identify a parameter that genuinely has one sensible, common value most of the time.Write parameter=default_value directly in the function's definition.Callers can omit that argument entirely to use the default.Callers can still provide their own value whenever the default genuinely does not apply.
+> **Step-by-step workflow, using default arguments**
+>
+> Identify a parameter that genuinely has one sensible, common value most of the time.Write parameter=default_value directly in the function's definition.Callers can omit that argument entirely to use the default.Callers can still provide their own value whenever the default genuinely does not apply.
 
 ![An argument provided being used, no argument provided falling back to the default value instead](images/python-default-arguments/1786098987222-723166879.png)
 
@@ -83,7 +91,9 @@ The restaurant bill tax rate example from this topic's real-life example, worked
 
 ### 5.3 A real-world production example
 
-A logging function used throughout a real application commonly has a default log level of "INFO", letting most calls simply log a message without specifying a level at all, while still allowing a genuinely critical error to explicitly override it to "ERROR" when needed.
+> **Real-world production example**
+>
+> A logging function used throughout a real application commonly has a default log level of "INFO", letting most calls simply log a message without specifying a level at all, while still allowing a genuinely critical error to explicitly override it to "ERROR" when needed.
 
 ---
 

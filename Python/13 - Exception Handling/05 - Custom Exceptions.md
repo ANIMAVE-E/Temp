@@ -16,15 +16,21 @@ This is a genuinely small step in code, using Module 14's class syntax briefly a
 
 ### 1.1 A real-life example
 
-A banking application's withdraw() function, from the previous topic, raised a generic ValueError for both a genuinely negative amount and genuinely insufficient funds, making it genuinely impossible for calling code to distinguish and respond differently to each specific problem. Defining class InsufficientFundsError(Exception): and raising that specifically for the funds case let calling code catch except InsufficientFundsError: separately from a genuinely different, generic except ValueError:, responding to each precisely.
+> **Real-world example**
+>
+> A banking application's withdraw() function, from the previous topic, raised a generic ValueError for both a genuinely negative amount and genuinely insufficient funds, making it genuinely impossible for calling code to distinguish and respond differently to each specific problem. Defining class InsufficientFundsError(Exception): and raising that specifically for the funds case let calling code catch except InsufficientFundsError: separately from a genuinely different, generic except ValueError:, responding to each precisely.
 
 ### 1.2 The business problem
 
-Using Python's generic built-in exception types for every genuinely different kind of application-specific problem makes it genuinely hard for calling code to distinguish and respond to each one differently.
+> **The business problem**
+>
+> Using Python's generic built-in exception types for every genuinely different kind of application-specific problem makes it genuinely hard for calling code to distinguish and respond to each one differently.
 
 ### 1.3 Why this concept is needed
 
-A custom exception gives you your own genuinely specific, named error type, exactly the InsufficientFundsError fix in this topic's real-life example, letting calling code distinguish and respond to it precisely.
+> **Why this concept matters**
+>
+> A custom exception gives you your own genuinely specific, named error type, exactly the InsufficientFundsError fix in this topic's real-life example, letting calling code distinguish and respond to it precisely.
 
 ---
 
@@ -57,7 +63,9 @@ A custom exception class can store genuinely extra information, like the exact s
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely application-specific problem that deserves its own, distinct name.Define a class inheriting from Exception, a brief preview of Module 14.Raise it exactly like any built-in exception, from earlier in this module.Catch it specifically by name, letting calling code respond to exactly that problem.
+> **Step-by-step workflow, creating and using a custom exception**
+>
+> Identify a genuinely application-specific problem that deserves its own, distinct name.Define a class inheriting from Exception, a brief preview of Module 14.Raise it exactly like any built-in exception, from earlier in this module.Catch it specifically by name, letting calling code respond to exactly that problem.
 
 ![A custom InsufficientFundsError class inheriting from Exception, genuinely catchable by its own specific name](images/python-custom-exceptions/1786102885898-371055360.png)
 
@@ -83,7 +91,9 @@ The InsufficientFundsError fix from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-A web application defines custom exceptions like UserNotFoundError and InvalidTokenError, letting its API layer catch each one specifically and return a genuinely correct, distinct HTTP status code and message for exactly that situation, rather than a single generic error response for every possible failure.
+> **Real-world production example**
+>
+> A web application defines custom exceptions like UserNotFoundError and InvalidTokenError, letting its API layer catch each one specifically and return a genuinely correct, distinct HTTP status code and message for exactly that situation, rather than a single generic error response for every possible failure.
 
 ---
 

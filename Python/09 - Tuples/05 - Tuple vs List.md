@@ -16,15 +16,21 @@ Both are ordered collections supporting the exact same indexing and slicing synt
 
 ### 1.1 A real-life example
 
-A developer building an application needed to store both a user's shopping cart, genuinely changing constantly as items are added and removed, and a user's date of birth, genuinely fixed forever once recorded. Using a list for the cart and a tuple for the birth date, (1998, 5, 14), matched each piece of data's real, actual nature, one that changes and one that never should, exactly the deliberate choice this topic teaches you to make confidently.
+> **Real-world example**
+>
+> A developer building an application needed to store both a user's shopping cart, genuinely changing constantly as items are added and removed, and a user's date of birth, genuinely fixed forever once recorded. Using a list for the cart and a tuple for the birth date, (1998, 5, 14), matched each piece of data's real, actual nature, one that changes and one that never should, exactly the deliberate choice this topic teaches you to make confidently.
 
 ### 1.2 The business problem
 
-Choosing the wrong collection type, a mutable list for data that should genuinely never change, or an immutable tuple for data that genuinely needs to grow, leads to either a real safety gap or unnecessary friction.
+> **The business problem**
+>
+> Choosing the wrong collection type, a mutable list for data that should genuinely never change, or an immutable tuple for data that genuinely needs to grow, leads to either a real safety gap or unnecessary friction.
 
 ### 1.3 Why this concept is needed
 
-Understanding exactly when to choose a tuple over a list, and vice versa, exactly the cart-versus-birth-date distinction in this topic's real-life example, leads to genuinely safer, clearer, more intentional code.
+> **Why this concept matters**
+>
+> Understanding exactly when to choose a tuple over a list, and vice versa, exactly the cart-versus-birth-date distinction in this topic's real-life example, leads to genuinely safer, clearer, more intentional code.
 
 ---
 
@@ -58,7 +64,9 @@ Beyond the primary mutability decision, remember a tuple's immutability also mak
 
 ### 3.1 Step-by-step workflow
 
-Ask whether this specific collection genuinely needs to change after creation.If yes, choose a list, from Module 8, for its full mutability.If no, choose a tuple, from this module, for its genuine safety guarantee.Remember a tuple additionally unlocks dictionary-key and set-member usage a list cannot offer.
+> **Step-by-step workflow, choosing between a tuple and a list**
+>
+> Ask whether this specific collection genuinely needs to change after creation.If yes, choose a list, from Module 8, for its full mutability.If no, choose a tuple, from this module, for its genuine safety guarantee.Remember a tuple additionally unlocks dictionary-key and set-member usage a list cannot offer.
 
 ![Asking whether the collection will genuinely change, choosing a list if yes, a tuple if no, fixed forever](images/python-tuple-vs-list/1786101297344-312887478.png)
 
@@ -84,7 +92,9 @@ The shopping cart versus birth date example from this topic's real-life example,
 
 ### 5.3 A real-world production example
 
-A well-designed order processing system uses a list for the genuinely changing items still being added to a cart, but converts that cart into a tuple the moment an order is genuinely finalized and submitted, deliberately locking it from any further accidental modification, exactly this topic's mutability-based decision applied to a real, meaningful business transition.
+> **Real-world production example**
+>
+> A well-designed order processing system uses a list for the genuinely changing items still being added to a cart, but converts that cart into a tuple the moment an order is genuinely finalized and submitted, deliberately locking it from any further accidental modification, exactly this topic's mutability-based decision applied to a real, meaningful business transition.
 
 ---
 

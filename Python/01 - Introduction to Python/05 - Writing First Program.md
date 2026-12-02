@@ -16,15 +16,21 @@ This topic is deliberately simple. The goal is to get comfortable with the basic
 
 ### 1.1 A real-life example
 
-A beginner had been typing every example directly into the REPL, and grew frustrated retyping the same lines every time they closed their terminal. Saving that same code into a file called practice.py meant they could run python practice.py any time, as many times as they wanted, without retyping a single line.
+> **Real-world example**
+>
+> A beginner had been typing every example directly into the REPL, and grew frustrated retyping the same lines every time they closed their terminal. Saving that same code into a file called practice.py meant they could run python practice.py any time, as many times as they wanted, without retyping a single line.
 
 ### 1.2 The business problem
 
-Code typed only into the REPL disappears the moment you close it, which is genuinely fine for a quick test but useless for any program you actually want to keep and run again.
+> **The business problem**
+>
+> Code typed only into the REPL disappears the moment you close it, which is genuinely fine for a quick test but useless for any program you actually want to keep and run again.
 
 ### 1.3 Why this concept is needed
 
-Saving code in a .py file lets you write, keep, share, and rerun a real program as many times as you want, which is how every genuine Python project, big or small, actually works.
+> **Why this concept matters**
+>
+> Saving code in a .py file lets you write, keep, share, and rerun a real program as many times as you want, which is how every genuine Python project, big or small, actually works.
 
 ---
 
@@ -57,7 +63,9 @@ print() is the most basic way to display output from your program, sending whate
 
 ### 3.1 Step-by-step workflow
 
-Open a text editor and create a new file.Write your Python code and save the file with a .py extension.Open your terminal and navigate to the folder containing the file.Run it by typing python filename.py.
+> **Step-by-step workflow, writing and running your first program**
+>
+> Open a text editor and create a new file.Write your Python code and save the file with a .py extension.Open your terminal and navigate to the folder containing the file.Run it by typing python filename.py.
 
 ![Writing code in an editor, saving as hello.py, running it from a terminal](images/python-writing-first-program/1786096401394-975839333.png)
 
@@ -83,7 +91,9 @@ A program printing several lines and doing a small calculation.
 
 ### 5.3 A real-world production example
 
-Every real Python application, from a simple script to a massive production website, starts exactly this way, as one or more saved .py files that get run, whether directly by a developer or automatically by a server.
+> **Real-world production example**
+>
+> Every real Python application, from a simple script to a massive production website, starts exactly this way, as one or more saved .py files that get run, whether directly by a developer or automatically by a server.
 
 ---
 

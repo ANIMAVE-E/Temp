@@ -16,15 +16,21 @@ This topic covers writing a decorator that itself accepts real arguments, exactl
 
 ### 1.1 A real-life example
 
-A Coimbatore courier service genuinely offers a redelivery policy where the real number of retry attempts is itself configurable, a premium customer might genuinely get 5 attempts, a standard customer genuinely gets 2, the same underlying redelivery logic, just configured differently per real case. @retry(times=3) genuinely works the same way, times is a genuine, configurable setting, chosen freshly for each function it decorates, unlike the previous topic's fixed @log_calls.
+> **Real-world example**
+>
+> A Coimbatore courier service genuinely offers a redelivery policy where the real number of retry attempts is itself configurable, a premium customer might genuinely get 5 attempts, a standard customer genuinely gets 2, the same underlying redelivery logic, just configured differently per real case. @retry(times=3) genuinely works the same way, times is a genuine, configurable setting, chosen freshly for each function it decorates, unlike the previous topic's fixed @log_calls.
 
 ### 1.2 The business problem
 
-The previous topic's decorator pattern genuinely has no real way to accept a configuration value, exactly how many retry attempts, directly in the @decorator_name line itself.
+> **The business problem**
+>
+> The previous topic's decorator pattern genuinely has no real way to accept a configuration value, exactly how many retry attempts, directly in the @decorator_name line itself.
 
 ### 1.3 Why this concept is needed
 
-A decorator accepting its own genuine arguments, exactly @retry(times=3), lets the courier service's configurable redelivery policy be expressed directly and cleanly at the point of use.
+> **Why this concept matters**
+>
+> A decorator accepting its own genuine arguments, exactly @retry(times=3), lets the courier service's configurable redelivery policy be expressed directly and cleanly at the point of use.
 
 ---
 
@@ -57,7 +63,9 @@ The previous topic's @log_calls genuinely still works fine without this extra la
 
 ### 3.1 Step-by-step workflow
 
-@retry(times=3) genuinely calls retry(3) first, which returns decorator.decorator is genuinely then applied to the function underneath, exactly like the previous topic.decorator returns wrapper, which genuinely remembers both func and times via closure.Calling the decorated function genuinely runs wrapper, retrying up to times attempts as configured.
+> **Step-by-step workflow, exactly what retry with times genuinely does**
+>
+> @retry(times=3) genuinely calls retry(3) first, which returns decorator.decorator is genuinely then applied to the function underneath, exactly like the previous topic.decorator returns wrapper, which genuinely remembers both func and times via closure.Calling the decorated function genuinely runs wrapper, retrying up to times attempts as configured.
 
 ![retry of times equals 3 genuinely runs first, returns the real decorator configured with 3, that decorator then genuinely wraps the target function](images/python-decorators-with-arguments/1786106183125-98678451.png)
 
@@ -83,7 +91,9 @@ A minimal @repeat(n=3) decorator genuinely calling the wrapped function n times 
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier service's delivery-attempt function genuinely uses @retry(times=3) exactly matching this topic's real-life example, automatically retrying a failed delivery attempt up to 3 real times before finally giving up and flagging it for manual review.
+> **Real-world production example**
+>
+> The Coimbatore courier service's delivery-attempt function genuinely uses @retry(times=3) exactly matching this topic's real-life example, automatically retrying a failed delivery attempt up to 3 real times before finally giving up and flagging it for manual review.
 
 ---
 

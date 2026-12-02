@@ -16,15 +16,21 @@ This topic covers pip install, the exact real step that turns a package like req
 
 ### 1.1 A real-life example
 
-A Hyderabad street vendor genuinely does not manufacture the umbrella they sell, they source it from a real wholesale supplier and stock it on their own cart. pip install requests genuinely works the same way, requests is published by someone else entirely on PyPI, pip fetches it down, and it becomes usable in your own program exactly like a locally sourced item.
+> **Real-world example**
+>
+> A Hyderabad street vendor genuinely does not manufacture the umbrella they sell, they source it from a real wholesale supplier and stock it on their own cart. pip install requests genuinely works the same way, requests is published by someone else entirely on PyPI, pip fetches it down, and it becomes usable in your own program exactly like a locally sourced item.
 
 ### 1.2 The business problem
 
-Python's standard library, math and datetime included, genuinely cannot cover every real need, talking to a weather service over the internet, for instance, has no built-in module at all.
+> **The business problem**
+>
+> Python's standard library, math and datetime included, genuinely cannot cover every real need, talking to a weather service over the internet, for instance, has no built-in module at all.
 
 ### 1.3 Why this concept is needed
 
-pip and PyPI genuinely let you reuse code an entire worldwide community has already published, exactly the Hyderabad vendor sourcing an umbrella instead of manufacturing one, saving genuinely enormous real effort.
+> **Why this concept matters**
+>
+> pip and PyPI genuinely let you reuse code an entire worldwide community has already published, exactly the Hyderabad vendor sourcing an umbrella instead of manufacturing one, saving genuinely enormous real effort.
 
 ---
 
@@ -59,7 +65,9 @@ A requirements.txt file genuinely lists every package a project needs, pip insta
 
 ### 3.1 Step-by-step workflow
 
-pip genuinely contacts PyPI over the internet, looking up the requests package.The genuine package files are downloaded onto your machine.They are installed into a location Python already searches, exactly sys.path from the import system topic.import requests now genuinely works in any script on this machine.
+> **Step-by-step workflow, exactly what pip install requests genuinely does**
+>
+> pip genuinely contacts PyPI over the internet, looking up the requests package.The genuine package files are downloaded onto your machine.They are installed into a location Python already searches, exactly sys.path from the import system topic.import requests now genuinely works in any script on this machine.
 
 ![pip install requests fetches it from PyPI, import requests genuinely works afterward](images/python-pip-and-pypi/1786105081570-61914151.png)
 
@@ -85,7 +93,9 @@ A requirements.txt listing two packages, installed together with one real comman
 
 ### 5.3 A real-world production example
 
-A Hyderabad weather app genuinely uses pip install requests to talk to a real public weather API, exactly this topic's real-life example, turning a package built by someone else entirely into a working feature of the app.
+> **Real-world production example**
+>
+> A Hyderabad weather app genuinely uses pip install requests to talk to a real public weather API, exactly this topic's real-life example, turning a package built by someone else entirely into a working feature of the app.
 
 ---
 

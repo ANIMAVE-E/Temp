@@ -16,15 +16,21 @@ You do not need to memorize every internal detail here, but understanding this g
 
 ### 1.1 A real-life example
 
-A developer noticed a __pycache__ folder full of .pyc files appearing inside their project after running their scripts a few times, and wondered what these files were and whether they were safe to delete. Understanding that these are simply cached bytecode, an intermediate step Python creates to avoid recompiling unchanged files every single run, explained exactly why they existed and confirmed they were safe to delete, since Python would just regenerate them.
+> **Real-world example**
+>
+> A developer noticed a __pycache__ folder full of .pyc files appearing inside their project after running their scripts a few times, and wondered what these files were and whether they were safe to delete. Understanding that these are simply cached bytecode, an intermediate step Python creates to avoid recompiling unchanged files every single run, explained exactly why they existed and confirmed they were safe to delete, since Python would just regenerate them.
 
 ### 1.2 The business problem
 
-Without understanding that Python has an internal compilation step, developers can be confused by files like .pyc appearing in their projects, or by questions about why Python behaves differently from a fully compiled language.
+> **The business problem**
+>
+> Without understanding that Python has an internal compilation step, developers can be confused by files like .pyc appearing in their projects, or by questions about why Python behaves differently from a fully compiled language.
 
 ### 1.3 Why this concept is needed
 
-Knowing that Python source code is compiled to bytecode and then run by CPython's virtual machine explains what those .pyc files are, and gives a clearer picture of how Python actually executes your code.
+> **Why this concept matters**
+>
+> Knowing that Python source code is compiled to bytecode and then run by CPython's virtual machine explains what those .pyc files are, and gives a clearer picture of how Python actually executes your code.
 
 ---
 
@@ -58,7 +64,9 @@ Python saves compiled bytecode in .pyc files inside a __pycache__ folder, exactl
 
 ### 3.1 Step-by-step workflow
 
-You write and save your code in a .py file.When you run it, CPython compiles it into bytecode automatically.Python may cache that bytecode in a .pyc file for next time.The Python Virtual Machine executes the bytecode, producing your program's actual behavior.
+> **Step-by-step workflow, from source code to running program**
+>
+> You write and save your code in a .py file.When you run it, CPython compiles it into bytecode automatically.Python may cache that bytecode in a .pyc file for next time.The Python Virtual Machine executes the bytecode, producing your program's actual behavior.
 
 ![A source.py file compiled to .pyc bytecode, then executed by the interpreter](images/python-how-python-works-cpython-and-bytecode/1786096352660-905945385.png)
 
@@ -84,7 +92,9 @@ Using Python's built-in dis module to actually view the bytecode a small functio
 
 ### 5.3 A real-world production example
 
-Teams building performance-sensitive Python applications sometimes inspect bytecode using tools like dis specifically to understand why one way of writing a function runs faster than another, even though both produce the exact same result.
+> **Real-world production example**
+>
+> Teams building performance-sensitive Python applications sometimes inspect bytecode using tools like dis specifically to understand why one way of writing a function runs faster than another, even though both produce the exact same result.
 
 ---
 

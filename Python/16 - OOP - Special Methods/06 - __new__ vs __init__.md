@@ -16,15 +16,21 @@ Most Python code, including everything written across Module 14 and this module 
 
 ### 1.1 A real-life example
 
-A ticket booking counter in Bengaluru genuinely performs booking a ticket in two real steps, first a blank ticket is created, a physical or digital slot genuinely comes into existence, then the passenger details are filled onto it. Point(2, 3), used throughout this module, looks identical, but Python genuinely runs __new__ first, creating a blank Point instance, then __init__, filling in x and y onto that same instance.
+> **Real-world example**
+>
+> A ticket booking counter in Bengaluru genuinely performs booking a ticket in two real steps, first a blank ticket is created, a physical or digital slot genuinely comes into existence, then the passenger details are filled onto it. Point(2, 3), used throughout this module, looks identical, but Python genuinely runs __new__ first, creating a blank Point instance, then __init__, filling in x and y onto that same instance.
 
 ### 1.2 The business problem
 
-__init__ alone, used everywhere since Module 14, can only ever configure an object that already genuinely exists, it cannot control whether a genuinely new object gets created at all, or what type it actually is.
+> **The business problem**
+>
+> __init__ alone, used everywhere since Module 14, can only ever configure an object that already genuinely exists, it cannot control whether a genuinely new object gets created at all, or what type it actually is.
 
 ### 1.3 Why this concept is needed
 
-Understanding __new__ and __init__ as genuinely separate steps explains exactly how a class like the Point used throughout this module truly comes into being, and unlocks rare but real patterns, like the singleton pattern, that only __new__ can actually implement.
+> **Why this concept matters**
+>
+> Understanding __new__ and __init__ as genuinely separate steps explains exactly how a class like the Point used throughout this module truly comes into being, and unlocks rare but real patterns, like the singleton pattern, that only __new__ can actually implement.
 
 ---
 
@@ -57,7 +63,9 @@ A genuinely immutable type, like Module 9's tuple, must set its actual value ins
 
 ### 3.1 Step-by-step workflow
 
-Python genuinely calls Point.__new__(Point), object creation itself.A genuinely blank Point instance now exists, with no x or y yet.Python genuinely calls that instance's __init__(2, 3).__init__ genuinely sets self.x = 2 and self.y = 3 onto the already-existing instance.
+> **Step-by-step workflow, exactly what Point(2, 3) genuinely does**
+>
+> Python genuinely calls Point.__new__(Point), object creation itself.A genuinely blank Point instance now exists, with no x or y yet.Python genuinely calls that instance's __init__(2, 3).__init__ genuinely sets self.x = 2 and self.y = 3 onto the already-existing instance.
 
 ![new returns a fresh instance, init runs on that instance, setting x and y](images/python-new-vs-init/1786104657356-234505278.png)
 
@@ -83,7 +91,9 @@ A genuinely immutable Point3D subclassing tuple, setting its coordinates inside 
 
 ### 5.3 A real-world production example
 
-A DatabaseConnection class genuinely uses __new__ to implement the singleton pattern, guaranteeing the entire application shares exactly one real connection object, no matter how many times DatabaseConnection() is genuinely called anywhere in the codebase.
+> **Real-world production example**
+>
+> A DatabaseConnection class genuinely uses __new__ to implement the singleton pattern, guaranteeing the entire application shares exactly one real connection object, no matter how many times DatabaseConnection() is genuinely called anywhere in the codebase.
 
 ---
 

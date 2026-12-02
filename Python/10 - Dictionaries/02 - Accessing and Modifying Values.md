@@ -16,15 +16,21 @@ This is exactly the kind of practical, defensive knowledge that separates a prog
 
 ### 1.1 A real-life example
 
-A developer processing user profiles from a database found that some users genuinely had no phone number recorded at all, and accessing user["phone"] directly crashed the entire program with a KeyError the moment it hit one of these users. Switching to user.get("phone", "Not provided") returned a genuinely sensible default value instead of crashing, letting the program continue processing every remaining user smoothly.
+> **Real-world example**
+>
+> A developer processing user profiles from a database found that some users genuinely had no phone number recorded at all, and accessing user["phone"] directly crashed the entire program with a KeyError the moment it hit one of these users. Switching to user.get("phone", "Not provided") returned a genuinely sensible default value instead of crashing, letting the program continue processing every remaining user smoothly.
 
 ### 1.2 The business problem
 
-Real data is genuinely often incomplete, some records simply do not have every field, and a program that crashes the moment it encounters one missing field is genuinely fragile and unreliable.
+> **The business problem**
+>
+> Real data is genuinely often incomplete, some records simply do not have every field, and a program that crashes the moment it encounters one missing field is genuinely fragile and unreliable.
 
 ### 1.3 Why this concept is needed
 
-Accessing a dictionary value safely with .get(), exactly the missing phone number fix in this topic's real-life example, lets your program handle genuinely incomplete data gracefully instead of crashing.
+> **Why this concept matters**
+>
+> Accessing a dictionary value safely with .get(), exactly the missing phone number fix in this topic's real-life example, lets your program handle genuinely incomplete data gracefully instead of crashing.
 
 ---
 
@@ -58,7 +64,9 @@ del dictionary[key] removes a key-value pair entirely, and .pop(key) does the sa
 
 ### 3.1 Step-by-step workflow
 
-Use .get(key, default) when a key might genuinely be missing, avoiding a crash.Use square brackets only when you are genuinely certain the key exists.Assign dictionary[key] = value to add or update a value in one consistent step.Use del or .pop() to genuinely remove a key-value pair you no longer need.
+> **Step-by-step workflow, accessing and modifying values safely**
+>
+> Use .get(key, default) when a key might genuinely be missing, avoiding a crash.Use square brackets only when you are genuinely certain the key exists.Assign dictionary[key] = value to add or update a value in one consistent step.Use del or .pop() to genuinely remove a key-value pair you no longer need.
 
 ![Square brackets raising a KeyError on a missing key, versus get returning None or a chosen default instead](images/python-accessing-and-modifying-values/1786101484151-450474399.png)
 
@@ -84,7 +92,9 @@ The missing phone number fix from this topic's real-life example, worked out ful
 
 ### 5.3 A real-world production example
 
-A web application reading optional query parameters from an incoming request uses .get() extensively, exactly params.get("page", 1), providing sensible defaults for parameters a user may or may not have genuinely included in their request.
+> **Real-world production example**
+>
+> A web application reading optional query parameters from an incoming request uses .get() extensively, exactly params.get("page", 1), providing sensible defaults for parameters a user may or may not have genuinely included in their request.
 
 ---
 

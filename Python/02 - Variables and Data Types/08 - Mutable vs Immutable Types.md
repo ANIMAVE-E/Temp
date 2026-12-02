@@ -16,15 +16,21 @@ Every type you have met so far, int, float, str, bool, and None, is immutable. M
 
 ### 1.1 A real-life example
 
-A developer tried to change a single letter in a string directly, writing name[0] = "A" to change "amit" to "Amit", and got a confusing TypeError. Strings in Python are immutable, once created, their contents genuinely cannot be changed. The correct fix was creating an entirely new string, like "A" + name[1:], rather than trying to edit the original in place.
+> **Real-world example**
+>
+> A developer tried to change a single letter in a string directly, writing name[0] = "A" to change "amit" to "Amit", and got a confusing TypeError. Strings in Python are immutable, once created, their contents genuinely cannot be changed. The correct fix was creating an entirely new string, like "A" + name[1:], rather than trying to edit the original in place.
 
 ### 1.2 The business problem
 
-Without understanding which types can be changed in place and which cannot, you can write code that either crashes unexpectedly or, more subtly, changes data you did not intend to change at all.
+> **The business problem**
+>
+> Without understanding which types can be changed in place and which cannot, you can write code that either crashes unexpectedly or, more subtly, changes data you did not intend to change at all.
 
 ### 1.3 Why this concept is needed
 
-Knowing whether a type is mutable or immutable explains why some values can be edited directly and others require creating a brand new value, exactly the confusion in this topic's string example.
+> **Why this concept matters**
+>
+> Knowing whether a type is mutable or immutable explains why some values can be edited directly and others require creating a brand new value, exactly the confusion in this topic's string example.
 
 ---
 
@@ -57,7 +63,9 @@ When you pass a mutable object into a function, covered fully in Module 7, chang
 
 ### 3.1 Step-by-step workflow
 
-Check which type you are working with, string and number types are immutable.For an immutable type, any change actually creates a brand new value.For a mutable type, like a list, you can genuinely edit its contents directly.Keep this distinction in mind especially once you start passing values into functions.
+> **Step-by-step workflow, telling mutable and immutable apart**
+>
+> Check which type you are working with, string and number types are immutable.For an immutable type, any change actually creates a brand new value.For a mutable type, like a list, you can genuinely edit its contents directly.Keep this distinction in mind especially once you start passing values into functions.
 
 ![A list, mutable, editable directly, versus a string, immutable, requiring a new one to be created](images/python-mutable-vs-immutable-types/1786097042047-936003340.png)
 
@@ -83,7 +91,9 @@ A preview of a mutable list being changed in place, contrasted directly against 
 
 ### 5.3 A real-world production example
 
-A shopping cart system representing items as a mutable list can add or remove items directly from the same cart object as a customer shops, while a customer's confirmed order, once placed, is often represented using an immutable structure specifically so it can never accidentally be altered after the fact.
+> **Real-world production example**
+>
+> A shopping cart system representing items as a mutable list can add or remove items directly from the same cart object as a customer shops, while a customer's confirmed order, once placed, is often represented using an immutable structure specifically so it can never accidentally be altered after the fact.
 
 ---
 

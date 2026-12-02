@@ -16,15 +16,21 @@ This is a genuine turning point in this course, real programs constantly work wi
 
 ### 1.1 A real-life example
 
-A developer building a to-do app needed to store a genuinely growing collection of tasks, adding new ones, removing completed ones, and reordering them as priorities shifted. Using separate variables like task1, task2, task3 could never scale to a genuinely unknown, changing number of tasks. A single list, tasks = [], held every task together, growing and shrinking freely as the user actually interacted with the app.
+> **Real-world example**
+>
+> A developer building a to-do app needed to store a genuinely growing collection of tasks, adding new ones, removing completed ones, and reordering them as priorities shifted. Using separate variables like task1, task2, task3 could never scale to a genuinely unknown, changing number of tasks. A single list, tasks = [], held every task together, growing and shrinking freely as the user actually interacted with the app.
 
 ### 1.2 The business problem
 
-Storing several related values in separate variables genuinely does not scale, especially when the exact number of items is not known in advance or changes constantly while the program runs.
+> **The business problem**
+>
+> Storing several related values in separate variables genuinely does not scale, especially when the exact number of items is not known in advance or changes constantly while the program runs.
 
 ### 1.3 Why this concept is needed
 
-A list holds many values together in one single, ordered, changeable collection, exactly the growing to-do list in this topic's real-life example, scaling naturally regardless of how many items are genuinely stored.
+> **Why this concept matters**
+>
+> A list holds many values together in one single, ordered, changeable collection, exactly the growing to-do list in this topic's real-life example, scaling naturally regardless of how many items are genuinely stored.
 
 ---
 
@@ -57,7 +63,9 @@ Exactly Module 2's mutability topic, a list is mutable, meaning you can genuinel
 
 ### 3.1 Step-by-step workflow
 
-Create a list with square brackets, empty or with some starting values.Use .append() to add a new item to the end whenever needed.Loop over the list, exactly Module 6's for loop, to process every item.The same list keeps growing or shrinking as your program actually runs.
+> **Step-by-step workflow, creating and growing a list**
+>
+> Create a list with square brackets, empty or with some starting values.Use .append() to add a new item to the end whenever needed.Loop over the list, exactly Module 6's for loop, to process every item.The same list keeps growing or shrinking as your program actually runs.
 
 ![A list created, items added removed and changed, the same list genuinely modified in place](images/python-creating-lists/1786100589939-617714220.png)
 
@@ -83,7 +91,9 @@ The growing to-do list from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A shopping cart on any real e-commerce website is fundamentally a list of items, growing as a customer adds products and shrinking as they remove them, exactly the same genuinely dynamic, ordered collection this topic's list introduces.
+> **Real-world production example**
+>
+> A shopping cart on any real e-commerce website is fundamentally a list of items, growing as a customer adds products and shrinking as they remove them, exactly the same genuinely dynamic, ordered collection this topic's list introduces.
 
 ---
 

@@ -16,15 +16,21 @@ Recursion can feel genuinely unfamiliar at first, but certain problems, especial
 
 ### 1.1 A real-life example
 
-A developer needed to calculate a factorial, 5 factorial being 5 times 4 times 3 times 2 times 1, and noticed that 5 factorial is genuinely just 5 times 4 factorial, and 4 factorial is genuinely just 4 times 3 factorial, the exact same smaller problem repeating. Writing a function that called itself with a smaller number each time, stopping at 1, captured this genuinely self-similar structure directly and elegantly, without needing a manual loop at all.
+> **Real-world example**
+>
+> A developer needed to calculate a factorial, 5 factorial being 5 times 4 times 3 times 2 times 1, and noticed that 5 factorial is genuinely just 5 times 4 factorial, and 4 factorial is genuinely just 4 times 3 factorial, the exact same smaller problem repeating. Writing a function that called itself with a smaller number each time, stopping at 1, captured this genuinely self-similar structure directly and elegantly, without needing a manual loop at all.
 
 ### 1.2 The business problem
 
-Some problems are genuinely defined in terms of a smaller version of themselves, and forcing that kind of naturally self-similar structure into a manual loop can sometimes feel genuinely less direct than the problem's own natural definition.
+> **The business problem**
+>
+> Some problems are genuinely defined in terms of a smaller version of themselves, and forcing that kind of naturally self-similar structure into a manual loop can sometimes feel genuinely less direct than the problem's own natural definition.
 
 ### 1.3 Why this concept is needed
 
-Recursion lets a function solve a problem by calling itself with a smaller version of it, exactly the factorial calculation in this topic's real-life example, matching a naturally self-similar problem's own structure directly.
+> **Why this concept matters**
+>
+> Recursion lets a function solve a problem by calling itself with a smaller version of it, exactly the factorial calculation in this topic's real-life example, matching a naturally self-similar problem's own structure directly.
 
 ---
 
@@ -57,7 +63,9 @@ Each recursive call genuinely waits on the Python call stack for the ones after 
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuine base case, the simplest version of the problem, answerable directly.Write that base case first, returning its direct answer with no further recursive call.Write the recursive case, calling the function itself with a genuinely smaller version of the problem.Confirm every recursive call genuinely moves closer to the base case, never further away.
+> **Step-by-step workflow, writing a recursive function safely**
+>
+> Identify a genuine base case, the simplest version of the problem, answerable directly.Write that base case first, returning its direct answer with no further recursive call.Write the recursive case, calling the function itself with a genuinely smaller version of the problem.Confirm every recursive call genuinely moves closer to the base case, never further away.
 
 ![The base case reached, stopping and returning directly, versus the recursive case calling itself with a smaller problem](images/python-recursion/1786100481103-133796442.png)
 
@@ -83,7 +91,9 @@ The factorial calculation from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-File system tools that need to calculate the total size of a folder, including every file inside every nested subfolder, commonly use recursion directly, since a folder's total size is genuinely defined as the sum of its files plus the total size of each subfolder, exactly the same self-similar structure this topic's factorial example demonstrates.
+> **Real-world production example**
+>
+> File system tools that need to calculate the total size of a folder, including every file inside every nested subfolder, commonly use recursion directly, since a folder's total size is genuinely defined as the sum of its files plus the total size of each subfolder, exactly the same self-similar structure this topic's factorial example demonstrates.
 
 ---
 

@@ -16,15 +16,21 @@ This is one of the most frequently used functions alongside a for loop, appearin
 
 ### 1.1 A real-life example
 
-A developer needed to print a countdown from 10 down to 1 before a program continued, genuinely useful for a small terminal-based game or tool. Writing for i in range(10, 0, -1): generated exactly the ten numbers needed, counting down, letting the for loop from earlier in this module print each one without ever needing an actual pre-built list of numbers.
+> **Real-world example**
+>
+> A developer needed to print a countdown from 10 down to 1 before a program continued, genuinely useful for a small terminal-based game or tool. Writing for i in range(10, 0, -1): generated exactly the ten numbers needed, counting down, letting the for loop from earlier in this module print each one without ever needing an actual pre-built list of numbers.
 
 ### 1.2 The business problem
 
-Repeating an action a specific, known number of times, without any real collection of items involved, needs a genuine, convenient way to generate exactly that many loop passes.
+> **The business problem**
+>
+> Repeating an action a specific, known number of times, without any real collection of items involved, needs a genuine, convenient way to generate exactly that many loop passes.
 
 ### 1.3 Why this concept is needed
 
-range() generates a sequence of numbers on demand, exactly the countdown in this topic's real-life example, letting a for loop repeat a fixed, known number of times with no actual list needed.
+> **Why this concept matters**
+>
+> range() generates a sequence of numbers on demand, exactly the countdown in this topic's real-life example, letting a for loop repeat a fixed, known number of times with no actual list needed.
 
 ---
 
@@ -58,7 +64,9 @@ range() does not actually build a real list of numbers in memory, it generates e
 
 ### 3.1 Step-by-step workflow
 
-Decide exactly how many times you want to repeat something.Call range() with a stop value, or a start, stop, and optional step.Write for i in range(...): to loop over the generated numbers.Use i inside the loop if you genuinely need the current number, or ignore it if you just need the repetition itself.
+> **Step-by-step workflow, using range() with a for loop**
+>
+> Decide exactly how many times you want to repeat something.Call range() with a stop value, or a start, stop, and optional step.Write for i in range(...): to loop over the generated numbers.Use i inside the loop if you genuinely need the current number, or ignore it if you just need the repetition itself.
 
 ![range with a single stop value counting from 0, versus range with start stop and step for full control](images/python-range-function/1786098525738-575901350.png)
 
@@ -84,7 +92,9 @@ The countdown timer from this topic's real-life example, using a negative step.
 
 ### 5.3 A real-world production example
 
-A data processing script splitting a large dataset into batches of 100 records uses range(0, total_records, 100) to generate exactly the right starting index for each batch, exactly this topic's step parameter, applied to real, large-scale data processing.
+> **Real-world production example**
+>
+> A data processing script splitting a large dataset into batches of 100 records uses range(0, total_records, 100) to generate exactly the right starting index for each batch, exactly this topic's step parameter, applied to real, large-scale data processing.
 
 ---
 

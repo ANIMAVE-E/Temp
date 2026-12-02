@@ -16,15 +16,21 @@ This comes up constantly in real programs, especially when reading input from a 
 
 ### 1.1 A real-life example
 
-A developer built a small age calculator, asking the user to type their birth year, but adding that input directly to a number crashed with a TypeError. The input, even though it looked like a number to a human, was actually stored as a string. Wrapping it with int() converted it into a genuine number Python could do math with, fixing the crash immediately.
+> **Real-world example**
+>
+> A developer built a small age calculator, asking the user to type their birth year, but adding that input directly to a number crashed with a TypeError. The input, even though it looked like a number to a human, was actually stored as a string. Wrapping it with int() converted it into a genuine number Python could do math with, fixing the crash immediately.
 
 ### 1.2 The business problem
 
-Data does not always arrive in the exact type your program needs, especially user input, which always comes in as text, even numbers, requiring an explicit conversion before it can be used correctly.
+> **The business problem**
+>
+> Data does not always arrive in the exact type your program needs, especially user input, which always comes in as text, even numbers, requiring an explicit conversion before it can be used correctly.
 
 ### 1.3 Why this concept is needed
 
-Type casting lets you deliberately convert a value from one type to another, exactly what is needed to turn text input into a real number your program can actually calculate with.
+> **Why this concept matters**
+>
+> Type casting lets you deliberately convert a value from one type to another, exactly what is needed to turn text input into a real number your program can actually calculate with.
 
 ---
 
@@ -58,7 +64,9 @@ Trying to convert text that is not actually a valid number, like int("hello"), r
 
 ### 3.1 Step-by-step workflow
 
-Identify the type mismatch, like text that needs to become a number.Wrap the value in int(), float(), or str(), whichever type you actually need.Store the converted result in a variable, or use it directly.Be ready to handle a possible ValueError if the value genuinely cannot be converted.
+> **Step-by-step workflow, casting a value safely**
+>
+> Identify the type mismatch, like text that needs to become a number.Wrap the value in int(), float(), or str(), whichever type you actually need.Store the converted result in a variable, or use it directly.Be ready to handle a possible ValueError if the value genuinely cannot be converted.
 
 ![Text input, a str, converted with int of that text, into a real number](images/python-type-casting/1786096987403-597734869.png)
 
@@ -84,7 +92,9 @@ Converting user input text into a number for a calculation, exactly this topic's
 
 ### 5.3 A real-world production example
 
-A web form collecting a customer's order quantity always receives that value as text, even though it looks like a number on screen, and the backend code must explicitly cast it to an int before calculating the total price, exactly the same conversion this topic teaches, applied to a real online order.
+> **Real-world production example**
+>
+> A web form collecting a customer's order quantity always receives that value as text, even though it looks like a number on screen, and the backend code must explicitly cast it to an int before calculating the total price, exactly the same conversion this topic teaches, applied to a real online order.
 
 ---
 

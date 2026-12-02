@@ -16,15 +16,21 @@ Writing a genuinely clear docstring for every meaningful function is a real hall
 
 ### 1.1 A real-life example
 
-A new developer joining a team encountered a function called calculate_shipping(weight, zone) with no genuine documentation at all, and had to actually read through the entire function's code just to understand what values it expected and what it returned. If the function had included a clear docstring explaining its parameters and return value, the new developer could have simply called help(calculate_shipping) and understood it in seconds, without reading a single line of the actual implementation.
+> **Real-world example**
+>
+> A new developer joining a team encountered a function called calculate_shipping(weight, zone) with no genuine documentation at all, and had to actually read through the entire function's code just to understand what values it expected and what it returned. If the function had included a clear docstring explaining its parameters and return value, the new developer could have simply called help(calculate_shipping) and understood it in seconds, without reading a single line of the actual implementation.
 
 ### 1.2 The business problem
 
-Without documentation built directly into a function, understanding what it does, what it expects, and what it returns requires genuinely reading and interpreting its entire implementation, a real waste of time for anyone else using it.
+> **The business problem**
+>
+> Without documentation built directly into a function, understanding what it does, what it expects, and what it returns requires genuinely reading and interpreting its entire implementation, a real waste of time for anyone else using it.
 
 ### 1.3 Why this concept is needed
 
-A docstring gives a function genuine, built-in documentation that tools like help() can read directly, exactly what would have saved the new developer real time in this topic's real-life example.
+> **Why this concept matters**
+>
+> A docstring gives a function genuine, built-in documentation that tools like help() can read directly, exactly what would have saved the new developer real time in this topic's real-life example.
 
 ---
 
@@ -58,7 +64,9 @@ Unlike Module 1's plain comments, which Python tools completely ignore, a docstr
 
 ### 3.1 Step-by-step workflow
 
-Write your function's def line and open its indented block.As the genuinely first line, write a triple-quoted string briefly describing what it does.Mention each parameter's purpose and what the function genuinely returns.Anyone can now call help(your_function) to read this documentation directly.
+> **Step-by-step workflow, writing a good docstring**
+>
+> Write your function's def line and open its indented block.As the genuinely first line, write a triple-quoted string briefly describing what it does.Mention each parameter's purpose and what the function genuinely returns.Anyone can now call help(your_function) to read this documentation directly.
 
 ![A regular comment ignored entirely by Python tools, versus a docstring readable by help, IDEs, and documentation tools](images/python-docstrings/1786099215376-693386515.png)
 
@@ -84,7 +92,9 @@ The shipping calculation function from this topic's real-life example, given a g
 
 ### 5.3 A real-world production example
 
-Popular Python libraries like requests and pandas rely almost entirely on well-written docstrings for their documentation, with tools automatically generating readable online documentation websites directly from those very docstrings written inside the actual source code.
+> **Real-world production example**
+>
+> Popular Python libraries like requests and pandas rely almost entirely on well-written docstrings for their documentation, with tools automatically generating readable online documentation websites directly from those very docstrings written inside the actual source code.
 
 ---
 

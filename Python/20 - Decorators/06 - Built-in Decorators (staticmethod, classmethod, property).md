@@ -16,15 +16,21 @@ This final topic in Module 20 revisits @staticmethod, @classmethod, and @propert
 
 ### 1.1 A real-life example
 
-A Coimbatore courier company genuinely has three distinctly different real roles at its office, a clerk who works with one specific parcel, a supervisor who works with company-wide policy regardless of any one parcel, and a genuinely fixed reference chart on the wall useful to anyone at all. @classmethod, seen already in Module 14, genuinely plays the supervisor's role, cls instead of self, working with the class itself, @staticmethod genuinely plays the reference chart's role, needing neither self nor cls at all.
+> **Real-world example**
+>
+> A Coimbatore courier company genuinely has three distinctly different real roles at its office, a clerk who works with one specific parcel, a supervisor who works with company-wide policy regardless of any one parcel, and a genuinely fixed reference chart on the wall useful to anyone at all. @classmethod, seen already in Module 14, genuinely plays the supervisor's role, cls instead of self, working with the class itself, @staticmethod genuinely plays the reference chart's role, needing neither self nor cls at all.
 
 ### 1.2 The business problem
 
-Module 14 and Module 16 genuinely used @classmethod, @staticmethod, and @property already, without this module's explanation of exactly how a decorator, closures, and wrapping actually work underneath.
+> **The business problem**
+>
+> Module 14 and Module 16 genuinely used @classmethod, @staticmethod, and @property already, without this module's explanation of exactly how a decorator, closures, and wrapping actually work underneath.
 
 ### 1.3 Why this concept is needed
 
-Understanding @staticmethod, @classmethod, and @property as genuinely real, working decorators, exactly this module's own pattern, closes the loop between Module 14 and 16's earlier, practical use and this module's deeper, real mechanics.
+> **Why this concept matters**
+>
+> Understanding @staticmethod, @classmethod, and @property as genuinely real, working decorators, exactly this module's own pattern, closes the loop between Module 14 and 16's earlier, practical use and this module's deeper, real mechanics.
 
 ---
 
@@ -58,7 +64,9 @@ Understanding @staticmethod, @classmethod, and @property as genuinely real, work
 
 ### 3.1 Step-by-step workflow
 
-Define a class, exactly Module 14's BankAccount, with a normal __init__.Add @classmethod above a from_string(cls, data) method, an alternate way to genuinely build an instance.cls inside it genuinely refers to the class itself, letting cls(...) build a real instance correctly.Call BankAccount.from_string(...) directly on the class, exactly like Module 14's original usage.
+> **Step-by-step workflow, building an alternate constructor with classmethod**
+>
+> Define a class, exactly Module 14's BankAccount, with a normal __init__.Add @classmethod above a from_string(cls, data) method, an alternate way to genuinely build an instance.cls inside it genuinely refers to the class itself, letting cls(...) build a real instance correctly.Call BankAccount.from_string(...) directly on the class, exactly like Module 14's original usage.
 
 ![at classmethod above from string, cls genuinely replaces self as the first parameter, builds a new instance from genuinely different input](images/python-built-in-decorators-staticmethod-classmethod-property/1786106298413-907994724.png)
 
@@ -84,7 +92,9 @@ A small class with all three decorators side by side, @staticmethod, @classmetho
 
 ### 5.3 A real-world production example
 
-The Coimbatore courier company's Parcel class genuinely uses @classmethod for from_json(cls, data), building a Parcel from Module 18's JSON records, @staticmethod for a genuine weight-to-cost lookup needing no instance at all, and @property for a genuinely validated weight_kg attribute, exactly this topic's three roles working together.
+> **Real-world production example**
+>
+> The Coimbatore courier company's Parcel class genuinely uses @classmethod for from_json(cls, data), building a Parcel from Module 18's JSON records, @staticmethod for a genuine weight-to-cost lookup needing no instance at all, and @property for a genuinely validated weight_kg attribute, exactly this topic's three roles working together.
 
 ---
 

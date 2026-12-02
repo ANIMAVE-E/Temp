@@ -16,15 +16,21 @@ This is one of the most distinctly "Pythonic" features in the entire language, o
 
 ### 1.1 A real-life example
 
-A developer needed to convert a list of prices in rupees into a genuinely new list with a 10 percent discount applied to each one. Writing the full loop, creating an empty list, looping over the original, calculating the discount, and appending the result, took four separate lines. Rewriting it as discounted = [price * 0.9 for price in prices] expressed the exact same logic in one single, genuinely readable line.
+> **Real-world example**
+>
+> A developer needed to convert a list of prices in rupees into a genuinely new list with a 10 percent discount applied to each one. Writing the full loop, creating an empty list, looping over the original, calculating the discount, and appending the result, took four separate lines. Rewriting it as discounted = [price * 0.9 for price in prices] expressed the exact same logic in one single, genuinely readable line.
 
 ### 1.2 The business problem
 
-The genuinely common pattern of building a new list by transforming or filtering every item in an existing one takes four separate lines with a plain loop, adding real, repetitive ceremony for such a common task.
+> **The business problem**
+>
+> The genuinely common pattern of building a new list by transforming or filtering every item in an existing one takes four separate lines with a plain loop, adding real, repetitive ceremony for such a common task.
 
 ### 1.3 Why this concept is needed
 
-List comprehension lets you build a new list from an existing one in a single, readable line, exactly the discount calculation in this topic's real-life example, replacing the longer loop-and-append pattern.
+> **Why this concept matters**
+>
+> List comprehension lets you build a new list from an existing one in a single, readable line, exactly the discount calculation in this topic's real-life example, replacing the longer loop-and-append pattern.
 
 ---
 
@@ -57,7 +63,9 @@ A comprehension works best for a genuinely simple transformation or filter, an o
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely simple loop-and-append pattern in your code.Write [expression for item in collection], applying your transformation to each item.Add if condition at the end if you also genuinely need to filter items.The comprehension produces the exact same new list the longer loop would have.
+> **Step-by-step workflow, writing a list comprehension**
+>
+> Identify a genuinely simple loop-and-append pattern in your code.Write [expression for item in collection], applying your transformation to each item.Add if condition at the end if you also genuinely need to filter items.The comprehension produces the exact same new list the longer loop would have.
 
 ![A for loop with append taking four lines, a list comprehension producing the same result in one line](images/python-list-comprehension/1786100755794-298097084.png)
 
@@ -83,7 +91,9 @@ The discount calculation from this topic's real-life example, worked out fully.
 
 ### 5.3 A real-world production example
 
-A data cleaning script processing a large list of user-submitted email addresses uses a list comprehension with a filtering condition to build a genuinely new list containing only the properly formatted, valid ones, cleanly combining transformation and filtering in one readable line.
+> **Real-world production example**
+>
+> A data cleaning script processing a large list of user-submitted email addresses uses a list comprehension with a filtering condition to build a genuinely new list containing only the properly formatted, valid ones, cleanly combining transformation and filtering in one readable line.
 
 ---
 

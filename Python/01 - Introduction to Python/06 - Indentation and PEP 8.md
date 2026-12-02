@@ -16,15 +16,21 @@ This topic explains how indentation works in Python, and introduces PEP 8, Pytho
 
 ### 1.1 A real-life example
 
-A beginner coming from a language like Java copied some Python code from an online tutorial into their own file, but their editor mixed tabs and spaces without them noticing. Python raised a confusing IndentationError, even though the code looked correctly aligned on screen. Once they configured their editor to always use spaces, exactly PEP 8's recommendation, the error disappeared completely.
+> **Real-world example**
+>
+> A beginner coming from a language like Java copied some Python code from an online tutorial into their own file, but their editor mixed tabs and spaces without them noticing. Python raised a confusing IndentationError, even though the code looked correctly aligned on screen. Once they configured their editor to always use spaces, exactly PEP 8's recommendation, the error disappeared completely.
 
 ### 1.2 The business problem
 
-Since indentation is part of Python's actual syntax, inconsistent or mixed indentation does not just look messy, it can genuinely break your program with a real error.
+> **The business problem**
+>
+> Since indentation is part of Python's actual syntax, inconsistent or mixed indentation does not just look messy, it can genuinely break your program with a real error.
 
 ### 1.3 Why this concept is needed
 
-Indentation in Python defines which lines of code belong to the same block, making consistent indentation, exactly PEP 8's guidance, essential for your code to even run correctly, not just look nice.
+> **Why this concept matters**
+>
+> Indentation in Python defines which lines of code belong to the same block, making consistent indentation, exactly PEP 8's guidance, essential for your code to even run correctly, not just look nice.
 
 ---
 
@@ -57,7 +63,9 @@ While 4 spaces is the recommended standard, what genuinely matters most is stayi
 
 ### 3.1 Step-by-step workflow
 
-Write a line that ends with a colon, like an if statement.Press Enter and indent the next line by 4 spaces.Every line at that same indentation level belongs to that same block.Reduce the indentation back to end the block and return to the outer level.
+> **Step-by-step workflow, using indentation correctly**
+>
+> Write a line that ends with a colon, like an if statement.Press Enter and indent the next line by 4 spaces.Every line at that same indentation level belongs to that same block.Reduce the indentation back to end the block and return to the outer level.
 
 ![PEP 8, Python official style guide, recommending 4 spaces per indent level](images/python-indentation-and-pep-8/1786096451797-524963423.png)
 
@@ -83,7 +91,9 @@ Nested indentation, a block inside another block, each level indented further.
 
 ### 5.3 A real-world production example
 
-Nearly every professional Python team enforces PEP 8 automatically using a tool called a linter, which checks code before it is even committed, catching indentation and style issues before they ever reach a real codebase.
+> **Real-world production example**
+>
+> Nearly every professional Python team enforces PEP 8 automatically using a tool called a linter, which checks code before it is even committed, catching indentation and style issues before they ever reach a real codebase.
 
 ---
 

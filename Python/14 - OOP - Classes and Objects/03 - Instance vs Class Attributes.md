@@ -16,15 +16,21 @@ Understanding this distinction clearly prevents a genuinely common, subtle bug, 
 
 ### 1.1 A real-life example
 
-A developer building a Car class needed every single car to genuinely have its own separate brand and model, exactly this module's instance attributes, but also wanted to track a genuinely single, shared count of how many Car objects had ever been created in total, information that should not genuinely belong to any one specific car. A class attribute, total_cars_created = 0, defined directly on Car itself, tracked this shared count correctly across every single car object automatically.
+> **Real-world example**
+>
+> A developer building a Car class needed every single car to genuinely have its own separate brand and model, exactly this module's instance attributes, but also wanted to track a genuinely single, shared count of how many Car objects had ever been created in total, information that should not genuinely belong to any one specific car. A class attribute, total_cars_created = 0, defined directly on Car itself, tracked this shared count correctly across every single car object automatically.
 
 ### 1.2 The business problem
 
-Some data genuinely belongs to one specific object, like a car's own brand, while other data is genuinely shared across every object of that type, and treating one as the other produces subtly wrong, confusing behavior.
+> **The business problem**
+>
+> Some data genuinely belongs to one specific object, like a car's own brand, while other data is genuinely shared across every object of that type, and treating one as the other produces subtly wrong, confusing behavior.
 
 ### 1.3 Why this concept is needed
 
-Distinguishing instance attributes from class attributes lets you correctly represent data that genuinely belongs to one object versus data genuinely shared across every object, exactly the total car count in this topic's real-life example.
+> **Why this concept matters**
+>
+> Distinguishing instance attributes from class attributes lets you correctly represent data that genuinely belongs to one object versus data genuinely shared across every object, exactly the total car count in this topic's real-life example.
 
 ---
 
@@ -57,7 +63,9 @@ Assigning through a specific object, car1.total_cars_created = 5, genuinely crea
 
 ### 3.1 Step-by-step workflow
 
-Ask whether this data genuinely belongs to one specific object or is genuinely shared by all.Use self.attribute = value inside __init__ for genuinely per-object data.Define attribute = value directly in the class body for genuinely shared data.Access a class attribute through either the class or any object, both reach the same value.
+> **Step-by-step workflow, choosing between instance and class attributes**
+>
+> Ask whether this data genuinely belongs to one specific object or is genuinely shared by all.Use self.attribute = value inside __init__ for genuinely per-object data.Define attribute = value directly in the class body for genuinely shared data.Access a class attribute through either the class or any object, both reach the same value.
 
 ![Each car having its own brand as an instance attribute, every car sharing wheel count as a class attribute](images/python-instance-vs-class-attributes/1786103256713-932475171.png)
 
@@ -83,7 +91,9 @@ The total car count example from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A Product class defines a class attribute like tax_rate = 0.05, genuinely shared and consistent across every single product, while each individual product genuinely has its own instance attributes for name and price, exactly this topic's core distinction applied to a real, everyday e-commerce system.
+> **Real-world production example**
+>
+> A Product class defines a class attribute like tax_rate = 0.05, genuinely shared and consistent across every single product, while each individual product genuinely has its own instance attributes for name and price, exactly this topic's core distinction applied to a real, everyday e-commerce system.
 
 ---
 

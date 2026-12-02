@@ -16,15 +16,21 @@ print() is genuinely the most-used function in this entire course so far, and kn
 
 ### 1.1 A real-life example
 
-A developer building a small report generator wanted values separated by commas instead of the default single space, and wanted each line to end without an extra blank line for a more compact layout. Using print()'s sep and end parameters directly, instead of manually building a formatted string first, gave complete control over the output's exact appearance with almost no extra code.
+> **Real-world example**
+>
+> A developer building a small report generator wanted values separated by commas instead of the default single space, and wanted each line to end without an extra blank line for a more compact layout. Using print()'s sep and end parameters directly, instead of manually building a formatted string first, gave complete control over the output's exact appearance with almost no extra code.
 
 ### 1.2 The business problem
 
-A program needs a reliable, flexible way to show information to the person running it, and the default print() behavior does not always match exactly the layout you genuinely want.
+> **The business problem**
+>
+> A program needs a reliable, flexible way to show information to the person running it, and the default print() behavior does not always match exactly the layout you genuinely want.
 
 ### 1.3 Why this concept is needed
 
-print() is your program's primary way of communicating with the person running it, and understanding its full set of parameters gives you real, precise control over your output's appearance.
+> **Why this concept matters**
+>
+> print() is your program's primary way of communicating with the person running it, and understanding its full set of parameters gives you real, precise control over your output's appearance.
 
 ---
 
@@ -57,7 +63,9 @@ print() also accepts a file parameter, letting you redirect output somewhere els
 
 ### 3.1 Step-by-step workflow
 
-Call print() with the values you want to display.Add sep="something" if you want a different separator than the default space.Add end="something" if you do not want the default newline after this call.Combine both parameters freely for exactly the layout you need.
+> **Step-by-step workflow, customizing print output**
+>
+> Call print() with the values you want to display.Add sep="something" if you want a different separator than the default space.Add end="something" if you do not want the default newline after this call.Combine both parameters freely for exactly the layout you need.
 
 ![sep changing what joins values together, end changing the line ending, both fully customizable](images/python-print-function/1786097731534-230420263.png)
 
@@ -83,7 +91,9 @@ Using sep and end together, exactly this topic's comma-separated report example.
 
 ### 5.3 A real-world production example
 
-Command-line tools used by developers every day, like a package manager showing installation progress, use print()'s end parameter specifically to update a single line repeatedly, like a progress percentage, instead of printing a brand new line for every tiny update.
+> **Real-world production example**
+>
+> Command-line tools used by developers every day, like a package manager showing installation progress, use print()'s end parameter specifically to update a single line repeatedly, like a progress percentage, instead of printing a brand new line for every tiny update.
 
 ---
 

@@ -16,15 +16,21 @@ This topic covers with open(...) as file:, the genuine, standard, professional w
 
 ### 1.1 A real-life example
 
-A Chennai auto-rickshaw meter genuinely resets itself the instant a trip ends, whether the trip went smoothly or the passenger got out early due to an unexpected problem, the meter never stays stuck running. with open("ledger.txt") as file: genuinely provides the exact same guarantee, the file is genuinely closed automatically the instant the with block ends, whether it finished normally or a genuine error interrupted it partway through.
+> **Real-world example**
+>
+> A Chennai auto-rickshaw meter genuinely resets itself the instant a trip ends, whether the trip went smoothly or the passenger got out early due to an unexpected problem, the meter never stays stuck running. with open("ledger.txt") as file: genuinely provides the exact same guarantee, the file is genuinely closed automatically the instant the with block ends, whether it finished normally or a genuine error interrupted it partway through.
 
 ### 1.2 The business problem
 
-file.close(), called manually at the end of a script, exactly the past three topics, is genuinely skipped entirely if an error occurs anywhere between open() and that closing line.
+> **The business problem**
+>
+> file.close(), called manually at the end of a script, exactly the past three topics, is genuinely skipped entirely if an error occurs anywhere between open() and that closing line.
 
 ### 1.3 Why this concept is needed
 
-with open(...) as file: genuinely guarantees close() runs no matter what, exactly the auto-rickshaw meter resetting regardless of how the trip actually ended, removing an entire genuine category of file-handling mistakes.
+> **Why this concept matters**
+>
+> with open(...) as file: genuinely guarantees close() runs no matter what, exactly the auto-rickshaw meter resetting regardless of how the trip actually ended, removing an entire genuine category of file-handling mistakes.
 
 ---
 
@@ -57,7 +63,9 @@ with open("a.txt") as fa, open("b.txt") as fb: genuinely opens two files togethe
 
 ### 3.1 Step-by-step workflow
 
-with open("ledger.txt") as file: genuinely opens the file.The indented block runs, reading or writing exactly like before.If a genuine error occurs mid-block, Python still calls file.close() automatically.Once the block ends, normally or not, the file is genuinely, guaranteed closed.
+> **Step-by-step workflow, exactly what with genuinely does**
+>
+> with open("ledger.txt") as file: genuinely opens the file.The indented block runs, reading or writing exactly like before.If a genuine error occurs mid-block, Python still calls file.close() automatically.Once the block ends, normally or not, the file is genuinely, guaranteed closed.
 
 ![a genuine error happens mid block, with still calls close automatically, the file is genuinely never left open](images/python-the-with-statement/1786105397991-846730231.png)
 
@@ -83,7 +91,9 @@ A with block that genuinely raises an error partway through, proving the file st
 
 ### 5.3 A real-world production example
 
-The Chennai courier office's dispatch logging from the previous topic, rewritten with with open("dispatch.txt", "a") as file:, exactly this topic's core pattern, now genuinely guaranteed to never leave a dispatch entry half-written or the file stuck open after an unexpected error.
+> **Real-world production example**
+>
+> The Chennai courier office's dispatch logging from the previous topic, rewritten with with open("dispatch.txt", "a") as file:, exactly this topic's core pattern, now genuinely guaranteed to never leave a dispatch entry half-written or the file stuck open after an unexpected error.
 
 ---
 

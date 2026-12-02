@@ -16,15 +16,21 @@ This is exactly the kind of subtle, easy-to-miss bug that catches even experienc
 
 ### 1.1 A real-life example
 
-A developer wanted to keep a backup of a shopping cart before letting the user make changes, writing backup_cart = original_cart, expecting an independent snapshot. When the user later removed an item from original_cart, they were genuinely shocked to see backup_cart had also lost that same item, since both names had actually been pointing to the exact same underlying list the entire time, exactly Module 3's identity warning in action.
+> **Real-world example**
+>
+> A developer wanted to keep a backup of a shopping cart before letting the user make changes, writing backup_cart = original_cart, expecting an independent snapshot. When the user later removed an item from original_cart, they were genuinely shocked to see backup_cart had also lost that same item, since both names had actually been pointing to the exact same underlying list the entire time, exactly Module 3's identity warning in action.
 
 ### 1.2 The business problem
 
-Simply assigning one variable to another, exactly variable_two = variable_one, does not create a genuine, independent copy of a mutable list, it only creates a second name pointing to that exact same list.
+> **The business problem**
+>
+> Simply assigning one variable to another, exactly variable_two = variable_one, does not create a genuine, independent copy of a mutable list, it only creates a second name pointing to that exact same list.
 
 ### 1.3 Why this concept is needed
 
-Genuinely copying a list creates an independent second list, exactly what the backup cart in this topic's real-life example actually needed, avoiding Module 3's identity confusion between two names sharing one object.
+> **Why this concept matters**
+>
+> Genuinely copying a list creates an independent second list, exactly what the backup cart in this topic's real-life example actually needed, avoiding Module 3's identity confusion between two names sharing one object.
 
 ---
 
@@ -57,7 +63,9 @@ For a genuinely flat list with no nested lists inside it, a shallow copy is comp
 
 ### 3.1 Step-by-step workflow
 
-Recognize when you genuinely need an independent backup, not just another name for the same list.Use .copy() or [:] for a genuinely flat list with no nesting.Use copy.deepcopy() from the copy module for a nested list needing genuine independence at every level.Verify with is, from Module 3, that the two lists are genuinely separate objects if you are ever unsure.
+> **Step-by-step workflow, genuinely copying a list**
+>
+> Recognize when you genuinely need an independent backup, not just another name for the same list.Use .copy() or [:] for a genuinely flat list with no nesting.Use copy.deepcopy() from the copy module for a nested list needing genuine independence at every level.Verify with is, from Module 3, that the two lists are genuinely separate objects if you are ever unsure.
 
 ![A shallow copy creating a new outer list with shared inner ones, a deep copy genuinely independent at every level](images/python-copying-lists/1786100872014-860184801.png)
 
@@ -83,7 +91,9 @@ The backup shopping cart scenario from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-An undo feature in a real document editing application relies on genuinely copying the document's current state before each edit, using deep copying specifically since a document's structure commonly involves nested data, ensuring each saved undo step remains genuinely independent and unaffected by later edits.
+> **Real-world production example**
+>
+> An undo feature in a real document editing application relies on genuinely copying the document's current state before each edit, using deep copying specifically since a document's structure commonly involves nested data, ensuring each saved undo step remains genuinely independent and unaffected by later edits.
 
 ---
 

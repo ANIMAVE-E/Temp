@@ -16,15 +16,21 @@ This is not a replacement for every if-else, it works best specifically when you
 
 ### 1.1 A real-life example
 
-A developer kept writing a full four-line if-else block just to assign "Adult" or "Minor" to a status variable based on someone's age, code that felt genuinely longer than the simple decision deserved. Rewriting it as status = "Adult" if age >= 18 else "Minor" expressed the exact same logic in one clean, readable line, with no loss of clarity for such a simple choice.
+> **Real-world example**
+>
+> A developer kept writing a full four-line if-else block just to assign "Adult" or "Minor" to a status variable based on someone's age, code that felt genuinely longer than the simple decision deserved. Rewriting it as status = "Adult" if age >= 18 else "Minor" expressed the exact same logic in one clean, readable line, with no loss of clarity for such a simple choice.
 
 ### 1.2 The business problem
 
-A full multi-line if-else statement can feel genuinely like more code than necessary when all you are actually doing is choosing between two simple values to assign to a variable.
+> **The business problem**
+>
+> A full multi-line if-else statement can feel genuinely like more code than necessary when all you are actually doing is choosing between two simple values to assign to a variable.
 
 ### 1.3 Why this concept is needed
 
-The ternary conditional expression lets you write a simple, value-choosing if-else in one compact line, exactly the age-based status assignment in this topic's real-life example.
+> **Why this concept matters**
+>
+> The ternary conditional expression lets you write a simple, value-choosing if-else in one compact line, exactly the age-based status assignment in this topic's real-life example.
 
 ---
 
@@ -57,7 +63,9 @@ A ternary expression and the equivalent full if-else statement produce exactly t
 
 ### 3.1 Step-by-step workflow
 
-Identify a simple if-else that only assigns one of two values.Write the value for the true case first.Add if and your condition.Add else and the value for the false case, all on one line.
+> **Step-by-step workflow, writing a ternary expression**
+>
+> Identify a simple if-else that only assigns one of two values.Write the value for the true case first.Add if and your condition.Add else and the value for the false case, all on one line.
 
 ![Four lines of if-else assigning one value, versus one ternary line assigning the exact same value](images/python-ternary-conditional-expression/1786098234202-318889162.png)
 
@@ -83,7 +91,9 @@ The age-based status assignment from this topic's real-life example.
 
 ### 5.3 A real-world production example
 
-Web applications commonly use a ternary expression to choose between "Online" and "Offline" status labels, or between showing a discounted and a regular price, exactly this topic's compact value-choosing pattern, used constantly across real, everyday user interface code.
+> **Real-world production example**
+>
+> Web applications commonly use a ternary expression to choose between "Online" and "Offline" status labels, or between showing a discounted and a regular price, exactly this topic's compact value-choosing pattern, used constantly across real, everyday user interface code.
 
 ---
 

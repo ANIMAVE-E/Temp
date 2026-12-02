@@ -16,15 +16,21 @@ Booleans might look small, but they are the foundation behind every if statement
 
 ### 1.1 A real-life example
 
-An online store needed to know whether a customer's order qualified for free shipping, based on whether the total was above a certain amount. Writing order_total > 500 produces a boolean, either True or False, that the rest of the program could then use directly to decide whether to apply free shipping, no complicated logic needed.
+> **Real-world example**
+>
+> An online store needed to know whether a customer's order qualified for free shipping, based on whether the total was above a certain amount. Writing order_total > 500 produces a boolean, either True or False, that the rest of the program could then use directly to decide whether to apply free shipping, no complicated logic needed.
 
 ### 1.2 The business problem
 
-A program constantly needs to answer yes-or-no questions, is this order eligible, is this user logged in, and needs a clean, simple type to represent that answer.
+> **The business problem**
+>
+> A program constantly needs to answer yes-or-no questions, is this order eligible, is this user logged in, and needs a clean, simple type to represent that answer.
 
 ### 1.3 Why this concept is needed
 
-A boolean gives your program a clean, simple way to represent a yes-or-no answer, forming the foundation for every decision your code will ever make.
+> **Why this concept matters**
+>
+> A boolean gives your program a clean, simple way to represent a yes-or-no answer, forming the foundation for every decision your code will ever make.
 
 ---
 
@@ -58,7 +64,9 @@ Python treats many non-boolean values as True or False in a boolean context, an 
 
 ### 3.1 Step-by-step workflow
 
-Write a comparison, like order_total > 500, to ask a yes-or-no question.Python evaluates it immediately into either True or False.Store that result in a variable, or use it directly in an if statement.Use the resulting boolean to control what your program does next.
+> **Step-by-step workflow, working with booleans**
+>
+> Write a comparison, like order_total > 500, to ask a yes-or-no question.Python evaluates it immediately into either True or False.Store that result in a variable, or use it directly in an if statement.Use the resulting boolean to control what your program does next.
 
 ![5 > 3 evaluated, resulting in True](images/python-booleans/1786096782250-306523128.png)
 
@@ -84,7 +92,9 @@ Using a comparison to determine free shipping eligibility, exactly this topic's 
 
 ### 5.3 A real-world production example
 
-A login system checks whether a user's entered password matches their stored password, producing a boolean that directly determines whether they are allowed into their account, exactly the same comparison-to-boolean pattern this topic teaches, applied to something as critical as account security.
+> **Real-world production example**
+>
+> A login system checks whether a user's entered password matches their stored password, producing a boolean that directly determines whether they are allowed into their account, exactly the same comparison-to-boolean pattern this topic teaches, applied to something as critical as account security.
 
 ---
 

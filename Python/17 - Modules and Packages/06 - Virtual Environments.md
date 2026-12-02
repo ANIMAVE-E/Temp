@@ -16,15 +16,21 @@ This topic covers creating and using a virtual environment, the genuine, standar
 
 ### 1.1 A real-life example
 
-A Bengaluru apartment building genuinely gives each flat its own separate kitchen, rather than one shared kitchen where one resident's masala stock genuinely runs out because another resident used it all. A virtual environment genuinely works the same way, one project's env folder keeps its own requests version 2, a separate project's own env folder keeps requests version 3, neither one genuinely interferes with the other at all.
+> **Real-world example**
+>
+> A Bengaluru apartment building genuinely gives each flat its own separate kitchen, rather than one shared kitchen where one resident's masala stock genuinely runs out because another resident used it all. A virtual environment genuinely works the same way, one project's env folder keeps its own requests version 2, a separate project's own env folder keeps requests version 3, neither one genuinely interferes with the other at all.
 
 ### 1.2 The business problem
 
-Installing every package globally, exactly the previous topic's closing warning, genuinely means two different projects on the exact same machine cannot each have their own real, independent package versions.
+> **The business problem**
+>
+> Installing every package globally, exactly the previous topic's closing warning, genuinely means two different projects on the exact same machine cannot each have their own real, independent package versions.
 
 ### 1.3 Why this concept is needed
 
-A virtual environment genuinely gives each project its own isolated, separate kitchen, exactly the Bengaluru apartment building, letting pip install requests mean something genuinely different in each project without any real conflict.
+> **Why this concept matters**
+>
+> A virtual environment genuinely gives each project its own isolated, separate kitchen, exactly the Bengaluru apartment building, letting pip install requests mean something genuinely different in each project without any real conflict.
 
 ---
 
@@ -59,7 +65,9 @@ Typing deactivate genuinely exits the virtual environment, returning the termina
 
 ### 3.1 Step-by-step workflow
 
-Run python -m venv env inside the project folder.Activate it, source env/bin/activate on macOS or Linux.Run pip install requests, it installs genuinely only inside env.Save pip freeze > requirements.txt, from the previous topic, so teammates can recreate this exact real setup.
+> **Step-by-step workflow, starting a genuinely isolated project**
+>
+> Run python -m venv env inside the project folder.Activate it, source env/bin/activate on macOS or Linux.Run pip install requests, it installs genuinely only inside env.Save pip freeze > requirements.txt, from the previous topic, so teammates can recreate this exact real setup.
 
 ![python -m venv env, activate switches pip and python to it, pip install here stays local to this project](images/python-virtual-environments/1786105133452-128322688.png)
 
@@ -85,7 +93,9 @@ Two separate project folders, each with its own env, each installing a genuinely
 
 ### 5.3 A real-world production example
 
-A Bengaluru startup genuinely keeps a separate virtual environment for each of its microservices, one service depending on an older library version, another genuinely needing the newest, exactly the apartment building's separate kitchens, deployed to production servers with zero real conflict between them.
+> **Real-world production example**
+>
+> A Bengaluru startup genuinely keeps a separate virtual environment for each of its microservices, one service depending on an older library version, another genuinely needing the newest, exactly the apartment building's separate kitchens, deployed to production servers with zero real conflict between them.
 
 ---
 

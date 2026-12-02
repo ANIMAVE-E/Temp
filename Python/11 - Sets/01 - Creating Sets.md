@@ -16,15 +16,21 @@ Sets exist specifically for two genuinely common needs, removing duplicates from
 
 ### 1.1 A real-life example
 
-A developer collecting email addresses from several different marketing campaigns found the combined list genuinely full of duplicates, the same person having signed up through multiple campaigns. Converting the entire list into a set, unique_emails = set(all_emails), removed every single duplicate automatically and instantly, with no manual checking or looping needed at all.
+> **Real-world example**
+>
+> A developer collecting email addresses from several different marketing campaigns found the combined list genuinely full of duplicates, the same person having signed up through multiple campaigns. Converting the entire list into a set, unique_emails = set(all_emails), removed every single duplicate automatically and instantly, with no manual checking or looping needed at all.
 
 ### 1.2 The business problem
 
-Real data collected from multiple sources genuinely often contains duplicates, and manually checking for and removing them with a list requires real, repetitive, error-prone code.
+> **The business problem**
+>
+> Real data collected from multiple sources genuinely often contains duplicates, and manually checking for and removing them with a list requires real, repetitive, error-prone code.
 
 ### 1.3 Why this concept is needed
 
-A set automatically guarantees every item inside it is genuinely unique, exactly the duplicate email cleanup in this topic's real-life example, with zero manual checking required.
+> **Why this concept matters**
+>
+> A set automatically guarantees every item inside it is genuinely unique, exactly the duplicate email cleanup in this topic's real-life example, with zero manual checking required.
 
 ---
 
@@ -57,7 +63,9 @@ Unlike a list or tuple, a set genuinely has no guaranteed order, you cannot rely
 
 ### 3.1 Step-by-step workflow
 
-Identify data that genuinely needs to guarantee uniqueness, no duplicates.Create it directly with curly braces, or convert an existing list with set().Use set() explicitly for a genuinely empty set, never plain curly braces.Remember a set has no genuine order and cannot be indexed with square brackets.
+> **Step-by-step workflow, creating and using a set**
+>
+> Identify data that genuinely needs to guarantee uniqueness, no duplicates.Create it directly with curly braces, or convert an existing list with set().Use set() explicitly for a genuinely empty set, never plain curly braces.Remember a set has no genuine order and cannot be indexed with square brackets.
 
 ![A list with duplicates converted to a set, every duplicate genuinely gone](images/python-creating-sets/1786101867667-671814342.png)
 
@@ -83,7 +91,9 @@ The duplicate email cleanup example from this topic's real-life example, worked 
 
 ### 5.3 A real-world production example
 
-A website tracking unique visitor IDs for the day uses a set to automatically ensure the exact same visitor is genuinely only counted once, no matter how many times they refresh the page, exactly this topic's automatic uniqueness guarantee applied to real, live website analytics.
+> **Real-world production example**
+>
+> A website tracking unique visitor IDs for the day uses a set to automatically ensure the exact same visitor is genuinely only counted once, no matter how many times they refresh the page, exactly this topic's automatic uniqueness guarantee applied to real, live website analytics.
 
 ---
 

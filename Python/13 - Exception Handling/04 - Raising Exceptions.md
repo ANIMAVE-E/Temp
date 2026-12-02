@@ -16,15 +16,21 @@ This is exactly how you build genuinely robust functions that catch a real probl
 
 ### 1.1 A real-life example
 
-A developer's function calculating a discount accepted a genuinely negative discount percentage without any check at all, silently producing a nonsensical result, a genuinely higher final price instead of a lower one, with no error anywhere to signal something was wrong. Adding if discount_percent < 0: raise ValueError("Discount cannot be negative") caught the genuinely invalid input immediately and clearly, exactly where the actual mistake occurred, rather than letting a confusing, wrong result silently continue through the rest of the program.
+> **Real-world example**
+>
+> A developer's function calculating a discount accepted a genuinely negative discount percentage without any check at all, silently producing a nonsensical result, a genuinely higher final price instead of a lower one, with no error anywhere to signal something was wrong. Adding if discount_percent < 0: raise ValueError("Discount cannot be negative") caught the genuinely invalid input immediately and clearly, exactly where the actual mistake occurred, rather than letting a confusing, wrong result silently continue through the rest of the program.
 
 ### 1.2 The business problem
 
-A function that silently accepts genuinely invalid input and produces a nonsensical result, with no error raised anywhere, makes a real bug genuinely hard to trace back to its actual root cause.
+> **The business problem**
+>
+> A function that silently accepts genuinely invalid input and produces a nonsensical result, with no error raised anywhere, makes a real bug genuinely hard to trace back to its actual root cause.
 
 ### 1.3 Why this concept is needed
 
-raise lets your own code deliberately signal that something is genuinely wrong, exactly the negative discount check in this topic's real-life example, catching a real problem immediately rather than letting it silently propagate.
+> **Why this concept matters**
+>
+> raise lets your own code deliberately signal that something is genuinely wrong, exactly the negative discount check in this topic's real-life example, catching a real problem immediately rather than letting it silently propagate.
 
 ---
 
@@ -58,7 +64,9 @@ A bare raise inside an except block, with no new exception specified, re-raises 
 
 ### 3.1 Step-by-step workflow
 
-Identify a genuinely invalid condition your function should never silently accept.Check for it explicitly with an if statement, from Module 5.Call raise with the most accurate exception type and a genuinely clear message.Trust that whoever calls your function will genuinely see and can handle this error.
+> **Step-by-step workflow, raising an exception deliberately**
+>
+> Identify a genuinely invalid condition your function should never silently accept.Check for it explicitly with an if statement, from Module 5.Call raise with the most accurate exception type and a genuinely clear message.Trust that whoever calls your function will genuinely see and can handle this error.
 
 ![A function checking a condition, raising an error if genuinely invalid, continuing normally if genuinely valid](images/python-raising-exceptions/1786102825581-306843434.png)
 
@@ -84,7 +92,9 @@ The negative discount check from this topic's real-life example, worked out full
 
 ### 5.3 A real-world production example
 
-A banking withdrawal function raises a genuine InsufficientFundsError, covered as a custom exception in the next topic, the moment a requested withdrawal exceeds the actual account balance, stopping the transaction immediately and clearly rather than allowing a genuinely negative balance to silently occur.
+> **Real-world production example**
+>
+> A banking withdrawal function raises a genuine InsufficientFundsError, covered as a custom exception in the next topic, the moment a requested withdrawal exceeds the actual account balance, stopping the transaction immediately and clearly rather than allowing a genuinely negative balance to silently occur.
 
 ---
 

@@ -16,15 +16,21 @@ Python has three logical operators, and, or, and not, all written as plain, read
 
 ### 1.1 A real-life example
 
-A bank's loan approval system needed to check three separate conditions together, the applicant's age was at least 21, their income was above a threshold, and they had no existing loan. Writing age >= 21 and income >= 25000 and not has_existing_loan combined all three checks into a single, clear line, producing one final True or False answer for whether the loan should be approved.
+> **Real-world example**
+>
+> A bank's loan approval system needed to check three separate conditions together, the applicant's age was at least 21, their income was above a threshold, and they had no existing loan. Writing age >= 21 and income >= 25000 and not has_existing_loan combined all three checks into a single, clear line, producing one final True or False answer for whether the loan should be approved.
 
 ### 1.2 The business problem
 
-A real decision often depends on more than one condition being true at once, or sometimes on at least one of several conditions being true, and checking these separately without combining them would be genuinely awkward.
+> **The business problem**
+>
+> A real decision often depends on more than one condition being true at once, or sometimes on at least one of several conditions being true, and checking these separately without combining them would be genuinely awkward.
 
 ### 1.3 Why this concept is needed
 
-Logical operators let you combine several individual conditions into one final decision, exactly the multi-part loan eligibility check in this topic's real-life example.
+> **Why this concept matters**
+>
+> Logical operators let you combine several individual conditions into one final decision, exactly the multi-part loan eligibility check in this topic's real-life example.
 
 ---
 
@@ -58,7 +64,9 @@ Python stops evaluating an and expression the moment it finds a False, and stops
 
 ### 3.1 Step-by-step workflow
 
-Write each individual condition as its own comparison.Use and when every single condition genuinely must hold.Use or when at least one condition being true is genuinely enough.Use not to reverse a condition's meaning where needed.
+> **Step-by-step workflow, combining conditions with logical operators**
+>
+> Write each individual condition as its own comparison.Use and when every single condition genuinely must hold.Use or when at least one condition being true is genuinely enough.Use not to reverse a condition's meaning where needed.
 
 ![and requiring both conditions true for a stricter check, or requiring either condition true for a looser check](images/python-logical-operators/1786097326648-356350924.png)
 
@@ -84,7 +92,9 @@ The full loan eligibility check from this topic's real-life example, combining t
 
 ### 5.3 A real-world production example
 
-An e-commerce platform grants free shipping if a customer either spends above a certain amount or holds a premium membership, exactly an or condition, showing how the same logical operators from this topic apply just as naturally to a shopping benefit as they do to a bank loan.
+> **Real-world production example**
+>
+> An e-commerce platform grants free shipping if a customer either spends above a certain amount or holds a premium membership, exactly an or condition, showing how the same logical operators from this topic apply just as naturally to a shopping benefit as they do to a bank loan.
 
 ---
 

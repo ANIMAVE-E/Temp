@@ -16,15 +16,21 @@ Understanding these types, and how Python handles them, avoids a whole category 
 
 ### 1.1 A real-life example
 
-A developer building a billing system was confused when 0.1 + 0.2 did not print exactly 0.3, instead showing 0.30000000000000004. This is not a bug in Python, it is a genuine limitation of how computers represent decimal numbers in binary. Understanding that floats have limited precision, and using the round() function or the decimal module for money-related calculations, avoided real billing errors in their system.
+> **Real-world example**
+>
+> A developer building a billing system was confused when 0.1 + 0.2 did not print exactly 0.3, instead showing 0.30000000000000004. This is not a bug in Python, it is a genuine limitation of how computers represent decimal numbers in binary. Understanding that floats have limited precision, and using the round() function or the decimal module for money-related calculations, avoided real billing errors in their system.
 
 ### 1.2 The business problem
 
-Different kinds of numeric data, a whole item count versus a precise price with cents, genuinely need different handling, and treating them all the same way can lead to subtle, hard-to-spot errors.
+> **The business problem**
+>
+> Different kinds of numeric data, a whole item count versus a precise price with cents, genuinely need different handling, and treating them all the same way can lead to subtle, hard-to-spot errors.
 
 ### 1.3 Why this concept is needed
 
-Knowing the difference between int, float, and complex, and understanding float's limited decimal precision, exactly this topic's real-life example, helps you choose the right numeric type and avoid subtle calculation errors.
+> **Why this concept matters**
+>
+> Knowing the difference between int, float, and complex, and understanding float's limited decimal precision, exactly this topic's real-life example, helps you choose the right numeric type and avoid subtle calculation errors.
 
 ---
 
@@ -58,7 +64,9 @@ The built-in type() function tells you exactly which numeric type, or any type, 
 
 ### 3.1 Step-by-step workflow
 
-Choose int for whole-number counts, float for anything needing a decimal.Remember floats can have tiny precision errors, exactly the 0.1 + 0.2 example.Use round() when displaying a float, or the decimal module for genuinely precise money math.Use type() any time you are unsure exactly what type a value currently is.
+> **Step-by-step workflow, working safely with numbers**
+>
+> Choose int for whole-number counts, float for anything needing a decimal.Remember floats can have tiny precision errors, exactly the 0.1 + 0.2 example.Use round() when displaying a float, or the decimal module for genuinely precise money math.Use type() any time you are unsure exactly what type a value currently is.
 
 ![int for whole numbers like 5, -3, 1000, versus float for decimals like 3.14, -0.5](images/python-numbers-int-float-complex/1786096680198-917378418.png)
 
@@ -84,7 +92,9 @@ Demonstrating float precision issues, exactly this topic's real-life example, an
 
 ### 5.3 A real-world production example
 
-Banking and payment systems commonly avoid Python's regular float entirely for money calculations, instead using the decimal module, which stores numbers in a way that avoids the tiny binary precision errors that would be genuinely unacceptable when handling real customer money.
+> **Real-world production example**
+>
+> Banking and payment systems commonly avoid Python's regular float entirely for money calculations, instead using the decimal module, which stores numbers in a way that avoids the tiny binary precision errors that would be genuinely unacceptable when handling real customer money.
 
 ---
 

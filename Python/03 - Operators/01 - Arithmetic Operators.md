@@ -16,15 +16,21 @@ You have already used + a few times in earlier modules. This topic covers every 
 
 ### 1.1 A real-life example
 
-A teacher wanted to split 23 students into groups of 5 for a project, and needed to know both how many full groups of 5 she could make, and how many students would be left over needing to join an existing group. Using floor division, 23 // 5, gave her 4 full groups, and the modulus operator, 23 % 5, gave her exactly 3 leftover students, both answers computed instantly with two simple operators.
+> **Real-world example**
+>
+> A teacher wanted to split 23 students into groups of 5 for a project, and needed to know both how many full groups of 5 she could make, and how many students would be left over needing to join an existing group. Using floor division, 23 // 5, gave her 4 full groups, and the modulus operator, 23 % 5, gave her exactly 3 leftover students, both answers computed instantly with two simple operators.
 
 ### 1.2 The business problem
 
-Real calculations often need more than just basic addition and subtraction, splitting items into groups, calculating a remainder, or raising a number to a power, all genuinely common needs in real programs.
+> **The business problem**
+>
+> Real calculations often need more than just basic addition and subtraction, splitting items into groups, calculating a remainder, or raising a number to a power, all genuinely common needs in real programs.
 
 ### 1.3 Why this concept is needed
 
-Arithmetic operators let your program perform the actual math it needs, from simple addition to floor division and modulus, exactly the tools needed for this topic's group-splitting example.
+> **Why this concept matters**
+>
+> Arithmetic operators let your program perform the actual math it needs, from simple addition to floor division and modulus, exactly the tools needed for this topic's group-splitting example.
 
 ---
 
@@ -59,7 +65,9 @@ Arithmetic operators let your program perform the actual math it needs, from sim
 
 ### 3.1 Step-by-step workflow
 
-Use the basic plus, minus, and star symbols for straightforward addition, subtraction, and multiplication.Use the single slash when you genuinely need a precise decimal result.Use double slash when you only need the whole number of groups, discarding any remainder.Use percent specifically when you need that leftover remainder itself.
+> **Step-by-step workflow, choosing the right arithmetic operator**
+>
+> Use the basic plus, minus, and star symbols for straightforward addition, subtraction, and multiplication.Use the single slash when you genuinely need a precise decimal result.Use double slash when you only need the whole number of groups, discarding any remainder.Use percent specifically when you need that leftover remainder itself.
 
 ![7 divided by 2 using true division gives 3.5, while floor division gives 3](images/python-arithmetic-operators/1786097215949-557604178.png)
 
@@ -85,7 +93,9 @@ Using floor division and modulus together, exactly this topic's group-splitting 
 
 ### 5.3 A real-world production example
 
-A website showing 100 products with 10 per page uses floor division and modulus together to calculate exactly how many pages are needed and whether the last page is genuinely full or partially filled, the same two operators from this topic's classroom example, just applied to web pagination instead of student groups.
+> **Real-world production example**
+>
+> A website showing 100 products with 10 per page uses floor division and modulus together to calculate exactly how many pages are needed and whether the last page is genuinely full or partially filled, the same two operators from this topic's classroom example, just applied to web pagination instead of student groups.
 
 ---
 

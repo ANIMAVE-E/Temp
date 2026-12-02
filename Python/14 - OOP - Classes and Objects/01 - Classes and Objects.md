@@ -16,15 +16,21 @@ This is a genuine shift in how you think about organizing code, and it is exactl
 
 ### 1.1 A real-life example
 
-A developer building a car rental system needed to represent many genuinely different cars, each with its own brand, model, and current rental status, and had been juggling separate dictionaries for every single car, error-prone and genuinely hard to keep consistent. Defining a Car class once, exactly a blueprint, then creating a genuinely separate object from it for every real car, my_car = Car("Toyota", "Innova"), gave every car object the exact same reliable structure and behavior automatically.
+> **Real-world example**
+>
+> A developer building a car rental system needed to represent many genuinely different cars, each with its own brand, model, and current rental status, and had been juggling separate dictionaries for every single car, error-prone and genuinely hard to keep consistent. Defining a Car class once, exactly a blueprint, then creating a genuinely separate object from it for every real car, my_car = Car("Toyota", "Innova"), gave every car object the exact same reliable structure and behavior automatically.
 
 ### 1.2 The business problem
 
-Representing many genuinely similar, related things, each with their own data and behavior, using separate dictionaries or variables becomes genuinely inconsistent and hard to maintain as a real program grows.
+> **The business problem**
+>
+> Representing many genuinely similar, related things, each with their own data and behavior, using separate dictionaries or variables becomes genuinely inconsistent and hard to maintain as a real program grows.
 
 ### 1.3 Why this concept is needed
 
-A class lets you design your own genuine blueprint once, then create as many consistent, reliable objects from it as needed, exactly the car rental system in this topic's real-life example.
+> **Why this concept matters**
+>
+> A class lets you design your own genuine blueprint once, then create as many consistent, reliable objects from it as needed, exactly the car rental system in this topic's real-life example.
 
 ---
 
@@ -57,7 +63,9 @@ Every single object created from the same class genuinely shares the same struct
 
 ### 3.1 Step-by-step workflow
 
-Write class ClassName: followed by an indented block, exactly Module 1's indentation rules.Define the data and behavior every object should genuinely have.Create an object by calling the class like a function, ClassName().Access an object's data with dot notation, exactly object.attribute_name.
+> **Step-by-step workflow, defining and using a class**
+>
+> Write class ClassName: followed by an indented block, exactly Module 1's indentation rules.Define the data and behavior every object should genuinely have.Create an object by calling the class like a function, ClassName().Access an object's data with dot notation, exactly object.attribute_name.
 
 ![The Car class as the blueprint, producing one Car object and another genuinely separate Car object](images/python-classes-and-objects/1786103136886-908474689.png)
 
@@ -83,7 +91,9 @@ The car rental system's Car class from this topic's real-life example, worked ou
 
 ### 5.3 A real-world production example
 
-Every real web application genuinely represents its core concepts as classes, a User class for account data, a Product class for catalog items, exactly this topic's pattern, forming the real, organized foundation the rest of the application is built on.
+> **Real-world production example**
+>
+> Every real web application genuinely represents its core concepts as classes, a User class for account data, a Product class for catalog items, exactly this topic's pattern, forming the real, organized foundation the rest of the application is built on.
 
 ---
 

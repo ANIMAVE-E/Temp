@@ -16,15 +16,21 @@ This is the pattern behind grading systems, pricing tiers, and any situation whe
 
 ### 1.1 A real-life example
 
-A school's grading system needed to assign letter grades, A for 90 and above, B for 80 to 89, C for 70 to 79, and F below that, genuinely more than two outcomes that a plain if-else could not cleanly express. Writing if score >= 90, elif score >= 80, elif score >= 70, and else for everything remaining, checked each range in order and stopped at the very first one that matched, assigning exactly the correct grade every time.
+> **Real-world example**
+>
+> A school's grading system needed to assign letter grades, A for 90 and above, B for 80 to 89, C for 70 to 79, and F below that, genuinely more than two outcomes that a plain if-else could not cleanly express. Writing if score >= 90, elif score >= 80, elif score >= 70, and else for everything remaining, checked each range in order and stopped at the very first one that matched, assigning exactly the correct grade every time.
 
 ### 1.2 The business problem
 
-A decision with genuinely more than two possible outcomes cannot be cleanly expressed with a single if-else, and nesting several if-else statements inside each other quickly becomes hard to read and maintain.
+> **The business problem**
+>
+> A decision with genuinely more than two possible outcomes cannot be cleanly expressed with a single if-else, and nesting several if-else statements inside each other quickly becomes hard to read and maintain.
 
 ### 1.3 Why this concept is needed
 
-The elif ladder lets you check several conditions in order, running the block for the very first one that matches, exactly the letter grade assignment in this topic's school example.
+> **Why this concept matters**
+>
+> The elif ladder lets you check several conditions in order, running the block for the very first one that matches, exactly the letter grade assignment in this topic's school example.
 
 ---
 
@@ -59,7 +65,9 @@ Exactly like if-else, only one block in the whole elif ladder ever runs, the fir
 
 ### 3.1 Step-by-step workflow
 
-Write your first, most specific condition with if.Add each additional condition with elif, in a genuinely deliberate order.Add a final else to catch anything none of the above conditions matched.Python runs exactly the first matching block, and stops checking the rest.
+> **Step-by-step workflow, writing an elif ladder**
+>
+> Write your first, most specific condition with if.Add each additional condition with elif, in a genuinely deliberate order.Add a final else to catch anything none of the above conditions matched.Python runs exactly the first matching block, and stops checking the rest.
 
 ![The first condition false, checking the next, the second condition true, that block running and the ladder stopping](images/python-elif-ladder/1786098127715-541387461.png)
 
@@ -85,7 +93,9 @@ The full letter grade assignment from this topic's real-life example.
 
 ### 5.3 A real-world production example
 
-A shipping cost calculator uses an elif ladder to assign different rates based on package weight ranges, under 1kg, 1 to 5kg, 5 to 20kg, and above that, exactly the same ordered range-checking pattern this topic teaches, applied to a real logistics pricing system.
+> **Real-world production example**
+>
+> A shipping cost calculator uses an elif ladder to assign different rates based on package weight ranges, under 1kg, 1 to 5kg, 5 to 20kg, and above that, exactly the same ordered range-checking pattern this topic teaches, applied to a real logistics pricing system.
 
 ---
 

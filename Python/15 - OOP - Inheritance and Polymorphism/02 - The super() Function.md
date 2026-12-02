@@ -16,15 +16,21 @@ This is exactly what lets you extend a parent's behavior instead of replacing it
 
 ### 1.1 A real-life example
 
-A developer's Manager class, inheriting from Employee, needed its own __init__ to accept a genuinely new team_size parameter, but also still needed to set up name and base_salary exactly like Employee already did. Instead of copying Employee's __init__ logic into Manager, super().__init__(name, base_salary) called Employee's own, already-correct __init__ directly, then Manager's __init__ simply added the genuinely new self.team_size = team_size line afterward.
+> **Real-world example**
+>
+> A developer's Manager class, inheriting from Employee, needed its own __init__ to accept a genuinely new team_size parameter, but also still needed to set up name and base_salary exactly like Employee already did. Instead of copying Employee's __init__ logic into Manager, super().__init__(name, base_salary) called Employee's own, already-correct __init__ directly, then Manager's __init__ simply added the genuinely new self.team_size = team_size line afterward.
 
 ### 1.2 The business problem
 
-A child class overriding __init__, from Module 14, to add genuinely new setup would otherwise need to duplicate the parent's existing setup logic too, exactly the code duplication inheritance itself was meant to prevent.
+> **The business problem**
+>
+> A child class overriding __init__, from Module 14, to add genuinely new setup would otherwise need to duplicate the parent's existing setup logic too, exactly the code duplication inheritance itself was meant to prevent.
 
 ### 1.3 Why this concept is needed
 
-super() lets a child class call its genuine parent's own method, exactly Employee's __init__ in this topic's real-life example, extending it with new behavior instead of duplicating what the parent already does correctly.
+> **Why this concept matters**
+>
+> super() lets a child class call its genuine parent's own method, exactly Employee's __init__ in this topic's real-life example, extending it with new behavior instead of duplicating what the parent already does correctly.
 
 ---
 
@@ -56,7 +62,9 @@ While __init__ is genuinely the most common use, super() can call any parent met
 
 ### 3.1 Step-by-step workflow
 
-Define the child's own __init__, accepting both inherited and genuinely new parameters.Call super().__init__(...) first, passing along the parameters the parent genuinely needs.Add the child's own genuinely new setup afterward.Trust the parent's original logic ran correctly, with no duplication needed.
+> **Step-by-step workflow, using super() correctly in a child class**
+>
+> Define the child's own __init__, accepting both inherited and genuinely new parameters.Call super().__init__(...) first, passing along the parameters the parent genuinely needs.Add the child's own genuinely new setup afterward.Trust the parent's original logic ran correctly, with no duplication needed.
 
 ![Manager init calling super to run Employee init first, then adding its own genuinely new setup](images/python-the-super-function/1786103751161-414275060.png)
 
@@ -82,7 +90,9 @@ The Manager extending Employee example from this topic's real-life example, work
 
 ### 5.3 A real-world production example
 
-A PremiumUser class inheriting from a base User class uses super().__init__(username, email) to correctly set up the standard user fields, then adds its own genuinely new subscription_tier attribute afterward, exactly this topic's pattern applied to a real, everyday user account system.
+> **Real-world production example**
+>
+> A PremiumUser class inheriting from a base User class uses super().__init__(username, email) to correctly set up the standard user fields, then adds its own genuinely new subscription_tier attribute afterward, exactly this topic's pattern applied to a real, everyday user account system.
 
 ---
 

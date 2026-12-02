@@ -16,15 +16,21 @@ The name comes from an old saying, if it walks like a duck and quacks like a duc
 
 ### 1.1 A real-life example
 
-A developer wrote a function to process anything with a .make_sound() method, genuinely working correctly on a Dog object, a Duck object, and even a Robot object, three completely unrelated classes with genuinely no shared parent class at all. Since every single one genuinely had a .make_sound() method, Python happily called it on each, with no inheritance relationship required whatsoever, exactly the flexible power duck typing genuinely provides.
+> **Real-world example**
+>
+> A developer wrote a function to process anything with a .make_sound() method, genuinely working correctly on a Dog object, a Duck object, and even a Robot object, three completely unrelated classes with genuinely no shared parent class at all. Since every single one genuinely had a .make_sound() method, Python happily called it on each, with no inheritance relationship required whatsoever, exactly the flexible power duck typing genuinely provides.
 
 ### 1.2 The business problem
 
-Formal inheritance, from earlier in this module, sometimes feels like genuinely unnecessary ceremony when all you actually need is confirmation that an object has a specific method available, not a full, real "is-a" relationship.
+> **The business problem**
+>
+> Formal inheritance, from earlier in this module, sometimes feels like genuinely unnecessary ceremony when all you actually need is confirmation that an object has a specific method available, not a full, real "is-a" relationship.
 
 ### 1.3 Why this concept is needed
 
-Duck typing lets your code work with any object genuinely having the right method or behavior, exactly the make_sound() example in this topic's real-life example, without requiring a formal inheritance relationship at all.
+> **Why this concept matters**
+>
+> Duck typing lets your code work with any object genuinely having the right method or behavior, exactly the make_sound() example in this topic's real-life example, without requiring a formal inheritance relationship at all.
 
 ---
 
@@ -57,7 +63,9 @@ Use inheritance, from earlier in this module, for a genuine, formal "is-a" relat
 
 ### 3.1 Step-by-step workflow
 
-Write a function expecting genuinely any object with a specific method, like .make_sound().Call that method directly, with no type checking beforehand.Pass in objects of genuinely any class, related or not, as long as they have that method.Optionally catch AttributeError, from Module 13, if an object might genuinely lack it.
+> **Step-by-step workflow, writing duck-typed code**
+>
+> Write a function expecting genuinely any object with a specific method, like .make_sound().Call that method directly, with no type checking beforehand.Pass in objects of genuinely any class, related or not, as long as they have that method.Optionally catch AttributeError, from Module 13, if an object might genuinely lack it.
 
 ![Inheritance requiring a genuine formal is-a relationship, versus duck typing needing just the right method genuinely present](images/python-duck-typing/1786103953266-660905618.png)
 
@@ -83,7 +91,9 @@ The Dog, Duck, and Robot make_sound() example from this topic's real-life exampl
 
 ### 5.3 A real-world production example
 
-Python's own built-in for loop, from Module 6, works through duck typing, it does not genuinely check whether something is officially "iterable" through inheritance, it simply tries calling the right underlying method, letting genuinely any object supporting that behavior be looped over correctly.
+> **Real-world production example**
+>
+> Python's own built-in for loop, from Module 6, works through duck typing, it does not genuinely check whether something is officially "iterable" through inheritance, it simply tries calling the right underlying method, letting genuinely any object supporting that behavior be looped over correctly.
 
 ---
 

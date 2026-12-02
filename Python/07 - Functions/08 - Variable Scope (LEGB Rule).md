@@ -16,15 +16,21 @@ Understanding scope prevents a whole category of confusing bugs, like a variable
 
 ### 1.1 A real-life example
 
-A developer defined a variable called total inside a function, then was genuinely confused why trying to use that same variable name right after the function call, outside the function entirely, raised a NameError, as if total had never existed at all. Understanding that a variable created inside a function is genuinely local to it, invisible from outside once the function finishes, explained exactly why, and the developer correctly used return, from the previous topic, to get that value back out instead.
+> **Real-world example**
+>
+> A developer defined a variable called total inside a function, then was genuinely confused why trying to use that same variable name right after the function call, outside the function entirely, raised a NameError, as if total had never existed at all. Understanding that a variable created inside a function is genuinely local to it, invisible from outside once the function finishes, explained exactly why, and the developer correctly used return, from the previous topic, to get that value back out instead.
 
 ### 1.2 The business problem
 
-Without clear rules about where a variable is genuinely visible, a program can become confusing, with variables seeming to appear or disappear unpredictably, or being accidentally overwritten from somewhere completely unexpected.
+> **The business problem**
+>
+> Without clear rules about where a variable is genuinely visible, a program can become confusing, with variables seeming to appear or disappear unpredictably, or being accidentally overwritten from somewhere completely unexpected.
 
 ### 1.3 Why this concept is needed
 
-Understanding variable scope explains exactly why a variable defined inside a function is invisible outside it, exactly the confusion in this topic's real-life example, and how Python decides which variable a given name genuinely refers to.
+> **Why this concept matters**
+>
+> Understanding variable scope explains exactly why a variable defined inside a function is invisible outside it, exactly the confusion in this topic's real-life example, and how Python decides which variable a given name genuinely refers to.
 
 ---
 
@@ -59,7 +65,9 @@ A function can modify a genuinely global variable, rather than creating a new lo
 
 ### 3.1 Step-by-step workflow
 
-A variable created inside a function is local, genuinely visible only there.A variable created outside any function is global, visible throughout the whole file.Python checks Local, then Enclosing, then Global, then Built-in, in that exact order.Use return, from the previous topic, to send a local value back out, rather than relying on global.
+> **Step-by-step workflow, understanding where a variable is visible**
+>
+> A variable created inside a function is local, genuinely visible only there.A variable created outside any function is global, visible throughout the whole file.Python checks Local, then Enclosing, then Global, then Built-in, in that exact order.Use return, from the previous topic, to send a local value back out, rather than relying on global.
 
 ![Local scope inside the current function checked first, global scope checked next if not found locally](images/python-variable-scope-legb-rule/1786099273448-933209947.png)
 
@@ -85,7 +93,9 @@ The confusing total variable scenario from this topic's real-life example, fixed
 
 ### 5.3 A real-world production example
 
-A large, real codebase with hundreds of functions relies entirely on local scope to keep each function's internal working variables genuinely isolated, preventing a bug in one function from silently corrupting data used by a completely unrelated function elsewhere in the same program.
+> **Real-world production example**
+>
+> A large, real codebase with hundreds of functions relies entirely on local scope to keep each function's internal working variables genuinely isolated, preventing a bug in one function from silently corrupting data used by a completely unrelated function elsewhere in the same program.
 
 ---
 

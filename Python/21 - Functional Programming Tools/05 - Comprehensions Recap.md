@@ -16,15 +16,21 @@ This final topic in Module 21 recaps list, dictionary, and set comprehensions to
 
 ### 1.1 A real-life example
 
-A Coimbatore tailor genuinely reaches for a quick hand-stitch rather than setting up the full sewing machine for a genuinely small, simple repair, the exact same real skill, just a more direct, compact tool for a straightforward job. [meters_to_yards(m) for m in bolt_lengths] genuinely does the exact same job as this module's map(meters_to_yards, bolt_lengths), just in Python's own compact, native comprehension syntax, the quicker hand-stitch instead of the full real machine.
+> **Real-world example**
+>
+> A Coimbatore tailor genuinely reaches for a quick hand-stitch rather than setting up the full sewing machine for a genuinely small, simple repair, the exact same real skill, just a more direct, compact tool for a straightforward job. [meters_to_yards(m) for m in bolt_lengths] genuinely does the exact same job as this module's map(meters_to_yards, bolt_lengths), just in Python's own compact, native comprehension syntax, the quicker hand-stitch instead of the full real machine.
 
 ### 1.2 The business problem
 
-map() and filter(), covered earlier in this module, genuinely work correctly but read less naturally to most real Python developers than the language's own native comprehension syntax.
+> **The business problem**
+>
+> map() and filter(), covered earlier in this module, genuinely work correctly but read less naturally to most real Python developers than the language's own native comprehension syntax.
 
 ### 1.3 Why this concept is needed
 
-A comprehension genuinely expresses the exact same transformation and selection ideas as map() and filter(), exactly the tailor's quick hand-stitch, in Python's own preferred, compact real syntax.
+> **Why this concept matters**
+>
+> A comprehension genuinely expresses the exact same transformation and selection ideas as map() and filter(), exactly the tailor's quick hand-stitch, in Python's own preferred, compact real syntax.
 
 ---
 
@@ -59,7 +65,9 @@ A comprehension genuinely expresses the exact same transformation and selection 
 
 ### 3.1 Step-by-step workflow
 
-Need a genuine transformation only, exactly meters to yards, a list comprehension reads most clearly.Need a genuine selection only, exactly low-stock bolts, a comprehension with if reads most clearly.Reusing an already-named function, exactly Module 20's functions as values, map() or filter() can read equally well.Need one final combined real value, reduce(), from earlier in this module, remains the correct real tool.
+> **Step-by-step workflow, choosing between map, filter, and a comprehension**
+>
+> Need a genuine transformation only, exactly meters to yards, a list comprehension reads most clearly.Need a genuine selection only, exactly low-stock bolts, a comprehension with if reads most clearly.Reusing an already-named function, exactly Module 20's functions as values, map() or filter() can read equally well.Need one final combined real value, reduce(), from earlier in this module, remains the correct real tool.
 
 ![square bracket comprehension combines a real loop and an if into one line, genuinely the same idea curly brackets give a dict or set instead](images/python-comprehensions-recap/1786106623431-953971889.png)
 
@@ -85,7 +93,9 @@ The needs_reorder filtering example from earlier in this module, rewritten as a 
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's reporting script genuinely rewrites its earlier map() and filter() calls as native list comprehensions, exactly this topic's core recap, matching the more Pythonic real style most production codebases actually use.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's reporting script genuinely rewrites its earlier map() and filter() calls as native list comprehensions, exactly this topic's core recap, matching the more Pythonic real style most production codebases actually use.
 
 ---
 

@@ -16,15 +16,21 @@ These operators are what make an if statement, covered in the next module, actua
 
 ### 1.1 A real-life example
 
-An HR system needed to check whether an employee was eligible for a specific insurance plan, available only to employees between 18 and 60 years old. Writing age >= 18 and age < 60 produced two clear boolean checks that could be combined directly, giving an instant, accurate eligibility answer for any employee's age entered into the system.
+> **Real-world example**
+>
+> An HR system needed to check whether an employee was eligible for a specific insurance plan, available only to employees between 18 and 60 years old. Writing age >= 18 and age < 60 produced two clear boolean checks that could be combined directly, giving an instant, accurate eligibility answer for any employee's age entered into the system.
 
 ### 1.2 The business problem
 
-A program constantly needs to compare values against each other, is this age old enough, is this price too high, and needs a clean, reliable way to get a genuine yes or no answer.
+> **The business problem**
+>
+> A program constantly needs to compare values against each other, is this age old enough, is this price too high, and needs a clean, reliable way to get a genuine yes or no answer.
 
 ### 1.3 Why this concept is needed
 
-Comparison operators let your program compare two values and get a genuine True or False answer, exactly the eligibility check this topic's HR example relies on.
+> **Why this concept matters**
+>
+> Comparison operators let your program compare two values and get a genuine True or False answer, exactly the eligibility check this topic's HR example relies on.
 
 ---
 
@@ -58,7 +64,9 @@ Python allows a genuinely convenient shorthand, writing 18 <= age < 60 directly,
 
 ### 3.1 Step-by-step workflow
 
-Identify the two values you genuinely want to compare.Choose the correct comparison operator for the question you are asking.Python evaluates the comparison into True or False immediately.Use that boolean result directly in an if statement or store it in a variable.
+> **Step-by-step workflow, comparing values correctly**
+>
+> Identify the two values you genuinely want to compare.Choose the correct comparison operator for the question you are asking.Python evaluates the comparison into True or False immediately.Use that boolean result directly in an if statement or store it in a variable.
 
 ![Age at least 18 and age less than 60, both true, meaning working age](images/python-comparison-operators/1786097274308-893854081.png)
 
@@ -84,7 +92,9 @@ Checking age eligibility using chained comparison, exactly this topic's HR examp
 
 ### 5.3 A real-world production example
 
-An online exam system compares a student's score against a passing threshold using a simple comparison operator, score >= 40, and that single boolean result determines whether the student passes, exactly the same technique this topic teaches, deciding something genuinely important for a real student.
+> **Real-world production example**
+>
+> An online exam system compares a student's score against a passing threshold using a simple comparison operator, score >= 40, and that single boolean result determines whether the student passes, exactly the same technique this topic teaches, deciding something genuinely important for a real student.
 
 ---
 

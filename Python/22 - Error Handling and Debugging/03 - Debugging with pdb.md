@@ -16,15 +16,21 @@ This topic covers pdb, Python's own built-in interactive debugger, for genuinely
 
 ### 1.1 A real-life example
 
-A Coimbatore textile mill's maintenance engineer genuinely does not diagnose a malfunctioning machine purely by staring at it from outside, they genuinely pause it, open the real panel, and inspect each component directly, one at a time, until the actual root cause becomes clear. breakpoint(), placed directly inside a Python function, genuinely does the same thing, pausing the program right there and letting every real variable at that exact moment be inspected directly, one at a time.
+> **Real-world example**
+>
+> A Coimbatore textile mill's maintenance engineer genuinely does not diagnose a malfunctioning machine purely by staring at it from outside, they genuinely pause it, open the real panel, and inspect each component directly, one at a time, until the actual root cause becomes clear. breakpoint(), placed directly inside a Python function, genuinely does the same thing, pausing the program right there and letting every real variable at that exact moment be inspected directly, one at a time.
 
 ### 1.2 The business problem
 
-A genuinely confusing bug, where the exact cause is not yet clear, can be genuinely hard to diagnose using print() statements alone, adding and removing them repeatedly wastes real, valuable time.
+> **The business problem**
+>
+> A genuinely confusing bug, where the exact cause is not yet clear, can be genuinely hard to diagnose using print() statements alone, adding and removing them repeatedly wastes real, valuable time.
 
 ### 1.3 Why this concept is needed
 
-pdb genuinely pauses a running program at an exact real point and lets every variable there be inspected directly, exactly the maintenance engineer opening the machine's panel, rather than guessing from the outside.
+> **Why this concept matters**
+>
+> pdb genuinely pauses a running program at an exact real point and lets every variable there be inspected directly, exactly the maintenance engineer opening the machine's panel, rather than guessing from the outside.
 
 ---
 
@@ -59,7 +65,9 @@ Typing c genuinely resumes normal execution, running until either the program en
 
 ### 3.1 Step-by-step workflow
 
-Place breakpoint() directly inside the function where the real bug is genuinely suspected.Run the program normally, it genuinely pauses right there when reached.Type p some_variable to genuinely inspect its exact current value.Type n to genuinely step forward one line, or c to continue normally.
+> **Step-by-step workflow, exactly what breakpoint genuinely does**
+>
+> Place breakpoint() directly inside the function where the real bug is genuinely suspected.Run the program normally, it genuinely pauses right there when reached.Type p some_variable to genuinely inspect its exact current value.Type n to genuinely step forward one line, or c to continue normally.
 
 ![breakpoint reached mid function, n steps to the real next line, p variable name genuinely prints its current real value](images/python-debugging-with-pdb/1786106808595-19123726.png)
 
@@ -85,7 +93,9 @@ breakpoint() genuinely placed inside a Module 6 for loop, inspecting how a real 
 
 ### 5.3 A real-world production example
 
-The Coimbatore textile mill's maintenance engineer genuinely uses breakpoint() inside a suspicious real sensor-reading function, exactly this topic's real-life example, stepping through it line by line to find exactly where a reading goes genuinely wrong.
+> **Real-world production example**
+>
+> The Coimbatore textile mill's maintenance engineer genuinely uses breakpoint() inside a suspicious real sensor-reading function, exactly this topic's real-life example, stepping through it line by line to find exactly where a reading goes genuinely wrong.
 
 ---
 

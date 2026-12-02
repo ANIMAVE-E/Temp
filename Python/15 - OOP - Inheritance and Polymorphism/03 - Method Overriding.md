@@ -16,15 +16,21 @@ This is exactly how genuinely different types sharing the same conceptual behavi
 
 ### 1.1 A real-life example
 
-A developer's Employee.calculate_pay() simply returned base_salary, but Manager, inheriting from it, genuinely needed a completely different calculation, base salary plus a bonus based on team size. Overriding calculate_pay() inside Manager, writing a genuinely new version with the same method name, let manager.calculate_pay() correctly use Manager's own logic, while a plain employee.calculate_pay() still correctly used Employee's original, simpler version.
+> **Real-world example**
+>
+> A developer's Employee.calculate_pay() simply returned base_salary, but Manager, inheriting from it, genuinely needed a completely different calculation, base salary plus a bonus based on team size. Overriding calculate_pay() inside Manager, writing a genuinely new version with the same method name, let manager.calculate_pay() correctly use Manager's own logic, while a plain employee.calculate_pay() still correctly used Employee's original, simpler version.
 
 ### 1.2 The business problem
 
-A child class often genuinely needs different behavior than its parent for the exact same conceptual action, and without a way to redefine that specific method, the inherited version would incorrectly apply to every child too.
+> **The business problem**
+>
+> A child class often genuinely needs different behavior than its parent for the exact same conceptual action, and without a way to redefine that specific method, the inherited version would incorrectly apply to every child too.
 
 ### 1.3 Why this concept is needed
 
-Method overriding lets a child class provide its own genuinely correct version of an inherited method, exactly the Manager pay calculation in this topic's real-life example, replacing the parent's version specifically for that child.
+> **Why this concept matters**
+>
+> Method overriding lets a child class provide its own genuinely correct version of an inherited method, exactly the Manager pay calculation in this topic's real-life example, replacing the parent's version specifically for that child.
 
 ---
 
@@ -57,7 +63,9 @@ Python always genuinely calls the correct, most specific overridden version base
 
 ### 3.1 Step-by-step workflow
 
-Identify a method the child class genuinely needs to behave differently for.Define a method with the exact same name inside the child class.Call super().method_name() if genuinely extending the parent's version, from the previous topic.Omit super() entirely if genuinely, completely replacing the parent's behavior instead.
+> **Step-by-step workflow, overriding a method correctly**
+>
+> Identify a method the child class genuinely needs to behave differently for.Define a method with the exact same name inside the child class.Call super().method_name() if genuinely extending the parent's version, from the previous topic.Omit super() entirely if genuinely, completely replacing the parent's behavior instead.
 
 ![Overriding with super extending the parent version, overriding without super completely replacing it](images/python-method-overriding/1786103830856-261830534.png)
 
@@ -83,7 +91,9 @@ The Manager pay calculation override from this topic's real-life example, worked
 
 ### 5.3 A real-world production example
 
-A Shape base class's calculate_area() method is genuinely meaningless on its own, and every specific shape, Circle, Rectangle, Triangle, overrides it completely with its own, genuinely correct area formula, exactly this topic's pattern applied to a real, classic object-oriented design.
+> **Real-world production example**
+>
+> A Shape base class's calculate_area() method is genuinely meaningless on its own, and every specific shape, Circle, Rectangle, Triangle, overrides it completely with its own, genuinely correct area formula, exactly this topic's pattern applied to a real, classic object-oriented design.
 
 ---
 

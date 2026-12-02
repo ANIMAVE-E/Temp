@@ -16,15 +16,21 @@ This topic covers writing that file yourself, and importing it, turning the reus
 
 ### 1.1 A real-life example
 
-A Coimbatore tailoring shop genuinely keeps its standard measurement chart in one separate notebook, reused for every single customer order rather than rewritten each time. A pricing.py file, holding a shop's tax and discount calculations, genuinely works the same way, billing.py simply does import pricing and reuses that exact same logic, exactly like the previous topic's import math.
+> **Real-world example**
+>
+> A Coimbatore tailoring shop genuinely keeps its standard measurement chart in one separate notebook, reused for every single customer order rather than rewritten each time. A pricing.py file, holding a shop's tax and discount calculations, genuinely works the same way, billing.py simply does import pricing and reuses that exact same logic, exactly like the previous topic's import math.
 
 ### 1.2 The business problem
 
-Pricing logic copied directly into every single billing script, exactly the repeated calculations scattered across this module's previous topic, genuinely means a tax rate change requires editing many separate files instead of one.
+> **The business problem**
+>
+> Pricing logic copied directly into every single billing script, exactly the repeated calculations scattered across this module's previous topic, genuinely means a tax rate change requires editing many separate files instead of one.
 
 ### 1.3 Why this concept is needed
 
-Writing your own module lets genuinely shared logic, exactly the Coimbatore shop's measurement chart, live in one file and be reused everywhere, updated in exactly one place when it genuinely needs to change.
+> **Why this concept matters**
+>
+> Writing your own module lets genuinely shared logic, exactly the Coimbatore shop's measurement chart, live in one file and be reused everywhere, updated in exactly one place when it genuinely needs to change.
 
 ---
 
@@ -57,7 +63,9 @@ A name genuinely starting with a single underscore, like _internal_helper, signa
 
 ### 3.1 Step-by-step workflow
 
-Create pricing.py, genuinely defining functions like calculate_tax and calculate_discount.Create billing.py in the exact same folder.Write import pricing at the top of billing.py.Call pricing.calculate_tax(amount), exactly like calling any function from Module 7.
+> **Step-by-step workflow, building and using pricing.py**
+>
+> Create pricing.py, genuinely defining functions like calculate_tax and calculate_discount.Create billing.py in the exact same folder.Write import pricing at the top of billing.py.Call pricing.calculate_tax(amount), exactly like calling any function from Module 7.
 
 ![billing.py imports pricing, Python finds pricing.py in the same folder, runs it once, functions become billing dot pricing dot something](images/python-creating-your-own-module/1786104904825-528124500.png)
 
@@ -83,7 +91,9 @@ pricing.py with two genuinely separate functions, calculate_tax and calculate_di
 
 ### 5.3 A real-world production example
 
-A Coimbatore tailoring shop's billing.py genuinely imports its own pricing.py, exactly this topic's real-life example, reusing the exact same tax and discount logic across every single invoice the shop generates.
+> **Real-world production example**
+>
+> A Coimbatore tailoring shop's billing.py genuinely imports its own pricing.py, exactly this topic's real-life example, reusing the exact same tax and discount logic across every single invoice the shop generates.
 
 ---
 

@@ -16,15 +16,21 @@ This is a genuinely elegant middle ground between a plain tuple's lightweight im
 
 ### 1.1 A real-life example
 
-A developer working with plain coordinate tuples, exactly this module's earlier examples, kept writing positional access throughout a genuinely large codebase, and new team members constantly had to remember which position meant latitude and which meant longitude. Switching to a named tuple, Point = namedtuple("Point", ["latitude", "longitude"]), let everyone write point.latitude and point.longitude directly, immediately clear no matter where in the code it was read.
+> **Real-world example**
+>
+> A developer working with plain coordinate tuples, exactly this module's earlier examples, kept writing positional access throughout a genuinely large codebase, and new team members constantly had to remember which position meant latitude and which meant longitude. Switching to a named tuple, Point = namedtuple("Point", ["latitude", "longitude"]), let everyone write point.latitude and point.longitude directly, immediately clear no matter where in the code it was read.
 
 ### 1.2 The business problem
 
-A plain tuple's positional access genuinely requires remembering what each position means, and that knowledge is easy to lose or misremember once the tuple is used in many different places.
+> **The business problem**
+>
+> A plain tuple's positional access genuinely requires remembering what each position means, and that knowledge is easy to lose or misremember once the tuple is used in many different places.
 
 ### 1.3 Why this concept is needed
 
-A named tuple attaches permanent, readable field names directly to a tuple, exactly the latitude and longitude fix in this topic's real-life example, making it self-documenting everywhere it is genuinely used.
+> **Why this concept matters**
+>
+> A named tuple attaches permanent, readable field names directly to a tuple, exactly the latitude and longitude fix in this topic's real-life example, making it self-documenting everywhere it is genuinely used.
 
 ---
 
@@ -57,7 +63,9 @@ A named tuple is genuinely lighter weight than a full class, covered later in th
 
 ### 3.1 Step-by-step workflow
 
-Import namedtuple from the collections module.Define a new named tuple type with a name and a list of field names.Create instances exactly like calling a function, Point(19.0760, 72.8777).Access fields by name, point.latitude, immediately clear wherever it is read.
+> **Step-by-step workflow, creating and using a named tuple**
+>
+> Import namedtuple from the collections module.Define a new named tuple type with a name and a list of field names.Create instances exactly like calling a function, Point(19.0760, 72.8777).Access fields by name, point.latitude, immediately clear wherever it is read.
 
 ![A plain tuple accessed by unclear position, versus a named tuple accessed by an immediately clear field name](images/python-named-tuples/1786101238780-724938369.png)
 
@@ -83,7 +91,9 @@ The latitude and longitude fix from this topic's real-life example, worked out f
 
 ### 5.3 A real-world production example
 
-Python's own built-in tools, like the result of os.stat() or a database query row from many libraries, commonly return a named tuple specifically so the returned values are genuinely readable by name, like result.st_size, rather than forcing every caller to remember positional indices.
+> **Real-world production example**
+>
+> Python's own built-in tools, like the result of os.stat() or a database query row from many libraries, commonly return a named tuple specifically so the returned values are genuinely readable by name, like result.st_size, rather than forcing every caller to remember positional indices.
 
 ---
 

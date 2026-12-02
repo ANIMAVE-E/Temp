@@ -16,15 +16,21 @@ Understanding this hierarchy explains a real, subtle behavior you may have alrea
 
 ### 1.1 A real-life example
 
-A developer was genuinely confused why except Exception: at the top of their error handling caught both a ValueError and their own custom InsufficientFundsError, from the previous topic, even though they had written genuinely separate except blocks for each below it. Understanding the exception hierarchy explained it clearly, both ValueError and their custom exception genuinely inherit from Exception, so a broader except Exception: catches every single one of them.
+> **Real-world example**
+>
+> A developer was genuinely confused why except Exception: at the top of their error handling caught both a ValueError and their own custom InsufficientFundsError, from the previous topic, even though they had written genuinely separate except blocks for each below it. Understanding the exception hierarchy explained it clearly, both ValueError and their custom exception genuinely inherit from Exception, so a broader except Exception: catches every single one of them.
 
 ### 1.2 The business problem
 
-Without understanding how exception types genuinely relate to each other, a developer can be confused why a broad except block catches more than genuinely intended, or why a specific one never runs at all.
+> **The business problem**
+>
+> Without understanding how exception types genuinely relate to each other, a developer can be confused why a broad except block catches more than genuinely intended, or why a specific one never runs at all.
 
 ### 1.3 Why this concept is needed
 
-Understanding the exception hierarchy explains exactly why a broader except Exception: genuinely catches a more specific type too, exactly the confusion in this topic's real-life example, and how to structure except blocks correctly.
+> **Why this concept matters**
+>
+> Understanding the exception hierarchy explains exactly why a broader except Exception: genuinely catches a more specific type too, exactly the confusion in this topic's real-life example, and how to structure except blocks correctly.
 
 ---
 
@@ -58,7 +64,9 @@ Exactly this topic's real-life example, catching a genuinely broader type like E
 
 ### 3.1 Step-by-step workflow
 
-Understand that every exception genuinely inherits from Exception, directly or indirectly.Order except blocks from most specific to most general, exactly Module 5's elif ordering lesson.Place a broad except Exception: last, if used at all, as a genuine final catch-all.Never place a broad type before a specific one you actually want handled separately.
+> **Step-by-step workflow, structuring except blocks correctly**
+>
+> Understand that every exception genuinely inherits from Exception, directly or indirectly.Order except blocks from most specific to most general, exactly Module 5's elif ordering lesson.Place a broad except Exception: last, if used at all, as a genuine final catch-all.Never place a broad type before a specific one you actually want handled separately.
 
 ![Exception as the practical base, with ValueError and other types beneath it, a custom exception inheriting from one of these](images/python-exception-hierarchy/1786102952579-810503527.png)
 
@@ -84,7 +92,9 @@ The confusion from this topic's real-life example, resolved by correctly reorder
 
 ### 5.3 A real-world production example
 
-A web framework's top-level error handler catches a broad Exception: as a genuine final safety net, logging any completely unexpected error and returning a generic error page, while more specific except blocks earlier in the application handle known, expected failure types with genuinely tailored responses.
+> **Real-world production example**
+>
+> A web framework's top-level error handler catches a broad Exception: as a genuine final safety net, logging any completely unexpected error and returning a generic error page, while more specific except blocks earlier in the application handle known, expected failure types with genuinely tailored responses.
 
 ---
 
