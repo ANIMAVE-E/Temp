@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-operators
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-operators-453796f604a00e60d99c.mp4)
+
+[![Video lesson](images/programming-operators/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-operators-453796f604a00e60d99c.mp4)
+
 ## Introduction
 
 An **operator** is a symbol such as `+`, `>` or `&&` that takes one or more values and produces a new value. The values it works on are called **operands**.
@@ -1563,8 +1567,8 @@ Every program uses operators, so the real question is which one. Look for these 
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy |
-| 2 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium |
-| 3 | [Single Number](https://leetcode.com/problems/single-number/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dsa%20Foundation/add-binary.md) |
+| 2 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/divide-two-integers.md) |
+| 3 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/single-number.md) |

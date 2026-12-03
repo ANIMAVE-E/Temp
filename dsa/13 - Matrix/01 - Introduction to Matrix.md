@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/matrix-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/matrix-introduction-c018a7a4ccff61e8d795.mp4)
+
+[![Video lesson](images/matrix-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/matrix-introduction-c018a7a4ccff61e8d795.mp4)
+
 ## Introduction
 
 A **matrix** is a table of values arranged in **rows** and **columns**. In code it is a **2D array**, which means an array whose elements are themselves arrays.
@@ -1257,10 +1261,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium |
-| 2 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium |
-| 3 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium |
-| 4 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium |
-| 5 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/spiral-matrix.md) |
+| 2 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Matrix/rotate-image.md) |
+| 3 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Matrix/set-matrix-zeroes.md) |
+| 4 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Matrix/valid-sudoku.md) |
+| 5 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Matrix/game-of-life.md) |

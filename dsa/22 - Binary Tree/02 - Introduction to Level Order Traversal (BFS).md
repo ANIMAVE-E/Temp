@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-tree-level-order
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-tree-level-order-5c278ed4cd8b8a393b54.mp4)
+
+[![Video lesson](images/binary-tree-level-order/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-tree-level-order-5c278ed4cd8b8a393b54.mp4)
+
 ## Introduction
 
 **Level order traversal** visits every node of a binary tree one level at a time. It starts at the root. Then it visits every node one step below the root, then every node two steps below. Inside each level it goes from left to right.
@@ -696,10 +700,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium |
-| 2 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium |
-| 3 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium |
-| 4 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium |
-| 5 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-level-order-traversal.md) |
+| 2 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-right-side-view.md) |
+| 3 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/binary-tree-zigzag-level-order-traversal.md) |
+| 4 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/populating-next-right-pointers-in-each-node-ii.md) |
+| 5 | [Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/maximum-width-of-binary-tree.md) |

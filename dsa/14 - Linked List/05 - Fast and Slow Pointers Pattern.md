@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-fast-slow-pointers
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-fast-slow-pointers-5a224cc8907095364a0d.mp4)
+
+[![Video lesson](images/linked-list-fast-slow-pointers/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-fast-slow-pointers-5a224cc8907095364a0d.mp4)
+
 ## Introduction
 
 **Fast and slow pointers** is a linked list technique. You walk two pointers through the same list at different speeds. The **slow pointer** moves one node per step and the **fast pointer** moves two nodes per step.
@@ -717,9 +721,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy |
-| 2 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium |
-| 3 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy |
-| 4 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/middle-of-the-linked-list.md) |
+| 2 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/linked-list-cycle-ii.md) |
+| 3 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/intersection-of-two-linked-lists.md) |
+| 4 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/happy-number.md) |

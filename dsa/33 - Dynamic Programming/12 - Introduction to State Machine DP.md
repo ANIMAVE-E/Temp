@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-state-machine
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-state-machine-64bf5a92cad6a3a8599c.mp4)
+
+[![Video lesson](images/dp-state-machine/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-state-machine-64bf5a92cad6a3a8599c.mp4)
+
 ## Introduction
 
 **State machine DP** is dynamic programming where you keep one best answer for every **state** at every step. A state is a short label for your situation at that moment, such as holding a stock or not holding one.
@@ -697,7 +701,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
-| 2 | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/best-time-to-buy-and-sell-stock-with-cooldown.md) |
+| 2 | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/best-time-to-buy-and-sell-stock-iii.md) |

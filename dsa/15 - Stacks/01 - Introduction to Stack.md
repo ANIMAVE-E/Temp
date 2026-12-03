@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/stack-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/stack-introduction-87b358ce59b278b3bfbd.mp4)
+
+[![Video lesson](images/stack-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/stack-introduction-87b358ce59b278b3bfbd.mp4)
+
 ## Introduction
 
 A **stack** is a linear data structure where you add and remove items at one end only. That end is called the **top**.

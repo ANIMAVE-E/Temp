@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/queues-basic-usage
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/queues-basic-usage-e91b721fbb4f86fa7ccd.mp4)
+
+[![Video lesson](images/queues-basic-usage/video-poster.webp)](https://media.algorithmxlr8.io/dsa/queues-basic-usage-e91b721fbb4f86fa7ccd.mp4)
+
 ## Introduction
 
 A **queue** is a list where items join at the back and leave from the front. The item that goes in first is the item that comes out first. This rule is called **FIFO**, short for first in first out.
@@ -1062,8 +1066,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy |
-| 2 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy |
-| 3 | [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/number-of-recent-calls.md) |
+| 2 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/time-needed-to-buy-tickets.md) |
+| 3 | [Reveal Cards In Increasing Order](https://leetcode.com/problems/reveal-cards-in-increasing-order/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/reveal-cards-in-increasing-order.md) |

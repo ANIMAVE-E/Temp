@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-conditionals
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-conditionals-8f0d676978788594022c.mp4)
+
+[![Video lesson](images/programming-conditionals/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-conditionals-8f0d676978788594022c.mp4)
+
 ## Introduction
 
 **Conditionals** are statements that let a program make a choice. They run some code when a condition is true and other code (or nothing) when it is false.
@@ -1632,8 +1636,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy |
-| 2 | [Determine Color of a Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/) | Easy |
-| 3 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/fizz-buzz.md) |
+| 2 | [Determine Color of a Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/determine-color-of-a-chessboard-square.md) |
+| 3 | [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/maximum-69-number.md) |

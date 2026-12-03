@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-interval-dp
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-interval-dp-aa3af3b1915d5346dad4.mp4)
+
+[![Video lesson](images/dynamic-programming-interval-dp/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-interval-dp-aa3af3b1915d5346dad4.mp4)
+
 ## Introduction
 
 **Interval DP** is a kind of dynamic programming where every answer belongs to a range of the input. A range runs from index `i` to index `j`. You solve the small ranges first and build bigger ranges from them until the whole array is covered.
@@ -492,8 +496,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard |
-| 2 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | Hard |
-| 3 | [Strange Printer](https://leetcode.com/problems/strange-printer/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/burst-balloons.md) |
+| 2 | [Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/minimum-cost-to-cut-a-stick.md) |
+| 3 | [Strange Printer](https://leetcode.com/problems/strange-printer/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/strange-printer.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-pigeonhole-principle
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-pigeonhole-principle-2a46c0c7b02c8ea5041d.mp4)
+
+[![Video lesson](images/maths-geometry-pigeonhole-principle/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-pigeonhole-principle-2a46c0c7b02c8ea5041d.mp4)
+
 ## Introduction
 
 The **pigeonhole principle** says that if you put more items into fewer boxes, at least one box must get two or more items.
@@ -505,8 +509,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy |
-| 2 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium |
-| 3 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/contains-duplicate.md) |
+| 2 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/find-the-duplicate-number.md) |
+| 3 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/first-missing-positive.md) |

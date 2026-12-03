@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-longest-increasing-subsequence-lis
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-longest-increasing-subsequence-lis-40b5dabf8a35ff5147d9.mp4)
+
+[![Video lesson](images/dynamic-programming-longest-increasing-subsequence-lis/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-longest-increasing-subsequence-lis-40b5dabf8a35ff5147d9.mp4)
+
 ## Introduction
 
 The **Longest Increasing Subsequence** (LIS) of an array is the longest list of its values you can pick from left to right where every value is bigger than the one before.
@@ -765,8 +769,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium |
-| 2 | [Russian Doll Envelopes](https://leetcode.com/problems/russian-doll-envelopes/) | Hard |
-| 3 | [Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/longest-increasing-subsequence.md) |
+| 2 | [Russian Doll Envelopes](https://leetcode.com/problems/russian-doll-envelopes/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/russian-doll-envelopes.md) |
+| 3 | [Number of Longest Increasing Subsequence](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/number-of-longest-increasing-subsequence.md) |

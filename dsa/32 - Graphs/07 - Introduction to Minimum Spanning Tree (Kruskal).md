@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-minimum-spanning-tree-kruskal
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-minimum-spanning-tree-kruskal-fdbfcab0917e644acdd6.mp4)
+
+[![Video lesson](images/graphs-minimum-spanning-tree-kruskal/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-minimum-spanning-tree-kruskal-fdbfcab0917e644acdd6.mp4)
+
 ## Introduction
 
 A **minimum spanning tree** (MST) is the cheapest set of edges that connects every node of a weighted graph without forming a loop. **Kruskal's algorithm** builds it by taking the cheapest edges first.
@@ -624,8 +628,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium |
-| 2 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | Medium |
-| 3 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/min-cost-to-connect-all-points.md) |
+| 2 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/connecting-cities-with-minimum-cost.md) |
+| 3 | [Optimize Water Distribution in a Village](https://leetcode.com/problems/optimize-water-distribution-in-a-village/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/optimize-water-distribution-in-a-village.md) |

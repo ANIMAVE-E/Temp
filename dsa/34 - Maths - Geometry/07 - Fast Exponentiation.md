@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-fast-exponentiation
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-fast-exponentiation-09e93169ba8d659fd4e1.mp4)
+
+[![Video lesson](images/maths-geometry-fast-exponentiation/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-fast-exponentiation-09e93169ba8d659fd4e1.mp4)
+
 ## Introduction
 
 **Fast exponentiation** computes a number raised to a big power using very few multiplications. It is also called **binary exponentiation** or **exponentiation by squaring**. In this doc a^b means a multiplied by itself b times, so 3^4 = 3 × 3 × 3 × 3 = 81.
@@ -510,8 +514,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium |
-| 2 | [Super Pow](https://leetcode.com/problems/super-pow/) | Medium |
-| 3 | [Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/powx-n.md) |
+| 2 | [Super Pow](https://leetcode.com/problems/super-pow/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/super-pow.md) |
+| 3 | [Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/count-good-numbers.md) |

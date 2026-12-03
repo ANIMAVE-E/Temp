@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-closest-pair-of-points
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-closest-pair-of-points-a9b708a617d04e2a7e6a.mp4)
+
+[![Video lesson](images/maths-geometry-closest-pair-of-points/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-closest-pair-of-points-a9b708a617d04e2a7e6a.mp4)
+
 ## Introduction
 
 The **closest pair of points** problem gives you many points on a flat plane. It asks which two of them are nearest to each other.
@@ -714,6 +718,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/k-closest-points-to-origin.md) |

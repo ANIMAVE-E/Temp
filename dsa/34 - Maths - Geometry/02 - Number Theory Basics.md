@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-number-theory-basics
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-number-theory-basics-75aea2b6ee861569b02f.mp4)
+
+[![Video lesson](images/maths-geometry-number-theory-basics/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-number-theory-basics-75aea2b6ee861569b02f.mp4)
+
 ## Introduction
 
 **Number theory** is the study of integers and how they relate to each other. An **integer** is a number with no fractional part, such as −2, 0, 7 and 100. Fractions and decimals are not part of it.
@@ -509,8 +513,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Easy |
-| 2 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy |
-| 3 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/divisor-game.md) |
+| 2 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/nim-game.md) |
+| 3 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/bulb-switcher.md) |

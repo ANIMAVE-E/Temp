@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-space-optimization
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-space-optimization-b6a3681b572de1c6c35f.mp4)
+
+[![Video lesson](images/dp-space-optimization/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-space-optimization-b6a3681b572de1c6c35f.mp4)
+
 ## Introduction
 
 **Space optimisation** in dynamic programming means storing only the part of the DP table that later steps still read. You get the same answer with far less memory.

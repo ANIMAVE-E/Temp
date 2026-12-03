@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-bfs
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-bfs-bd4dd3d56b8ec9d9f5d6.mp4)
+
+[![Video lesson](images/graphs-bfs/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-bfs-bd4dd3d56b8ec9d9f5d6.mp4)
+
 ## Introduction
 
 **Breadth First Search (BFS)** is a way to visit every node of a graph level by level. It visits the start node first. Then it visits every node one edge away. After that it visits every node two edges away, and it keeps going outward.
@@ -720,10 +724,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium |
-| 2 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium |
-| 3 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium |
-| 4 | [Bus Routes](https://leetcode.com/problems/bus-routes/) | Hard |
-| 5 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/rotting-oranges.md) |
+| 2 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/01-matrix.md) |
+| 3 | [Open the Lock](https://leetcode.com/problems/open-the-lock/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/open-the-lock.md) |
+| 4 | [Bus Routes](https://leetcode.com/problems/bus-routes/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/bus-routes.md) |
+| 5 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/word-ladder.md) |

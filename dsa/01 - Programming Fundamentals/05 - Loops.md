@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-loops
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-loops-8696b681623c6b8a3075.mp4)
+
+[![Video lesson](images/programming-loops/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-loops-8696b681623c6b8a3075.mp4)
+
 ## Introduction
 
 A **loop** is a piece of code that repeats a block of statements again and again. You write the work once and the computer does it as many times as you ask.
@@ -1502,9 +1506,9 @@ Look for these signals in a problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy |
-| 2 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy |
-| 3 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy |
-| 4 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/fibonacci-number.md) |
+| 2 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/number-of-steps-to-reduce-a-number-to-zero.md) |
+| 3 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/power-of-two.md) |
+| 4 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/add-digits.md) |

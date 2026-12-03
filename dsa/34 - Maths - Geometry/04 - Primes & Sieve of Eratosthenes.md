@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-primes-sieve
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-primes-sieve-203777338aeb335efb66.mp4)
+
+[![Video lesson](images/maths-geometry-primes-sieve/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-primes-sieve-203777338aeb335efb66.mp4)
+
 ## Introduction
 
 A **prime number** is a whole number greater than 1 that only 1 and the number itself can divide exactly. The first few primes are 2, 3, 5, 7, 11 and 13.
@@ -543,8 +547,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium |
-| 2 | [Prime Arrangements](https://leetcode.com/problems/prime-arrangements/) | Easy |
-| 3 | [Four Divisors](https://leetcode.com/problems/four-divisors/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/count-primes.md) |
+| 2 | [Prime Arrangements](https://leetcode.com/problems/prime-arrangements/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/prime-arrangements.md) |
+| 3 | [Four Divisors](https://leetcode.com/problems/four-divisors/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/four-divisors.md) |

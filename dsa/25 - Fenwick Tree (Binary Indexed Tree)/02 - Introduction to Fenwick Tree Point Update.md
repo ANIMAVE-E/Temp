@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/fenwick-tree-point-update
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/fenwick-tree-point-update-d4bc7f4c839ebb805f8d.mp4)
+
+[![Video lesson](images/fenwick-tree-point-update/video-poster.webp)](https://media.algorithmxlr8.io/dsa/fenwick-tree-point-update-d4bc7f4c839ebb805f8d.mp4)
+
 ## Introduction
 
 A **point update** in a Fenwick tree changes the value at one index of the array. The tree then fixes every stored sum that includes that index, and it does this in O(log n) time.
@@ -604,7 +608,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium |
-| 2 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-mutable.md) |
+| 2 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/count-of-smaller-numbers-after-self.md) |

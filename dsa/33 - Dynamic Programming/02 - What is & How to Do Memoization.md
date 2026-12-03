@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-memoization
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-memoization-690477e41e1fae68aa8f.mp4)
+
+[![Video lesson](images/dp-memoization/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-memoization-690477e41e1fae68aa8f.mp4)
+
 ## Introduction
 
 **Memoization** means saving the answer of a function call so that the same call is never worked out twice. You write the normal recursive solution and add a small table that remembers answers.

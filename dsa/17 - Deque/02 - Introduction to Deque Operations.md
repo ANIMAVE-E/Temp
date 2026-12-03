@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/deque-deque-operations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/deque-deque-operations-4fe134b128ea0464978b.mp4)
+
+[![Video lesson](images/deque-deque-operations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/deque-deque-operations-4fe134b128ea0464978b.mp4)
+
 ## Introduction
 
 A **deque** (say "deck") is a **double ended queue**. It is a list where you can add and remove items at both ends. The first item is the **front** and the last item is the **back**.
@@ -851,7 +855,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design Circular Deque](https://leetcode.com/problems/design-circular-deque/) | Medium |
-| 2 | [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design Circular Deque](https://leetcode.com/problems/design-circular-deque/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Deque/design-circular-deque.md) |
+| 2 | [Design Front Middle Back Queue](https://leetcode.com/problems/design-front-middle-back-queue/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Deque/design-front-middle-back-queue.md) |

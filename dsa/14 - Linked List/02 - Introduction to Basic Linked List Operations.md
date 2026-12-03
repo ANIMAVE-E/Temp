@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-basic-operations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-basic-operations-422c563cd3e6503aca8f.mp4)
+
+[![Video lesson](images/linked-list-basic-operations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-basic-operations-422c563cd3e6503aca8f.mp4)
+
 ## Introduction
 
 A **linked list** is a chain of **nodes**. Each node holds a value called `data` and a link called `next` that points to the node after it. The first node is called the **head**.
@@ -1069,9 +1073,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium |
-| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium |
-| 3 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium |
-| 4 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/design-linked-list.md) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/add-two-numbers.md) |
+| 3 | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/partition-list.md) |
+| 4 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/rotate-list.md) |

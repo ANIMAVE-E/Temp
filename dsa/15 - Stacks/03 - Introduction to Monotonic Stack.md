@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/monotonic-stack-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/monotonic-stack-introduction-e6300198c44038ff1ba9.mp4)
+
+[![Video lesson](images/monotonic-stack-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/monotonic-stack-introduction-e6300198c44038ff1ba9.mp4)
+
 ## Introduction
 
 A **monotonic stack** is a normal stack with one extra rule. The values inside it always stay in sorted order from bottom to top.
@@ -556,11 +560,11 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy |
-| 2 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium |
-| 3 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium |
-| 4 | [132 Pattern](https://leetcode.com/problems/132-pattern/) | Medium |
-| 5 | [Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/) | Hard |
-| 6 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/next-greater-element-i.md) |
+| 2 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/daily-temperatures.md) |
+| 3 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/online-stock-span.md) |
+| 4 | [132 Pattern](https://leetcode.com/problems/132-pattern/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/132-pattern.md) |
+| 5 | [Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/number-of-visible-people-in-a-queue.md) |
+| 6 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/largest-rectangle-in-histogram.md) |

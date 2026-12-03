@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-1d-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-1d-introduction-49b6e0f9aca991a332ba.mp4)
+
+[![Video lesson](images/dp-1d-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-1d-introduction-49b6e0f9aca991a332ba.mp4)
+
 ## Introduction
 
 **Dynamic programming** (DP) is a way to solve a big problem by solving its smaller versions once each and saving their answers. When the same smaller problem comes up again, you read the saved answer instead of solving it again.
@@ -573,13 +577,13 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy |
-| 2 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy |
-| 3 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium |
-| 4 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium |
-| 5 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium |
-| 6 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium |
-| 7 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium |
-| 8 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dsa%20Foundation/climbing-stairs.md) |
+| 2 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/min-cost-climbing-stairs.md) |
+| 3 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/house-robber.md) |
+| 4 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/house-robber-ii.md) |
+| 5 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/partition-equal-subset-sum.md) |
+| 6 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/target-sum.md) |
+| 7 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/coin-change.md) |
+| 8 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/perfect-squares.md) |

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sorting-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sorting-introduction-3f20051e84f060e34d4a.mp4)
+
+[![Video lesson](images/sorting-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sorting-introduction-3f20051e84f060e34d4a.mp4)
+
 ## Introduction
 
 **Sorting** means putting items in order. For numbers this is usually smallest to largest, called **ascending** order. Largest to smallest is **descending** order.

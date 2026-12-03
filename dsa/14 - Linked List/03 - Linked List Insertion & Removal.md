@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-insertion-removal
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-insertion-removal-d571df6c9acbc85aa355.mp4)
+
+[![Video lesson](images/linked-list-insertion-removal/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-insertion-removal-d571df6c9acbc85aa355.mp4)
+
 ## Introduction
 
 **Insertion** means adding a new node to a linked list. **Removal** means taking a node out. Both are done by changing a few **pointers**, and no data ever moves.
@@ -892,8 +896,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium |
-| 2 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium |
-| 3 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/remove-nth-node-from-end-of-list.md) |
+| 2 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/remove-duplicates-from-sorted-list-ii.md) |
+| 3 | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/swap-nodes-in-pairs.md) |

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-knapsack-pattern
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-knapsack-pattern-eb0154d292d4042d346e.mp4)
+
+[![Video lesson](images/dynamic-programming-knapsack-pattern/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-knapsack-pattern-eb0154d292d4042d346e.mp4)
+
 ## Introduction
 
 The **knapsack pattern** is a family of dynamic programming problems where you pick some items under a limit. Each item uses up part of the limit and gives some value. You want the best total without going over the limit.
@@ -672,9 +676,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium |
-| 2 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium |
-| 3 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium |
-| 4 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/partition-equal-subset-sum.md) |
+| 2 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/target-sum.md) |
+| 3 | [Coin Change](https://leetcode.com/problems/coin-change/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/coin-change.md) |
+| 4 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/ones-and-zeroes.md) |

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-introduction-13a39b8f00f948207b68.mp4)
+
+[![Video lesson](images/heaps-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-introduction-13a39b8f00f948207b68.mp4)
+
 ## Introduction
 
 A **heap** is a tree shaped data structure that always keeps the smallest value (or the largest value) at the top, so you can read it instantly.

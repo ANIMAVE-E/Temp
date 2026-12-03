@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/prefix-sum-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/prefix-sum-introduction-3fe5cd6c270b4beb5e0f.mp4)
+
+[![Video lesson](images/prefix-sum-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/prefix-sum-introduction-3fe5cd6c270b4beb5e0f.mp4)
+
 ## Introduction
 
 **Prefix sum** is a trick where you store the running total of an array once. After that you can find the sum of any part of the array with one subtraction.
@@ -1004,10 +1008,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy |
-| 2 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium |
-| 3 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium |
-| 4 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium |
-| 5 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/range-sum-query-immutable.md) |
+| 2 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/subarray-sum-equals-k.md) |
+| 3 | [Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/subarray-sums-divisible-by-k.md) |
+| 4 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/continuous-subarray-sum.md) |
+| 5 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/contiguous-array.md) |

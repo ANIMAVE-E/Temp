@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-time-based-key-value-store
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-time-based-key-value-store-d3583f3e7267b0ec53e9.mp4)
+
+[![Video lesson](images/data-structure-design-time-based-key-value-store/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-time-based-key-value-store-d3583f3e7267b0ec53e9.mp4)
+
 ## Introduction
 
 A **Time Based Key Value Store** is a map that saves every value together with the time it was written. A read asks for the value a key had at some moment in the past or the present.
@@ -871,6 +875,6 @@ If times can arrive out of order, keep a sorted map per key instead. Java has `T
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/time-based-key-value-store.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-lru-cache
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-lru-cache-e1611228b5a91acc1bd7.mp4)
+
+[![Video lesson](images/data-structure-design-lru-cache/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-lru-cache-e1611228b5a91acc1bd7.mp4)
+
 ## Introduction
 
 An **LRU cache** (Least Recently Used cache) is a store of key value pairs with a fixed **capacity**. When it is full and a new key arrives, it throws away the entry that has gone the longest without being read or written.
@@ -900,6 +904,6 @@ Look for these signals in a problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/lru-cache.md) |

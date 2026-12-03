@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recursion-backtracking-sudoku-solver
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recursion-backtracking-sudoku-solver-5523a95158866ed672ff.mp4)
+
+[![Video lesson](images/recursion-backtracking-sudoku-solver/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recursion-backtracking-sudoku-solver-5523a95158866ed672ff.mp4)
+
 ## Introduction
 
 A **Sudoku solver** fills the empty cells of a Sudoku grid. When it is done every row, every column and every box holds each digit exactly once.
@@ -653,7 +657,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard |
-| 2 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/sudoku-solver.md) |
+| 2 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Matrix/valid-sudoku.md) |

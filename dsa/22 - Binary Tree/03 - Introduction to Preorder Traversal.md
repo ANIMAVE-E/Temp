@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-tree-preorder
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-tree-preorder-45b61f51b83a6c1ac003.mp4)
+
+[![Video lesson](images/binary-tree-preorder/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-tree-preorder-45b61f51b83a6c1ac003.mp4)
+
 ## Introduction
 
 **Preorder traversal** is a way to visit every node of a binary tree in a fixed order. You visit a node first. Then you visit everything in its left subtree and after that everything in its right subtree. The short form is **Root → Left → Right**.
@@ -917,10 +921,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy |
-| 2 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy |
-| 3 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy |
-| 4 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | Easy |
-| 5 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-preorder-traversal.md) |
+| 2 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/same-tree.md) |
+| 3 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/symmetric-tree.md) |
+| 4 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/binary-tree-paths.md) |
+| 5 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/convert-sorted-array-to-binary-search-tree.md) |

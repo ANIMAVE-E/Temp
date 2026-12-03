@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/stacks-basic-usage
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/stacks-basic-usage-1804c7a7040c0e319021.mp4)
+
+[![Video lesson](images/stacks-basic-usage/video-poster.webp)](https://media.algorithmxlr8.io/dsa/stacks-basic-usage-1804c7a7040c0e319021.mp4)
+
 ## Introduction
 
 A **stack** is a list where you can add or remove items only at one end. That end is called the **top**. The last item you put in is the first item you take out, and this rule is called **LIFO** (last in, first out).
@@ -873,13 +877,13 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy |
-| 2 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy |
-| 3 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium |
-| 4 | [Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/) | Medium |
-| 5 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | Medium |
-| 6 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium |
-| 7 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium |
-| 8 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/valid-parentheses.md) |
+| 2 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/remove-all-adjacent-duplicates-in-string.md) |
+| 3 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/min-stack.md) |
+| 4 | [Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/remove-duplicate-letters.md) |
+| 5 | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/removing-stars-from-a-string.md) |
+| 6 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/evaluate-reverse-polish-notation.md) |
+| 7 | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/basic-calculator-ii.md) |
+| 8 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Stacks/longest-valid-parentheses.md) |

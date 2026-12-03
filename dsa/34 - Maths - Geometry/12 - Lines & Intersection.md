@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-lines-intersection
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-lines-intersection-4bf553d8fe1e5d679df7.mp4)
+
+[![Video lesson](images/maths-geometry-lines-intersection/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-lines-intersection-4bf553d8fe1e5d679df7.mp4)
+
 ## Introduction
 
 A **line segment** is the straight piece of a line between two **endpoints**. This topic answers two questions about a pair of segments. Do they meet? If they do, where?
@@ -678,8 +682,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Easy |
-| 2 | [Minimum Lines to Represent a Line Chart](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) | Medium |
-| 3 | [Line Reflection](https://leetcode.com/problems/line-reflection/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/rectangle-overlap.md) |
+| 2 | [Minimum Lines to Represent a Line Chart](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-lines-to-represent-a-line-chart.md) |
+| 3 | [Line Reflection](https://leetcode.com/problems/line-reflection/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/line-reflection.md) |

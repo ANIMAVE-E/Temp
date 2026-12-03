@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/fenwick-tree-range-update-variations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/fenwick-tree-range-update-variations-a67a0cb8c754e7c2e718.mp4)
+
+[![Video lesson](images/fenwick-tree-range-update-variations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/fenwick-tree-range-update-variations-a67a0cb8c754e7c2e718.mp4)
+
 ## Introduction
 
 A **Fenwick tree** is also called a **Binary Indexed Tree**. It is an array that keeps running sums, so it can change one value and return a prefix sum in O(log n). This doc teaches two ways to make it handle **range updates**, which means adding the same number to every value from index l to index r.
@@ -827,7 +831,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | Medium |
-| 2 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-2d-mutable.md) |
+| 2 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/count-of-range-sum.md) |

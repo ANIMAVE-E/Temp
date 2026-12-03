@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-reversal-patterns
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-reversal-patterns-13a0e826e36f413256ba.mp4)
+
+[![Video lesson](images/linked-list-reversal-patterns/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-reversal-patterns-13a0e826e36f413256ba.mp4)
+
 ## Introduction
 
 **Reversing a linked list** means turning every arrow around. The list 1 → 2 → 3 → 4 → 5 becomes 5 → 4 → 3 → 2 → 1, and we do it by changing the links between the nodes.
@@ -737,9 +741,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy |
-| 2 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium |
-| 3 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard |
-| 4 | [Reverse Linked List (In-Place Reversal)](https://leetcode.com/problems/reverse-linked-list/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/reverse-linked-list.md) |
+| 2 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/reverse-linked-list-ii.md) |
+| 3 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/reverse-nodes-in-k-group.md) |
+| 4 | [Reverse Linked List (In-Place Reversal)](https://leetcode.com/problems/reverse-linked-list/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/reverse-linked-list.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/fenwick-tree-prefix-sum-query
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/fenwick-tree-prefix-sum-query-b4e0a01e7c495674fee5.mp4)
+
+[![Video lesson](images/fenwick-tree-prefix-sum-query/video-poster.webp)](https://media.algorithmxlr8.io/dsa/fenwick-tree-prefix-sum-query-b4e0a01e7c495674fee5.mp4)
+
 ## Introduction
 
 A **prefix sum query** asks for the total of the first i values of an array. A **Fenwick tree**, also called a Binary Indexed Tree, answers it in O(log n) time even while the values keep changing.
@@ -500,7 +504,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium |
-| 2 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-mutable.md) |
+| 2 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/count-of-range-sum.md) |

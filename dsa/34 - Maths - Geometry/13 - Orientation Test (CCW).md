@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-orientation-test
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-orientation-test-fc0fe23f7cf40b2b73d2.mp4)
+
+[![Video lesson](images/maths-geometry-orientation-test/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-orientation-test-fc0fe23f7cf40b2b73d2.mp4)
+
 ## Introduction
 
 The **orientation test** tells you which way you turn when you walk through three points in order. You go from A to B and then on to C. At B you either turn left, turn right or keep going straight.
@@ -411,7 +415,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy |
-| 2 | [Valid Boomerang](https://leetcode.com/problems/valid-boomerang/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/check-if-it-is-a-straight-line.md) |
+| 2 | [Valid Boomerang](https://leetcode.com/problems/valid-boomerang/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/valid-boomerang.md) |

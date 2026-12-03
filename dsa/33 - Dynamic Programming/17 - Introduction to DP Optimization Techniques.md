@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-dp-optimization-techniques
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-dp-optimization-techniques-4e611c526f941e2ebe62.mp4)
+
+[![Video lesson](images/dynamic-programming-dp-optimization-techniques/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-dp-optimization-techniques-4e611c526f941e2ebe62.mp4)
+
 ## Introduction
 
 **DP optimisation** means taking a dynamic programming solution that already gives the right answer and making it use less memory or less time. The answer stays the same. Only the cost changes.
@@ -624,7 +628,7 @@ Reach for these tricks after you have a correct DP. Look for these signals.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | Hard |
-| 2 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/constrained-subsequence-sum.md) |
+| 2 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/jump-game-vi.md) |

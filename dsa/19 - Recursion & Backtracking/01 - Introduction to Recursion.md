@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recursion-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recursion-introduction-c0a04539de1add6cc8e5.mp4)
+
+[![Video lesson](images/recursion-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recursion-introduction-c0a04539de1add6cc8e5.mp4)
+
 ## Introduction
 
 **Recursion** is when a function solves a problem by calling itself on a smaller version of the same problem. It keeps doing this until the problem is so small that the answer is obvious.
@@ -763,8 +767,8 @@ Any recursion can be turned into a loop with an explicit stack. Pick recursion w
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy |
-| 2 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium |
-| 3 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/merge-two-sorted-lists.md) |
+| 2 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/powx-n.md) |
+| 3 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/decode-string.md) |

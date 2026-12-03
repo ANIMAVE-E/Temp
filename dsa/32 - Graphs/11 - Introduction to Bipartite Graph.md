@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-bipartite-graph
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-bipartite-graph-8f2310ded55cfb020e55.mp4)
+
+[![Video lesson](images/graphs-bipartite-graph/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-bipartite-graph-8f2310ded55cfb020e55.mp4)
+
 ## Introduction
 
 A **bipartite graph** is a graph whose nodes can be split into two groups so that every edge joins a node of one group to a node of the other group. No edge stays inside a group.
@@ -737,7 +741,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | Medium |
-| 2 | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/is-graph-bipartite.md) |
+| 2 | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/possible-bipartition.md) |

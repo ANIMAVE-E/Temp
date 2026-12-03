@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-tree-postorder
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-tree-postorder-758665115c6c79a1038a.mp4)
+
+[![Video lesson](images/binary-tree-postorder/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-tree-postorder-758665115c6c79a1038a.mp4)
+
 ## Introduction
 
 **Postorder traversal** is a way to visit every node of a binary tree in the order **Left → Right → Root**. A node is visited only after its whole left part and its whole right part are done.
@@ -684,8 +688,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy |
-| 2 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy |
-| 3 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-postorder-traversal.md) |
+| 2 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/invert-binary-tree.md) |
+| 3 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/diameter-of-binary-tree.md) |

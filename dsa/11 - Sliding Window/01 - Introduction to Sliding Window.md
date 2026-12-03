@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sliding-window-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sliding-window-introduction-a4d29edf8cf46cdc6f1b.mp4)
+
+[![Video lesson](images/sliding-window-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sliding-window-introduction-a4d29edf8cf46cdc6f1b.mp4)
+
 ## Introduction
 
 **Sliding window** is a technique for arrays and strings. You look at a block of neighbouring elements, called a **window**, and move that block from left to right one step at a time.

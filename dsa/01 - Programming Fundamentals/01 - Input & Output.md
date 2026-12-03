@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-input-output
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-input-output-dc5f72d791889476147b.mp4)
+
+[![Video lesson](images/programming-input-output/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-input-output-dc5f72d791889476147b.mp4)
+
 ## Introduction
 
 **Input and output**, often shortened to I/O, is how a program talks to the outside world. **Input** is the data a program reads, such as numbers you type. **Output** is what it shows back, such as a result printed on the screen.
@@ -1515,8 +1519,8 @@ Every program that runs on a judge reads input and prints output. These signals 
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy |
-| 2 | [Print in Order](https://leetcode.com/problems/print-in-order/) | Easy |
-| 3 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/fizz-buzz.md) |
+| 2 | [Print in Order](https://leetcode.com/problems/print-in-order/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Programming%20Fundamentals/print-in-order.md) |
+| 3 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Programming%20Fundamentals/shuffle-the-array.md) |

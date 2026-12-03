@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-area-of-polygon
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-area-of-polygon-c722073b65ca9c26c4c2.mp4)
+
+[![Video lesson](images/maths-geometry-area-of-polygon/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-area-of-polygon-c722073b65ca9c26c4c2.mp4)
+
 ## Introduction
 
 The **shoelace formula** finds the area of a polygon straight from the coordinates of its corners. A **polygon** is a flat closed shape made of straight edges, like a triangle, a rectangle or the outline of a plot of land.
@@ -480,7 +484,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) | Medium |
-| 2 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Minimum Area Rectangle](https://leetcode.com/problems/minimum-area-rectangle/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-area-rectangle.md) |
+| 2 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-area-rectangle-ii.md) |

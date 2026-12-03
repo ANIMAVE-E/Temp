@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-top-k-elements
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-top-k-elements-06da707ea5a0e3798d16.mp4)
+
+[![Video lesson](images/heaps-top-k-elements/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-top-k-elements-06da707ea5a0e3798d16.mp4)
+
 ## Introduction
 
 **Top K elements** is a heap pattern for finding the k largest, the k smallest or the k most frequent items in a collection, without sorting all of it.
@@ -618,11 +622,11 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium |
-| 2 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy |
-| 3 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium |
-| 4 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Medium |
-| 5 | [IPO](https://leetcode.com/problems/ipo/) | Hard |
-| 6 | [Kth Largest Element in an Array (Top K with a Heap)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/top-k-frequent-elements.md) |
+| 2 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/kth-largest-element-in-a-stream.md) |
+| 3 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/k-closest-points-to-origin.md) |
+| 4 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/find-k-pairs-with-smallest-sums.md) |
+| 5 | [IPO](https://leetcode.com/problems/ipo/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/ipo.md) |
+| 6 | [Kth Largest Element in an Array (Top K with a Heap)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/kth-largest-element-in-an-array.md) |

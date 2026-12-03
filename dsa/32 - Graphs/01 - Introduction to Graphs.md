@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-introduction-ac5aaf020ee2e8a61dd6.mp4)
+
+[![Video lesson](images/graphs-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-introduction-ac5aaf020ee2e8a61dd6.mp4)
+
 ## Introduction
 
 A **graph** is a set of things called **nodes** together with the connections between them, called **edges**. Nodes are also called **vertices**.

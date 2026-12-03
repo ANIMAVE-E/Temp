@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/what-is-dsa-and-patterns
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/what-is-dsa-and-patterns-44c5f80a85da9d1f0464.mp4)
+
+[![Video lesson](images/what-is-dsa-and-patterns/video-poster.webp)](https://media.algorithmxlr8.io/dsa/what-is-dsa-and-patterns-44c5f80a85da9d1f0464.mp4)
+
 ## Introduction
 
 **DSA** stands for **Data Structures and Algorithms**. A **data structure** is a way to store and organise data. An **algorithm** is the list of steps you follow to solve a problem with that data.

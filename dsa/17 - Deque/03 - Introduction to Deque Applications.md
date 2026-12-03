@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/deque-deque-applications
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/deque-deque-applications-fe0b2c39fcee822ef7c4.mp4)
+
+[![Video lesson](images/deque-deque-applications/video-poster.webp)](https://media.algorithmxlr8.io/dsa/deque-deque-applications-fe0b2c39fcee822ef7c4.mp4)
+
 ## Introduction
 
 A **deque** (double ended queue, said "deck") is a list where you can add and remove items at both the front and the back in O(1). This doc is about the problems where that power really pays off.
@@ -679,9 +683,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard |
-| 2 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard |
-| 3 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | Hard |
-| 4 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/sliding-window-maximum.md) |
+| 2 | [Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Deque/shortest-subarray-with-sum-at-least-k.md) |
+| 3 | [Constrained Subsequence Sum](https://leetcode.com/problems/constrained-subsequence-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/constrained-subsequence-sum.md) |
+| 4 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/jump-game-vi.md) |

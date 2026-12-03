@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-tree-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-tree-introduction-f467f16334143dfe6670.mp4)
+
+[![Video lesson](images/binary-tree-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-tree-introduction-f467f16334143dfe6670.mp4)
+
 ## Introduction
 
 A **binary tree** is a way to store data where each item, called a **node**, can point to at most two other nodes. These two are called its **left child** and its **right child**.

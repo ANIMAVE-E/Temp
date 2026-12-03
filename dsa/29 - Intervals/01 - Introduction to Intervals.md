@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/intervals-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/intervals-introduction-d8d12b996f8ce240a1dc.mp4)
+
+[![Video lesson](images/intervals-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/intervals-introduction-d8d12b996f8ce240a1dc.mp4)
+
 ## Introduction
 
 An **interval** is a range of values with a **start** and an **end**, written `[start, end]`. A meeting from 2 pm to 3 pm is an interval. So are the numbers from 5 to 9.
@@ -760,10 +764,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium |
-| 2 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium |
-| 3 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium |
-| 4 | [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/) | Medium |
-| 5 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/merge-intervals.md) |
+| 2 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/insert-interval.md) |
+| 3 | [Minimum Number of Arrows to Burst Balloons](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/minimum-number-of-arrows-to-burst-balloons.md) |
+| 4 | [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/maximum-number-of-events-that-can-be-attended.md) |
+| 5 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/non-overlapping-intervals.md) |

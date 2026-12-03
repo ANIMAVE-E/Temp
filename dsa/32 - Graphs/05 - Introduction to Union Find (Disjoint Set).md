@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-union-find
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-union-find-7deec1a5b1e757b3b51c.mp4)
+
+[![Video lesson](images/graphs-union-find/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-union-find-7deec1a5b1e757b3b51c.mp4)
+
 ## Introduction
 
 **Union Find** is a data structure that keeps items in groups that never overlap. It quickly tells you whether two items are in the same group, and it can merge two groups into one.
@@ -660,9 +664,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium |
-| 2 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium |
-| 3 | [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium |
-| 4 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/number-of-provinces.md) |
+| 2 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/redundant-connection.md) |
+| 3 | [Accounts Merge](https://leetcode.com/problems/accounts-merge/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/accounts-merge.md) |
+| 4 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/min-cost-to-connect-all-points.md) |

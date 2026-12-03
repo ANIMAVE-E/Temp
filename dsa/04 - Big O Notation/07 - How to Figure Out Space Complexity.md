@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/how-to-figure-out-space-complexity
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/how-to-figure-out-space-complexity-2020a4c57edc75d3c58c.mp4)
+
+[![Video lesson](images/how-to-figure-out-space-complexity/video-poster.webp)](https://media.algorithmxlr8.io/dsa/how-to-figure-out-space-complexity-2020a4c57edc75d3c58c.mp4)
+
 ## Introduction
 
 **Space complexity** tells you how much extra memory an algorithm needs as its input grows. It is written in Big O notation, just like time complexity.

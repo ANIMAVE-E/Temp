@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-variables-data-types
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-variables-data-types-91897a2424f62a246911.mp4)
+
+[![Video lesson](images/programming-variables-data-types/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-variables-data-types-91897a2424f62a246911.mp4)
+
 ## Introduction
 
 A **variable** is a named box in memory that holds one value. You give the box a name and put a value inside. Whenever you need that value again, you simply use the name.
@@ -1278,8 +1282,8 @@ Choosing a type is the first decision for every variable. Look for these signals
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
-| 2 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy |
-| 3 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Programming%20Fundamentals/convert-integer-to-the-sum-of-two-no-zero-integers.md) |
+| 2 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Programming%20Fundamentals/defanging-an-ip-address.md) |
+| 3 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Programming%20Fundamentals/to-lower-case.md) |

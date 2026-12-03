@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/segment-tree-range-min-max-query
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/segment-tree-range-min-max-query-5c5cb2e500ddef539f7d.mp4)
+
+[![Video lesson](images/segment-tree-range-min-max-query/video-poster.webp)](https://media.algorithmxlr8.io/dsa/segment-tree-range-min-max-query-5c5cb2e500ddef539f7d.mp4)
+
 ## Introduction
 
 A **range minimum query** asks for the smallest value between two positions of an array. A **range maximum query** asks for the largest. A **segment tree** answers both in O(log n) time, even while the array keeps changing.
@@ -737,7 +741,7 @@ If the array never changes, a **sparse table** answers each min or max query in 
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Increasing Subsequence II](https://leetcode.com/problems/longest-increasing-subsequence-ii/) | Hard |
-| 2 | [Falling Squares](https://leetcode.com/problems/falling-squares/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Increasing Subsequence II](https://leetcode.com/problems/longest-increasing-subsequence-ii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Segment%20Tree/longest-increasing-subsequence-ii.md) |
+| 2 | [Falling Squares](https://leetcode.com/problems/falling-squares/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Segment%20Tree/falling-squares.md) |

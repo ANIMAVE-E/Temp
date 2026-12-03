@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sorting-selection-based
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sorting-selection-based-61741c6e74d938257d22.mp4)
+
+[![Video lesson](images/sorting-selection-based/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sorting-selection-based-61741c6e74d938257d22.mp4)
+
 ## Introduction
 
 **Selection based sorting** is a family of sorting methods that fix one element at a time. Each step **selects** one element and puts it in its **final sorted position**. After that the element never moves again.
@@ -847,9 +851,9 @@ Real libraries mix these ideas. C++ `std::sort` uses introsort, which runs Quick
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Kth Largest Element in an Array (QuickSelect)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium |
-| 2 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium |
-| 3 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium |
-| 4 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Kth Largest Element in an Array (QuickSelect)](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/kth-largest-element-in-an-array.md) |
+| 2 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/kth-largest-element-in-an-array.md) |
+| 3 | [Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/top-k-frequent-words.md) |
+| 4 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/sort-characters-by-frequency.md) |

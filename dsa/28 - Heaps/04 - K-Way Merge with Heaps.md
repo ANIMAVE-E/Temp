@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-kway-merge
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-kway-merge-09b4b8f7a1fb2e1a85fe.mp4)
+
+[![Video lesson](images/heaps-kway-merge/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-kway-merge-09b4b8f7a1fb2e1a85fe.mp4)
+
 ## Introduction
 
 **K-way merge** is a technique that combines **K sorted lists** into one sorted list. At every step it takes the smallest front element among all the lists. A **min heap** finds that element quickly.
@@ -495,8 +499,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard |
-| 2 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Medium |
-| 3 | [Smallest Range Covering Elements from K Lists](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/merge-k-sorted-lists.md) |
+| 2 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/kth-smallest-element-in-a-sorted-matrix.md) |
+| 3 | [Smallest Range Covering Elements from K Lists](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/smallest-range-covering-elements-from-k-lists.md) |

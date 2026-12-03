@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/intervals-line-sweep
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/intervals-line-sweep-7bc6d11438581b6fcdf5.mp4)
+
+[![Video lesson](images/intervals-line-sweep/video-poster.webp)](https://media.algorithmxlr8.io/dsa/intervals-line-sweep-7bc6d11438581b6fcdf5.mp4)
+
 ## Introduction
 
 **Line sweep** is a technique for problems about overlapping ranges. You turn every interval into a start moment and an end moment. Then you walk through those moments in time order and keep a running count.
@@ -569,9 +573,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium |
-| 2 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard |
-| 3 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium |
-| 4 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/meeting-rooms-ii.md) |
+| 2 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/the-skyline-problem.md) |
+| 3 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/car-pooling.md) |
+| 4 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/my-calendar-i.md) |

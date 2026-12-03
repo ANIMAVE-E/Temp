@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-modular-arithmetic
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-modular-arithmetic-f98b4c6604041741c48d.mp4)
+
+[![Video lesson](images/maths-geometry-modular-arithmetic/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-modular-arithmetic-f98b4c6604041741c48d.mp4)
+
 ## Introduction
 
 **Modular arithmetic** is arithmetic where numbers wrap around after they reach a fixed value called the **modulus**. Every result is replaced by its remainder after division by the modulus.
@@ -665,8 +669,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Check if Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | Medium |
-| 2 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | Medium |
-| 3 | [Sum of Digits in Base K](https://leetcode.com/problems/sum-of-digits-in-base-k/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Check if Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/check-if-array-pairs-are-divisible-by-k.md) |
+| 2 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/water-and-jug-problem.md) |
+| 3 | [Sum of Digits in Base K](https://leetcode.com/problems/sum-of-digits-in-base-k/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/sum-of-digits-in-base-k.md) |

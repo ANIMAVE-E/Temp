@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sparse-table-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sparse-table-introduction-99c3047d7094b19b8be4.mp4)
+
+[![Video lesson](images/sparse-table-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sparse-table-introduction-99c3047d7094b19b8be4.mp4)
+
 ## Introduction
 
 A **Sparse Table** is a data structure that answers **range queries** on an array that never changes. A range query asks for one answer, such as the minimum, over all cells from index `l` to index `r`.

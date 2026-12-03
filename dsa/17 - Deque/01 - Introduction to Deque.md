@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/deque-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/deque-introduction-4756cb2e6cdddcf90afb.mp4)
+
+[![Video lesson](images/deque-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/deque-introduction-4756cb2e6cdddcf90afb.mp4)
+
 ## Introduction
 
 A **deque** (pronounced "deck") is a row of items where you can add or remove at both ends. The name is short for **double ended queue**.

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-search-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-search-introduction-114376e75b6abb6d7748.mp4)
+
+[![Video lesson](images/binary-search-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-search-introduction-114376e75b6abb6d7748.mp4)
+
 ## Introduction
 
 **Binary search** finds a value in a **sorted** array by looking at the middle element and throwing away the half that cannot hold the answer. It repeats this until it finds the value or nothing is left.
@@ -580,15 +584,15 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy |
-| 2 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium |
-| 3 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium |
-| 4 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium |
-| 5 | [Random Pick with Weight](https://leetcode.com/problems/random-pick-with-weight/) | Medium |
-| 6 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium |
-| 7 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium |
-| 8 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium |
-| 9 | [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard |
-| 10 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/search-insert-position.md) |
+| 2 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | — |
+| 3 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/search-in-rotated-sorted-array.md) |
+| 4 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/find-peak-element.md) |
+| 5 | [Random Pick with Weight](https://leetcode.com/problems/random-pick-with-weight/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/random-pick-with-weight.md) |
+| 6 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/koko-eating-bananas.md) |
+| 7 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/find-minimum-in-rotated-sorted-array.md) |
+| 8 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/search-a-2d-matrix.md) |
+| 9 | [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/find-in-mountain-array.md) |
+| 10 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/median-of-two-sorted-arrays.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-priority-queue-design
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-priority-queue-design-94f3e1c13df5f0b876d9.mp4)
+
+[![Video lesson](images/heaps-priority-queue-design/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-priority-queue-design-94f3e1c13df5f0b876d9.mp4)
+
 ## Introduction
 
 A **priority queue** is a collection where you can add items in any order, but you always take out the most important item first. "Most important" can mean the smallest, the largest, the earliest deadline or any order you choose.
@@ -798,8 +802,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy |
-| 2 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium |
-| 3 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/kth-largest-element-in-a-stream.md) |
+| 2 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/design-twitter.md) |
+| 3 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/single-threaded-cpu.md) |

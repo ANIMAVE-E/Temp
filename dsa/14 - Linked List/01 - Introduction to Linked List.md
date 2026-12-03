@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-introduction-ab4d39a4d90cb1ac2b4b.mp4)
+
+[![Video lesson](images/linked-list-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-introduction-ab4d39a4d90cb1ac2b4b.mp4)
+
 ## Introduction
 
 A **linked list** is a chain of small boxes called **nodes**. Each node holds one value and the address of the next node.

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/linked-list-advanced
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/linked-list-advanced-c4e242d12c7fe4a5a3f9.mp4)
+
+[![Video lesson](images/linked-list-advanced/video-poster.webp)](https://media.algorithmxlr8.io/dsa/linked-list-advanced-c4e242d12c7fe4a5a3f9.mp4)
+
 ## Introduction
 
 This doc covers the **advanced linked list techniques** that harder interview problems are built on. You already know how to walk a list and insert or delete one node. Here you learn to rewire many links at once without losing a single node.
@@ -1409,8 +1413,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium |
-| 2 | [Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | Medium |
-| 3 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/copy-list-with-random-pointer.md) |
+| 2 | [Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/flatten-a-multilevel-doubly-linked-list.md) |
+| 3 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/palindrome-linked-list.md) |

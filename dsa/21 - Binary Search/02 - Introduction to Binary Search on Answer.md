@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-search-binary-search-on-answer
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-search-binary-search-on-answer-bad5937e9257959ea942.mp4)
+
+[![Video lesson](images/binary-search-binary-search-on-answer/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-search-binary-search-on-answer-bad5937e9257959ea942.mp4)
+
 ## Introduction
 
 **Binary search on answer** is a way to use binary search when there is no sorted array to search. Instead of searching positions in an array, you search the range of possible answers to the question.
@@ -745,9 +749,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium |
-| 2 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium |
-| 3 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard |
-| 4 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/koko-eating-bananas.md) |
+| 2 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/capacity-to-ship-packages-within-d-days.md) |
+| 3 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/split-array-largest-sum.md) |
+| 4 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/minimum-number-of-days-to-make-m-bouquets.md) |

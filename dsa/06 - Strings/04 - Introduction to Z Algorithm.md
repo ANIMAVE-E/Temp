@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-z-algorithm
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-z-algorithm-97483d421b5da9b852dc.mp4)
+
+[![Video lesson](images/strings-z-algorithm/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-z-algorithm-97483d421b5da9b852dc.mp4)
+
 ## Introduction
 
 The **Z algorithm** finds, for every position of a string, how many characters starting there match the start of the string. These lengths form the **Z array**, and the algorithm builds it in O(n) time.
@@ -688,8 +692,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
-| 2 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Hard |
-| 3 | [Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/find-the-index-of-the-first-occurrence-in-a-string.md) |
+| 2 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/longest-happy-prefix.md) |
+| 3 | [Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/sum-of-scores-of-built-strings.md) |

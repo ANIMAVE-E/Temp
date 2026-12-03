@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-functions
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-functions-fd46a947b3ed12a3cbab.mp4)
+
+[![Video lesson](images/programming-functions/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-functions-fd46a947b3ed12a3cbab.mp4)
+
 ## Introduction
 
 A **function** is a named block of code that does one job. You write it once and then run it as many times as you want just by using its name.
@@ -1360,9 +1364,9 @@ Look for these signals while you write a solution.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy |
-| 2 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy |
-| 3 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium |
-| 4 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/add-two-integers.md) |
+| 2 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/sqrtx.md) |
+| 3 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/powx-n.md) |
+| 4 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/factorial-trailing-zeroes.md) |

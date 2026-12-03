@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recursion-backtracking-n-queens
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recursion-backtracking-n-queens-46fb466e45c0550ba315.mp4)
+
+[![Video lesson](images/recursion-backtracking-n-queens/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recursion-backtracking-n-queens-46fb466e45c0550ba315.mp4)
+
 ## Introduction
 
 The **N Queens** problem asks you to place N queens on an N × N chessboard so that no two queens attack each other. A queen attacks every cell in its row, its column and both of its diagonals.
@@ -875,7 +879,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard |
-| 2 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/n-queens.md) |
+| 2 | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/n-queens-ii.md) |

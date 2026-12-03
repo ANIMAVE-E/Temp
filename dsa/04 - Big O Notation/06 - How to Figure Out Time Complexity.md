@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/how-to-figure-out-time-complexity
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/how-to-figure-out-time-complexity-bcc84b12566167a1ccae.mp4)
+
+[![Video lesson](images/how-to-figure-out-time-complexity/video-poster.webp)](https://media.algorithmxlr8.io/dsa/how-to-figure-out-time-complexity-bcc84b12566167a1ccae.mp4)
+
 ## Introduction
 
 **Time complexity** tells you how the number of steps a piece of code takes grows as its input gets bigger. It is not the number of seconds the code runs.

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-topological-sort
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-topological-sort-8d1ea4c6ec1a33092b6b.mp4)
+
+[![Video lesson](images/graphs-topological-sort/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-topological-sort-8d1ea4c6ec1a33092b6b.mp4)
+
 ## Introduction
 
 **Topological sort** lines up the nodes of a directed graph so that every arrow points forward. If there is an edge A → B, then A comes before B in the order.
@@ -840,8 +844,8 @@ Outside interviews package managers like npm and pip use it to decide the instal
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium |
-| 2 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Medium |
-| 3 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/course-schedule-ii.md) |
+| 2 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/find-eventual-safe-states.md) |
+| 3 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/minimum-height-trees.md) |

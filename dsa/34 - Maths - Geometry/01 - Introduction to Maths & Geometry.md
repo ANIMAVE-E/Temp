@@ -2,6 +2,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-introduction-357b949a52656fa65104.mp4)
+
+[![Video lesson](images/maths-geometry-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-introduction-357b949a52656fa65104.mp4)
+
 ## Introduction
 
 **Maths for DSA** is a small set of number facts and formulas that let a program skip slow loops. It covers four areas: number theory, modular arithmetic, combinatorics and geometry.
@@ -1230,11 +1234,11 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy |
-| 2 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium |
-| 3 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium |
-| 4 | [Valid Square](https://leetcode.com/problems/valid-square/) | Medium |
-| 5 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium |
-| 6 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/palindrome-number.md) |
+| 2 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dsa%20Foundation/reverse-integer.md) |
+| 3 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/factorial-trailing-zeroes.md) |
+| 4 | [Valid Square](https://leetcode.com/problems/valid-square/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/valid-square.md) |
+| 5 | [Minimum Area Rectangle II](https://leetcode.com/problems/minimum-area-rectangle-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-area-rectangle-ii.md) |
+| 6 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/max-points-on-a-line.md) |

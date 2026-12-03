@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-introduction-2086f2ecce0e7cfed3ec.mp4)
+
+[![Video lesson](images/advanced-topics-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-introduction-2086f2ecce0e7cfed3ec.mp4)
+
 ## Introduction
 
 **Advanced topics** are a small set of techniques and data structures for problems where the usual tools give the right answer but are too slow or too rigid. This module has five of them.
@@ -577,12 +581,12 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | Medium |
-| 2 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard |
-| 3 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium |
-| 4 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard |
-| 5 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard |
-| 6 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard |
-| 7 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/repeated-string-match.md) |
+| 2 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/shortest-palindrome.md) |
+| 3 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-mutable.md) |
+| 4 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/count-of-smaller-numbers-after-self.md) |
+| 5 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/minimum-interval-to-include-each-query.md) |
+| 6 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/the-skyline-problem.md) |
+| 7 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/longest-duplicate-substring.md) |

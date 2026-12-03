@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-pattern-problems
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-pattern-problems-c30e0394cbd75baeb453.mp4)
+
+[![Video lesson](images/programming-pattern-problems/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-pattern-problems-c30e0394cbd75baeb453.mp4)
+
 ## Introduction
 
 **Pattern problems** ask you to print a shape made of stars, numbers or letters using loops. The shape can be a triangle, a pyramid or a diamond.
@@ -1514,8 +1518,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy |
-| 2 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy |
-| 3 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/pascals-triangle.md) |
+| 2 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/pascals-triangle-ii.md) |
+| 3 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/spiral-matrix-ii.md) |

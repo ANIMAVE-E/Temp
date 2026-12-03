@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/segment-tree-lazy-propagation
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/segment-tree-lazy-propagation-9ccece4ed09a31410104.mp4)
+
+[![Video lesson](images/segment-tree-lazy-propagation/video-poster.webp)](https://media.algorithmxlr8.io/dsa/segment-tree-lazy-propagation-9ccece4ed09a31410104.mp4)
+
 ## Introduction
 
 **Lazy propagation** is a trick for segment trees that adds a value to a whole range of an array in O(log n) time. It works by postponing work: a node records the change and passes it to its children only when someone needs to look below it.
@@ -632,8 +636,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Module](https://leetcode.com/problems/range-module/) | Hard |
-| 2 | [My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard |
-| 3 | [Count Integers in Intervals](https://leetcode.com/problems/count-integers-in-intervals/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Module](https://leetcode.com/problems/range-module/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/range-module.md) |
+| 2 | [My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Intervals/my-calendar-iii.md) |
+| 3 | [Count Integers in Intervals](https://leetcode.com/problems/count-integers-in-intervals/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Segment%20Tree/count-integers-in-intervals.md) |

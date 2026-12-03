@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-search-ternary-search
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-search-ternary-search-d5bcbe53da26460bf912.mp4)
+
+[![Video lesson](images/binary-search-ternary-search/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-search-ternary-search-d5bcbe53da26460bf912.mp4)
+
 ## Introduction
 
 **Ternary search** finds the highest point or the lowest point of a function that turns around only once. It throws away one third of the search range in every round until only the answer is left.
@@ -540,7 +544,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium |
-| 2 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/find-peak-element.md) |
+| 2 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/peak-index-in-a-mountain-array.md) |

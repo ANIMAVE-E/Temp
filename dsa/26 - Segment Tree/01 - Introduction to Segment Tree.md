@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/segment-tree-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/segment-tree-introduction-85afb65dcf5217441513.mp4)
+
+[![Video lesson](images/segment-tree-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/segment-tree-introduction-85afb65dcf5217441513.mp4)
+
 ## Introduction
 
 A **segment tree** is a binary tree built over an array. Every node stores the answer for one block of the array, such as the sum, the minimum or the maximum of that block.

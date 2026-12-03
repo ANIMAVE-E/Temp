@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-skip-list
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-skip-list-bef3110b2c299aca1d42.mp4)
+
+[![Video lesson](images/data-structure-design-skip-list/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-skip-list-bef3110b2c299aca1d42.mp4)
+
 ## Introduction
 
 A **skip list** is a sorted linked list with extra **express lanes** stacked on top of it. The lanes let a search jump over many nodes at once instead of walking one node at a time.
@@ -827,6 +831,6 @@ Look for these signals in a problem or a design question.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design Skiplist](https://leetcode.com/problems/design-skiplist/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design Skiplist](https://leetcode.com/problems/design-skiplist/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/design-skiplist.md) |

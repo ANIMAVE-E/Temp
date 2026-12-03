@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sorting-non-comparison
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sorting-non-comparison-791d25d7dd9cda9d0c74.mp4)
+
+[![Video lesson](images/sorting-non-comparison/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sorting-non-comparison-791d25d7dd9cda9d0c74.mp4)
+
 ## Introduction
 
 **Non-comparison sorting** means sorting without ever asking whether one element is bigger than another. These algorithms read the value itself, or one digit of it, and use that to decide where the element goes.
@@ -967,8 +971,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Maximum Gap (Bucket Sort)](https://leetcode.com/problems/maximum-gap/) | Medium |
-| 2 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium |
-| 3 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Maximum Gap (Bucket Sort)](https://leetcode.com/problems/maximum-gap/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/maximum-gap.md) |
+| 2 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/maximum-gap.md) |
+| 3 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/sort-colors.md) |

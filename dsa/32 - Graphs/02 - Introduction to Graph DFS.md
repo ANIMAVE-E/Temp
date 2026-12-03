@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-dfs
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-dfs-14cced382ce7546e3277.mp4)
+
+[![Video lesson](images/graphs-dfs/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-dfs-14cced382ce7546e3277.mp4)
+
 ## Introduction
 
 **Depth First Search (DFS)** is a way to visit every node of a graph by going as deep as possible along one path before backing up and trying the next path.
@@ -706,12 +710,12 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium |
-| 2 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium |
-| 3 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium |
-| 4 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | Medium |
-| 5 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium |
-| 6 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium |
-| 7 | [Making A Large Island](https://leetcode.com/problems/making-a-large-island/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/number-of-islands.md) |
+| 2 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/all-paths-from-source-to-target.md) |
+| 3 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/clone-graph.md) |
+| 4 | [Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/is-graph-bipartite.md) |
+| 5 | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/surrounded-regions.md) |
+| 6 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/pacific-atlantic-water-flow.md) |
+| 7 | [Making A Large Island](https://leetcode.com/problems/making-a-large-island/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/making-a-large-island.md) |

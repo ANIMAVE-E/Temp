@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-2d-grid
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-2d-grid-b826c922a37132a3cc5e.mp4)
+
+[![Video lesson](images/dp-2d-grid/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-2d-grid-b826c922a37132a3cc5e.mp4)
+
 ## Introduction
 
 **2D DP** is dynamic programming where every small problem is described by two numbers instead of one. **Dynamic programming** (DP) means you solve small problems once, save their answers and build the big answer from them.
@@ -507,10 +511,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium |
-| 2 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium |
-| 3 | [Triangle](https://leetcode.com/problems/triangle/) | Medium |
-| 4 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard |
-| 5 | [Cherry Pickup](https://leetcode.com/problems/cherry-pickup/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/unique-paths-ii.md) |
+| 2 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/minimum-path-sum.md) |
+| 3 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/triangle.md) |
+| 4 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/burst-balloons.md) |
+| 5 | [Cherry Pickup](https://leetcode.com/problems/cherry-pickup/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/cherry-pickup.md) |

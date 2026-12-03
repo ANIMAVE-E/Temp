@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-consistent-hashing-basics
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-consistent-hashing-basics-a65c8d88f1771cc09b7f.mp4)
+
+[![Video lesson](images/advanced-topics-consistent-hashing-basics/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-consistent-hashing-basics-a65c8d88f1771cc09b7f.mp4)
+
 ## Introduction
 
 **Consistent hashing** is a way to decide which server stores each key. Its special power is that adding or removing a server moves only a small share of the keys.
@@ -932,7 +936,7 @@ Look for these signals in a problem or a design question.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy |
-| 2 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/design-hashmap.md) |
+| 2 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/design-hashset.md) |

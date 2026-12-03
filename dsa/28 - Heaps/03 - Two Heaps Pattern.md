@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-two-heaps
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-two-heaps-15c9efe9e1749a2054a0.mp4)
+
+[![Video lesson](images/heaps-two-heaps/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-two-heaps-15c9efe9e1749a2054a0.mp4)
+
 ## Introduction
 
 The **two heaps pattern** splits a changing set of numbers into a smaller half and a larger half. Each half lives in its own heap, so the numbers at the boundary between the halves can be read instantly.
@@ -550,7 +554,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard |
-| 2 | [Sliding Window Median](https://leetcode.com/problems/sliding-window-median/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/find-median-from-data-stream.md) |
+| 2 | [Sliding Window Median](https://leetcode.com/problems/sliding-window-median/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Deque/sliding-window-median.md) |

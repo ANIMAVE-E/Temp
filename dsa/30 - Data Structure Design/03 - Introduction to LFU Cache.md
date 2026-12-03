@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-lfu-cache
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-lfu-cache-2c5fd623f82f3797cb28.mp4)
+
+[![Video lesson](images/data-structure-design-lfu-cache/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-lfu-cache-2c5fd623f82f3797cb28.mp4)
+
 ## Introduction
 
 An **LFU cache** (Least Frequently Used cache) is a key value store with a fixed size. When it is full and a new key arrives, it throws out the key that has been used the **fewest times**.
@@ -780,6 +784,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/lfu-cache.md) |

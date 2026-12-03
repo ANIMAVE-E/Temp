@@ -2,6 +2,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/greedy-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/greedy-introduction-d02470ad3ad6ef90d311.mp4)
+
+[![Video lesson](images/greedy-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/greedy-introduction-d02470ad3ad6ef90d311.mp4)
+
 ## Introduction
 
 A **greedy algorithm** builds an answer one step at a time. At every step it takes the choice that looks best right now, and it never goes back to change an earlier choice.
@@ -604,12 +608,12 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium |
-| 2 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Medium |
-| 3 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium |
-| 4 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium |
-| 5 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | Hard |
-| 6 | [Candy](https://leetcode.com/problems/candy/) | Hard |
-| 7 | [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/jump-game-ii.md) |
+| 2 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/minimum-add-to-make-parentheses-valid.md) |
+| 3 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/gas-station.md) |
+| 4 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/task-scheduler.md) |
+| 5 | [Minimum Cost to Hire K Workers](https://leetcode.com/problems/minimum-cost-to-hire-k-workers/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/minimum-cost-to-hire-k-workers.md) |
+| 6 | [Candy](https://leetcode.com/problems/candy/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/candy.md) |
+| 7 | [Minimum Number of Refueling Stops](https://leetcode.com/problems/minimum-number-of-refueling-stops/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/minimum-number-of-refueling-stops.md) |

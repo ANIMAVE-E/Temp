@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/kadanes-algorithm-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/kadanes-algorithm-introduction-d3a4cadaa06f8a7d778c.mp4)
+
+[![Video lesson](images/kadanes-algorithm-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/kadanes-algorithm-introduction-d3a4cadaa06f8a7d778c.mp4)
+
 ## Introduction
 
 **Kadane's Algorithm** finds the largest sum of any group of neighbouring numbers in an array. It does this in one pass from left to right.
@@ -838,9 +842,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium |
-| 2 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium |
-| 3 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium |
-| 4 | [Best Sightseeing Pair](https://leetcode.com/problems/best-sightseeing-pair/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Kadane%20S%20Algorithm/maximum-subarray.md) |
+| 2 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Kadane%20S%20Algorithm/maximum-sum-circular-subarray.md) |
+| 3 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/maximum-product-subarray.md) |
+| 4 | [Best Sightseeing Pair](https://leetcode.com/problems/best-sightseeing-pair/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Kadanes%20Algorithm/best-sightseeing-pair.md) |

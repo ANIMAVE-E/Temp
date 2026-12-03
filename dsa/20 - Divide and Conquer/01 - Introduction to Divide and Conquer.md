@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/divide-and-conquer-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/divide-and-conquer-introduction-925016f71465a8e0162a.mp4)
+
+[![Video lesson](images/divide-and-conquer-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/divide-and-conquer-introduction-925016f71465a8e0162a.mp4)
+
 ## Introduction
 
 **Divide and conquer** is a way to solve a big problem by splitting it into smaller problems of the same kind. You solve each small problem and then join their answers into the answer for the big one.
@@ -755,8 +759,8 @@ If the same small problem comes up again and again, use dynamic programming inst
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium |
-| 2 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium |
-| 3 | [Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/convert-sorted-list-to-binary-search-tree.md) |
+| 2 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/construct-quad-tree.md) |
+| 3 | [Maximum Binary Tree](https://leetcode.com/problems/maximum-binary-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/maximum-binary-tree.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-b-tree
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-b-tree-2b45070420e9dd5e56e9.mp4)
+
+[![Video lesson](images/advanced-topics-b-tree/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-b-tree-2b45070420e9dd5e56e9.mp4)
+
 ## Introduction
 
 A **B-tree** is a search tree where each node holds many sorted keys and has many children. Because every node is wide, the tree stays short even when it stores millions of keys.

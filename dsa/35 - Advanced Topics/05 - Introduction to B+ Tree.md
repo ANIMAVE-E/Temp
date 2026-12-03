@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-b-plus-tree
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-b-plus-tree-cc2aa57b0f5e88cf0a99.mp4)
+
+[![Video lesson](images/advanced-topics-b-plus-tree/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-b-plus-tree-cc2aa57b0f5e88cf0a99.mp4)
+
 ## Introduction
 
 A **B+ tree** is a balanced search tree that keeps all its data in the bottom row of nodes, called the **leaves**. The leaves are linked to each other in sorted order. The nodes above them hold only keys that act as signposts for a search.

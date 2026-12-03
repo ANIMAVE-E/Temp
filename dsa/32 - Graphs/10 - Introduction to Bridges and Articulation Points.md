@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-bridges-and-articulation-points
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-bridges-and-articulation-points-cbfd601cabcf6dc68a16.mp4)
+
+[![Video lesson](images/graphs-bridges-and-articulation-points/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-bridges-and-articulation-points-cbfd601cabcf6dc68a16.mp4)
+
 ## Introduction
 
 A **bridge** is an edge whose removal splits a graph into more pieces. An **articulation point** (also called a **cut vertex**) is a node whose removal does the same.
@@ -694,6 +698,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/critical-connections-in-a-network.md) |

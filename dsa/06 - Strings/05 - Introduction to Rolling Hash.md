@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-rolling-hash
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-rolling-hash-8f1c0228e3ad2d828f7e.mp4)
+
+[![Video lesson](images/strings-rolling-hash/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-rolling-hash-8f1c0228e3ad2d828f7e.mp4)
+
 ## Introduction
 
 A **rolling hash** turns every window of a string into one number. When the window moves one step, that number is updated in **O(1)** time without reading the whole window again.
@@ -824,8 +828,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard |
-| 2 | [Distinct Echo Substrings](https://leetcode.com/problems/distinct-echo-substrings/) | Hard |
-| 3 | [Find Substring With Given Hash Value](https://leetcode.com/problems/find-substring-with-given-hash-value/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/longest-duplicate-substring.md) |
+| 2 | [Distinct Echo Substrings](https://leetcode.com/problems/distinct-echo-substrings/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/distinct-echo-substrings.md) |
+| 3 | [Find Substring With Given Hash Value](https://leetcode.com/problems/find-substring-with-given-hash-value/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/find-substring-with-given-hash-value.md) |

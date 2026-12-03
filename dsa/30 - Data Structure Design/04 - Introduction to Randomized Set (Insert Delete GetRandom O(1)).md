@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-randomized-set
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-randomized-set-3f273f4744b93639b50f.mp4)
+
+[![Video lesson](images/data-structure-design-randomized-set/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-randomized-set-3f273f4744b93639b50f.mp4)
+
 ## Introduction
 
 A **Randomized Set** is a data structure that stores distinct values and supports three operations in average O(1) time. It can insert a value and remove a value. It can also return a random stored value, where every value has the same chance.
@@ -902,7 +906,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium |
-| 2 | [Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/insert-delete-getrandom-o1.md) |
+| 2 | [Insert Delete GetRandom O(1) - Duplicates allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/insert-delete-getrandom-o1-duplicates-allowed.md) |

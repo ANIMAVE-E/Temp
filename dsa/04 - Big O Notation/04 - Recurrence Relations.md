@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recurrence-relations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recurrence-relations-3b3f5fb5ae495228864c.mp4)
+
+[![Video lesson](images/recurrence-relations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recurrence-relations-3b3f5fb5ae495228864c.mp4)
+
 ## Introduction
 
 A **recurrence relation** is a formula that describes a value for size n using the same value for smaller sizes. In DSA we use it to write down how long a recursive function takes.

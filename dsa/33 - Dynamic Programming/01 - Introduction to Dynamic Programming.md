@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-introduction-745c6be04a365b1b7150.mp4)
+
+[![Video lesson](images/dynamic-programming-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-introduction-745c6be04a365b1b7150.mp4)
+
 ## Introduction
 
 **Dynamic programming** (DP) is a way to solve a problem by breaking it into smaller **subproblems**. A subproblem is a smaller version of the same question. DP solves each subproblem only once and saves its answer for later.

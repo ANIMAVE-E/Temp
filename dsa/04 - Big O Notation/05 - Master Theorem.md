@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/master-theorem
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/master-theorem-ff94c25da6a6cbf73a53.mp4)
+
+[![Video lesson](images/master-theorem/video-poster.webp)](https://media.algorithmxlr8.io/dsa/master-theorem-ff94c25da6a6cbf73a53.mp4)
+
 ## Introduction
 
 The **Master Theorem** is a ready made formula for the running time of most divide and conquer algorithms. It gives the answer in a few lines without long algebra.

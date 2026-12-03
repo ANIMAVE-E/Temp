@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recursion-backtracking-combinations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recursion-backtracking-combinations-1882f8bc799147424747.mp4)
+
+[![Video lesson](images/recursion-backtracking-combinations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recursion-backtracking-combinations-1882f8bc799147424747.mp4)
+
 ## Introduction
 
 A **combination** is a group of items picked from a bigger set where **order does not matter**. Picking 1 and then 2 gives the same group as picking 2 and then 1. So {1, 2} is counted only once.
@@ -699,9 +703,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Combinations](https://leetcode.com/problems/combinations/) | Medium |
-| 2 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium |
-| 3 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium |
-| 4 | [Subsets](https://leetcode.com/problems/subsets/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combinations.md) |
+| 2 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combination-sum.md) |
+| 3 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combination-sum-ii.md) |
+| 4 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/subsets.md) |

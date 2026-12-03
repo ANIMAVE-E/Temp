@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/fixed-size-window
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/fixed-size-window-29304fe9ef29201e5652.mp4)
+
+[![Video lesson](images/fixed-size-window/video-poster.webp)](https://media.algorithmxlr8.io/dsa/fixed-size-window-29304fe9ef29201e5652.mp4)
+
 ## Introduction
 
 A **fixed size window** is a block of exactly `k` neighbouring elements that slides through an array or string one step at a time. Its size never changes.
@@ -440,10 +444,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy |
-| 2 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium |
-| 3 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium |
-| 4 | [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
-| 5 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/maximum-average-subarray-i.md) |
+| 2 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/find-all-anagrams-in-a-string.md) |
+| 3 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/permutation-in-string.md) |
+| 4 | [Maximum Sum of Distinct Subarrays With Length K](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/maximum-sum-of-distinct-subarrays-with-length-k.md) |
+| 5 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/substring-with-concatenation-of-all-words.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-manacher-s-algorithm
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-manacher-s-algorithm-402b95034bdcfd0f9610.mp4)
+
+[![Video lesson](images/strings-manacher-s-algorithm/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-manacher-s-algorithm-402b95034bdcfd0f9610.mp4)
+
 ## Introduction
 
 **Manacher's algorithm** finds the longest palindromic substring of a string in **O(n)** time. A **palindrome** is a string that reads the same forwards and backwards, like `"level"` or `"abba"`.
@@ -749,7 +753,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium |
-| 2 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/longest-palindromic-substring.md) |
+| 2 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/palindromic-substrings.md) |

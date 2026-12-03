@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/which-language-for-dsa
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/which-language-for-dsa-e95587b07968b668654f.mp4)
+
+[![Video lesson](images/which-language-for-dsa/video-poster.webp)](https://media.algorithmxlr8.io/dsa/which-language-for-dsa-e95587b07968b668654f.mp4)
+
 ## Introduction
 
 Almost every beginner asks the same question before writing real code: **which programming language should I use for DSA?** DSA means **Data Structures and Algorithms**, the study of how to store data and how to solve problems with it step by step.

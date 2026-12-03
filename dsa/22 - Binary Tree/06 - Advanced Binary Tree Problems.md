@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/binary-tree-advanced
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/binary-tree-advanced-46713214e3456e3fc62f.mp4)
+
+[![Video lesson](images/binary-tree-advanced/video-poster.webp)](https://media.algorithmxlr8.io/dsa/binary-tree-advanced-46713214e3456e3fc62f.mp4)
+
 ## Introduction
 
 **Advanced binary tree problems** are the tree questions where one simple traversal is not enough. Each node has to collect answers from both children, or you must rebuild a tree, or you must walk it without any extra memory.
@@ -1463,8 +1467,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard |
-| 2 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium |
-| 3 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/serialize-and-deserialize-binary-tree.md) |
+| 2 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/lowest-common-ancestor-of-a-binary-tree.md) |
+| 3 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-maximum-path-sum.md) |

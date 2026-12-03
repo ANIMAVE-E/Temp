@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-tree-graph
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-tree-graph-b0a17f56999cf6b63205.mp4)
+
+[![Video lesson](images/dp-tree-graph/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-tree-graph-b0a17f56999cf6b63205.mp4)
+
 ## Introduction
 
 **Tree and graph DP** is dynamic programming where the subproblems live on the nodes of a tree or a graph. You already know array DP. There you fill `dp[i]` from smaller indices. Here you fill `dp[node]` from the nodes it depends on.
@@ -1095,8 +1099,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium |
-| 2 | [Binary Tree Cameras](https://leetcode.com/problems/binary-tree-cameras/) | Hard |
-| 3 | [Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [House Robber III](https://leetcode.com/problems/house-robber-iii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/house-robber-iii.md) |
+| 2 | [Binary Tree Cameras](https://leetcode.com/problems/binary-tree-cameras/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Tree/binary-tree-cameras.md) |
+| 3 | [Sum of Distances in Tree](https://leetcode.com/problems/sum-of-distances-in-tree/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/sum-of-distances-in-tree.md) |

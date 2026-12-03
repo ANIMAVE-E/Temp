@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-string
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-string-ed72785431b7c908557f.mp4)
+
+[![Video lesson](images/dp-string/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-string-ed72785431b7c908557f.mp4)
+
 ## Introduction
 
 **String DP** is dynamic programming where the table is indexed by positions in strings. **Dynamic programming** (DP) means you solve each small subproblem once, store its answer in a table and build bigger answers from the stored ones.
@@ -596,10 +600,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium |
-| 2 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium |
-| 3 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium |
-| 4 | [Word Break](https://leetcode.com/problems/word-break/) | Medium |
-| 5 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/longest-common-subsequence.md) |
+| 2 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/edit-distance.md) |
+| 3 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/decode-ways.md) |
+| 4 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/word-break.md) |
+| 5 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/wildcard-matching.md) |

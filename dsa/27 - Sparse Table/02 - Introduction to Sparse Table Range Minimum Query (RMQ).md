@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sparse-table-range-minimum-query-rmq
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sparse-table-range-minimum-query-rmq-8d906bea9af5eca9c058.mp4)
+
+[![Video lesson](images/sparse-table-range-minimum-query-rmq/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sparse-table-range-minimum-query-rmq-8d906bea9af5eca9c058.mp4)
+
 ## Introduction
 
 A **sparse table** is a table of precomputed answers. After a one time build it finds the smallest value between any two positions of an array in **O(1)** time. This question is called a **Range Minimum Query (RMQ)**.
@@ -534,7 +538,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard |
-| 2 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/sliding-window-maximum.md) |
+| 2 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/range-sum-query-immutable.md) |

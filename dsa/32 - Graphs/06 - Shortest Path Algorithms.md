@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-shortest-path
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-shortest-path-a15aa2e31aab20b5a2fa.mp4)
+
+[![Video lesson](images/graphs-shortest-path/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-shortest-path-a15aa2e31aab20b5a2fa.mp4)
+
 ## Introduction
 
 A **shortest path** is the cheapest way to go from one node of a graph to another. A **graph** is a set of **nodes** (also called vertices) joined by **edges**. Each edge can carry a number called its **weight**, such as a distance in km or a travel time.
@@ -1199,9 +1203,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium |
-| 2 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium |
-| 3 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium |
-| 4 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/network-delay-time.md) |
+| 2 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/cheapest-flights-within-k-stops.md) |
+| 3 | [Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/path-with-maximum-probability.md) |
+| 4 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/swim-in-rising-water.md) |

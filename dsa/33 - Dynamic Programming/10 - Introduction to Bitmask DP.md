@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-bitmask
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-bitmask-8a0b3da9fb6ec2d748f8.mp4)
+
+[![Video lesson](images/dp-bitmask/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-bitmask-8a0b3da9fb6ec2d748f8.mp4)
+
 ## Introduction
 
 **Bitmask DP** is dynamic programming where the state is a **set of items** stored inside one integer. Each bit of that integer says whether one item is in the set or not.
@@ -553,7 +557,7 @@ It also appears in grid problems where a mask stores which cells of a row are fi
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | Hard |
-| 2 | [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/shortest-path-visiting-all-nodes.md) |
+| 2 | [Fair Distribution of Cookies](https://leetcode.com/problems/fair-distribution-of-cookies/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/fair-distribution-of-cookies.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/programming-number-problems
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/programming-number-problems-82455f2b38d0029c9e50.mp4)
+
+[![Video lesson](images/programming-number-problems/video-poster.webp)](https://media.algorithmxlr8.io/dsa/programming-number-problems-82455f2b38d0029c9e50.mp4)
+
 ## Introduction
 
 **Number problems** are small exercises where the input is a whole number and you answer a question about it. The question may be about its digits, its divisors or a total built from it.
@@ -1819,10 +1823,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy |
-| 2 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy |
-| 3 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy |
-| 4 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy |
-| 5 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/palindrome-number.md) |
+| 2 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/happy-number.md) |
+| 3 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/power-of-three.md) |
+| 4 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/ugly-number.md) |
+| 5 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/count-primes.md) |

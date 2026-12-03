@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/bst-ordered-set-avl-tree
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/bst-ordered-set-avl-tree-f865bd361d2e0d9b0543.mp4)
+
+[![Video lesson](images/bst-ordered-set-avl-tree/video-poster.webp)](https://media.algorithmxlr8.io/dsa/bst-ordered-set-avl-tree-f865bd361d2e0d9b0543.mp4)
+
 ## Introduction
 
 An **AVL tree** is a binary search tree that keeps itself balanced after every insert and delete. It is named after Adelson-Velsky and Landis, who described it in 1962.
@@ -927,7 +931,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | Medium |
-| 2 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/balance-a-binary-search-tree.md) |
+| 2 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/convert-sorted-array-to-binary-search-tree.md) |

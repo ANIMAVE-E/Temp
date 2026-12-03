@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-convex-hull
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-convex-hull-ed1a001aa2d0d10a904e.mp4)
+
+[![Video lesson](images/maths-geometry-convex-hull/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-convex-hull-ed1a001aa2d0d10a904e.mp4)
+
 ## Introduction
 
 The **convex hull** of a set of points is the smallest convex shape that holds all of them. A shape is **convex** when it has no dents. Its border only ever bends one way as you walk around it.
@@ -574,6 +578,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Erect the Fence](https://leetcode.com/problems/erect-the-fence/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/erect-the-fence.md) |

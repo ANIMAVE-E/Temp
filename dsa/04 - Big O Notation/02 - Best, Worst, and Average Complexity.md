@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/best-worst-average-complexity
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/best-worst-average-complexity-7b85291ccbff5ae5d405.mp4)
+
+[![Video lesson](images/best-worst-average-complexity/video-poster.webp)](https://media.algorithmxlr8.io/dsa/best-worst-average-complexity-7b85291ccbff5ae5d405.mp4)
+
 ## Introduction
 
 **Best case**, **worst case** and **average case** describe how many steps an algorithm takes on its luckiest input, its unluckiest input and a typical input. All three use inputs of the same size.

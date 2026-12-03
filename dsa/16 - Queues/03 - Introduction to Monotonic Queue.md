@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/monotonic-queue-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/monotonic-queue-introduction-ba3b671395b98f20d410.mp4)
+
+[![Video lesson](images/monotonic-queue-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/monotonic-queue-introduction-ba3b671395b98f20d410.mp4)
+
 ## Introduction
 
 A **monotonic queue** is a queue that keeps its values in sorted order at all times. It is built on a **deque**, a queue you can add to or remove from at both ends. It gives you the biggest or smallest value of a moving window in O(1).
@@ -588,9 +592,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium |
-| 2 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
-| 3 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard |
-| 4 | [Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Jump Game VI](https://leetcode.com/problems/jump-game-vi/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/jump-game-vi.md) |
+| 2 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.md) |
+| 3 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/sliding-window-maximum.md) |
+| 4 | [Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Queues/max-value-of-equation.md) |

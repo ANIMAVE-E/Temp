@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-prime-factorization
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-prime-factorization-99239cbd411a3cd709ac.mp4)
+
+[![Video lesson](images/maths-geometry-prime-factorization/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-prime-factorization-99239cbd411a3cd709ac.mp4)
+
 ## Introduction
 
 **Prime factorization** means writing a number as a product of prime numbers. For example, 60 = 2 × 2 × 3 × 5. A **prime** is a whole number greater than 1 whose only divisors are 1 and itself, like 2, 3, 5 and 7.
@@ -612,8 +616,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium |
-| 2 | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/) | Medium |
-| 3 | [Count Ways to Make Array With Product](https://leetcode.com/problems/count-ways-to-make-array-with-product/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/ugly-number-ii.md) |
+| 2 | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/super-ugly-number.md) |
+| 3 | [Count Ways to Make Array With Product](https://leetcode.com/problems/count-ways-to-make-array-with-product/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/count-ways-to-make-array-with-product.md) |

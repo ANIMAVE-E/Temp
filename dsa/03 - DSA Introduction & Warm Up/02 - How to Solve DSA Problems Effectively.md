@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/how-to-solve-dsa-problems
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/how-to-solve-dsa-problems-a39e2105bd03249aa114.mp4)
+
+[![Video lesson](images/how-to-solve-dsa-problems/video-poster.webp)](https://media.algorithmxlr8.io/dsa/how-to-solve-dsa-problems-a39e2105bd03249aa114.mp4)
+
 ## Introduction
 
 Solving a DSA problem is a skill you build with a **process**: a fixed set of steps you follow every time. It is not a talent you are born with.

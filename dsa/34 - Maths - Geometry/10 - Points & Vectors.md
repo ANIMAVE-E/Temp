@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-points-vectors
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-points-vectors-4766c221d6e189026970.mp4)
+
+[![Video lesson](images/maths-geometry-points-vectors/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-points-vectors-4766c221d6e189026970.mp4)
+
 ## Introduction
 
 A **point** is a place on a flat grid, written as (x, y). A **vector** is an arrow that says how far to move along x and how far to move along y.
@@ -628,8 +632,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Valid Boomerang](https://leetcode.com/problems/valid-boomerang/) | Easy |
-| 2 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy |
-| 3 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Valid Boomerang](https://leetcode.com/problems/valid-boomerang/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/valid-boomerang.md) |
+| 2 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/check-if-it-is-a-straight-line.md) |
+| 3 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/max-points-on-a-line.md) |

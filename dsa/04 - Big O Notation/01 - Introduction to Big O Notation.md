@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/big-o-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/big-o-introduction-c0a1ec31958f01ff02db.mp4)
+
+[![Video lesson](images/big-o-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/big-o-introduction-c0a1ec31958f01ff02db.mp4)
+
 ## Introduction
 
 **Big O notation** is a short way to say how the work done by an algorithm grows when its input gets bigger.

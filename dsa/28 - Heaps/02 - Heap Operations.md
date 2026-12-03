@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-basic-usage
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-basic-usage-8e546efa9f5a4999f38b.mp4)
+
+[![Video lesson](images/heaps-basic-usage/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-basic-usage-8e546efa9f5a4999f38b.mp4)
+
 ## Introduction
 
 A **heap** is a tree stored inside an array. It always keeps the smallest value (or the largest) at the top, so you can read it instantly. This doc teaches the four operations you run on it: **insert**, **extract min**, **peek** and **build heap**.
@@ -881,8 +885,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium |
-| 2 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium |
-| 3 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/furthest-building-you-can-reach.md) |
+| 2 | [Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/single-threaded-cpu.md) |
+| 3 | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/process-tasks-using-servers.md) |

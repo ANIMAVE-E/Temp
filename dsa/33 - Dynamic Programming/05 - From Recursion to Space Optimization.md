@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-recursion-to-space-optimization
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-recursion-to-space-optimization-53b53937934195b2c434.mp4)
+
+[![Video lesson](images/dp-recursion-to-space-optimization/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-recursion-to-space-optimization-53b53937934195b2c434.mp4)
+
 ## Introduction
 
 **Dynamic programming** (DP) means solving a big problem by reusing the answers of smaller problems that repeat. Almost every DP problem can be solved by walking the same four stages. You start from a slow recursion and end with fast code that uses almost no memory.

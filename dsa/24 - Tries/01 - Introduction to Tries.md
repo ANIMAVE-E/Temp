@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/tries-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/tries-introduction-d258d830a7ca01cec495.mp4)
+
+[![Video lesson](images/tries-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/tries-introduction-d258d830a7ca01cec495.mp4)
+
 ## Introduction
 
 A **trie** is a tree that stores words one letter at a time. Each node holds one letter. A word is the path from the top node down to the node of its last letter.
@@ -951,11 +955,11 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium |
-| 2 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium |
-| 3 | [Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | Medium |
-| 4 | [Longest Word in Dictionary](https://leetcode.com/problems/longest-word-in-dictionary/) | Medium |
-| 5 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | Medium |
-| 6 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Tries/implement-trie-prefix-tree.md) |
+| 2 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Tries/design-add-and-search-words-data-structure.md) |
+| 3 | [Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Tries/search-suggestions-system.md) |
+| 4 | [Longest Word in Dictionary](https://leetcode.com/problems/longest-word-in-dictionary/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Tries/longest-word-in-dictionary.md) |
+| 5 | [Maximum XOR of Two Numbers in an Array](https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/maximum-xor-of-two-numbers-in-an-array.md) |
+| 6 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/word-search-ii.md) |

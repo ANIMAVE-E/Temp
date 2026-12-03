@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-minimum-spanning-tree-prim
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-minimum-spanning-tree-prim-bc14514e533992d05dd9.mp4)
+
+[![Video lesson](images/graphs-minimum-spanning-tree-prim/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-minimum-spanning-tree-prim-bc14514e533992d05dd9.mp4)
+
 ## Introduction
 
 **Prim algorithm** builds a **minimum spanning tree** of a weighted graph. That is the cheapest set of edges that still connects every node.
@@ -595,7 +599,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium |
-| 2 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/min-cost-to-connect-all-points.md) |
+| 2 | [Connecting Cities With Minimum Cost](https://leetcode.com/problems/connecting-cities-with-minimum-cost/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/connecting-cities-with-minimum-cost.md) |

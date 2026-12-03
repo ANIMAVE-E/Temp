@@ -2,6 +2,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/fenwick-tree-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/fenwick-tree-introduction-edbb88ccdde53b75f226.mp4)
+
+[![Video lesson](images/fenwick-tree-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/fenwick-tree-introduction-edbb88ccdde53b75f226.mp4)
+
 ## Introduction
 
 A **Fenwick tree** is an array of partial sums that lets you change one value and get a prefix sum, both in O(log n). It is also called a **Binary Indexed Tree**, or **BIT** for short.

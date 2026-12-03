@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-programming-matrix-chain-multiplication
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-programming-matrix-chain-multiplication-df2562ba77b58c019597.mp4)
+
+[![Video lesson](images/dynamic-programming-matrix-chain-multiplication/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-programming-matrix-chain-multiplication-df2562ba77b58c019597.mp4)
+
 ## Introduction
 
 **Matrix Chain Multiplication** (MCM) asks one question. You have a chain of matrices to multiply. In which order should you multiply them so that the total work is the smallest?
@@ -527,8 +531,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | Hard |
-| 2 | [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | Medium |
-| 3 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/minimum-cost-to-merge-stones.md) |
+| 2 | [Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/minimum-score-triangulation-of-polygon.md) |
+| 3 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/burst-balloons.md) |

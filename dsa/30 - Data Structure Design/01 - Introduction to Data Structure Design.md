@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/data-structure-design-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/data-structure-design-introduction-f4361c2ff8467a23545f.mp4)
+
+[![Video lesson](images/data-structure-design-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/data-structure-design-introduction-f4361c2ff8467a23545f.mp4)
+
 ## Introduction
 
 In a **data structure design** problem you build your own class that supports a set of operations. Each operation must run within a given time, and you meet those times by combining structures you already know.
@@ -1761,13 +1765,13 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium |
-| 2 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium |
-| 3 | [Snapshot Array](https://leetcode.com/problems/snapshot-array/) | Medium |
-| 4 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium |
-| 5 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium |
-| 6 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium |
-| 7 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | Medium |
-| 8 | [Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/design-browser-history.md) |
+| 2 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Binary%20Search/time-based-key-value-store.md) |
+| 3 | [Snapshot Array](https://leetcode.com/problems/snapshot-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/snapshot-array.md) |
+| 4 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/design-twitter.md) |
+| 5 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/lru-cache.md) |
+| 6 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Data%20Structure%20Design/insert-delete-getrandom-o1.md) |
+| 7 | [Design a Food Rating System](https://leetcode.com/problems/design-a-food-rating-system/) | Medium | — |
+| 8 | [Maximum Frequency Stack](https://leetcode.com/problems/maximum-frequency-stack/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/maximum-frequency-stack.md) |

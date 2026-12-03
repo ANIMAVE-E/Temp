@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/arrays-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/arrays-introduction-421fd33b99534c20b663.mp4)
+
+[![Video lesson](images/arrays-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/arrays-introduction-421fd33b99534c20b663.mp4)
+
 ## Introduction
 
 An **array** is a list of values of the same type stored one after another in memory. Each value has a number called its **index**, and you use that number to reach it.
@@ -965,15 +969,15 @@ Reach for an array when you see these signals.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy |
-| 2 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy |
-| 3 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy |
-| 4 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy |
-| 5 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium |
-| 6 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium |
-| 7 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Medium |
-| 8 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | Medium |
-| 9 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium |
-| 10 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/move-zeroes.md) |
+| 2 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/majority-element.md) |
+| 3 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Two%20Pointers/remove-duplicates-from-sorted-array.md) |
+| 4 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/best-time-to-buy-and-sell-stock.md) |
+| 5 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/rotate-array.md) |
+| 6 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/product-of-array-except-self.md) |
+| 7 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Greedy/best-time-to-buy-and-sell-stock-ii.md) |
+| 8 | [Number of Zero-Filled Subarrays](https://leetcode.com/problems/number-of-zero-filled-subarrays/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/number-of-zero-filled-subarrays.md) |
+| 9 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/increasing-triplet-subsequence.md) |
+| 10 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/first-missing-positive.md) |

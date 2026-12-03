@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/two-pointers-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/two-pointers-introduction-8dfbea1870ef2ba64939.mp4)
+
+[![Video lesson](images/two-pointers-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/two-pointers-introduction-8dfbea1870ef2ba64939.mp4)
+
 ## Introduction
 
 **Two pointers** is a technique where you keep two index variables on one array or string and move them by a simple rule. One pass with two pointers replaces a pair of nested loops.
@@ -600,10 +604,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy |
-| 2 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium |
-| 3 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium |
-| 4 | [3Sum](https://leetcode.com/problems/3sum/) | Medium |
-| 5 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Two%20Pointers/merge-sorted-array.md) |
+| 2 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Two%20Pointers/two-sum-ii-input-array-is-sorted.md) |
+| 3 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Two%20Pointers/container-with-most-water.md) |
+| 4 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | — |
+| 5 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Arrays/trapping-rain-water.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-distance-slope
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-distance-slope-4f4893179671f606becb.mp4)
+
+[![Video lesson](images/maths-geometry-distance-slope/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-distance-slope-4f4893179671f606becb.mp4)
+
 ## Introduction
 
 **Distance** tells you how far apart two points are. **Slope** tells you how steep the straight line through them is.
@@ -730,8 +734,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy |
-| 2 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium |
-| 3 | [Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/largest-triangle-area.md) |
+| 2 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/k-closest-points-to-origin.md) |
+| 3 | [Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-time-visiting-all-points.md) |

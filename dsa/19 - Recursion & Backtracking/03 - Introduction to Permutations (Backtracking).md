@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/recursion-backtracking-permutations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/recursion-backtracking-permutations-6a73ec3eaeb181fa3438.mp4)
+
+[![Video lesson](images/recursion-backtracking-permutations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/recursion-backtracking-permutations-6a73ec3eaeb181fa3438.mp4)
+
 ## Introduction
 
 A **permutation** is one arrangement of all the items of a collection in some order. The numbers 1, 2 and 3 have six of them: 1 2 3, 1 3 2, 2 1 3, 2 3 1, 3 1 2 and 3 2 1.
@@ -965,8 +969,8 @@ Two problems sound similar but need a different tool. **Next Permutation**, Leet
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Permutations](https://leetcode.com/problems/permutations/) | Medium |
-| 2 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium |
-| 3 | [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/permutations.md) |
+| 2 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/permutations-ii.md) |
+| 3 | [Letter Case Permutation](https://leetcode.com/problems/letter-case-permutation/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/letter-case-permutation.md) |

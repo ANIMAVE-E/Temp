@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dynamic-size-window
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dynamic-size-window-2bbc21344924b8fc7d6c.mp4)
+
+[![Video lesson](images/dynamic-size-window/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dynamic-size-window-2bbc21344924b8fc7d6c.mp4)
+
 ## Introduction
 
 A **dynamic size window** is a sliding window whose size is not given to you. It grows and shrinks on its own as you walk through the array, based on a rule such as "the sum must stay at most 9".
@@ -543,10 +547,10 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium |
-| 2 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium |
-| 3 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium |
-| 4 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium |
-| 5 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/longest-substring-without-repeating-characters.md) |
+| 2 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/longest-repeating-character-replacement.md) |
+| 3 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/minimum-size-subarray-sum.md) |
+| 4 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sliding%20Window/max-consecutive-ones-iii.md) |
+| 5 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/minimum-window-substring.md) |

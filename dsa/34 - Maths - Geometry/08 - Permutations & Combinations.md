@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-permutations-combinations
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-permutations-combinations-cdc8f028f769a22d9dd9.mp4)
+
+[![Video lesson](images/maths-geometry-permutations-combinations/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-permutations-combinations-cdc8f028f769a22d9dd9.mp4)
+
 ## Introduction
 
 **Permutations and combinations** are the two basic ways of counting. A **permutation** counts arrangements, where the order of the items matters. A **combination** counts selections, where only the group matters.
@@ -791,8 +795,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Permutations](https://leetcode.com/problems/permutations/) | Medium |
-| 2 | [Combinations](https://leetcode.com/problems/combinations/) | Medium |
-| 3 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/permutations.md) |
+| 2 | [Combinations](https://leetcode.com/problems/combinations/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combinations.md) |
+| 3 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/unique-paths.md) |

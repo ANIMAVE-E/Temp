@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/bst-ordered-set-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/bst-ordered-set-introduction-e8eae2db321257f852bd.mp4)
+
+[![Video lesson](images/bst-ordered-set-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/bst-ordered-set-introduction-e8eae2db321257f852bd.mp4)
+
 ## Introduction
 
 A **binary search tree (BST)** is a tree where every node keeps smaller values on its left and bigger values on its right. Because of this one rule the values always stay in sorted order.
@@ -1096,9 +1100,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | Medium |
-| 2 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium |
-| 3 | [My Calendar II](https://leetcode.com/problems/my-calendar-ii/) | Medium |
-| 4 | [Stock Price Fluctuation](https://leetcode.com/problems/stock-price-fluctuation/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/trim-a-binary-search-tree.md) |
+| 2 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/my-calendar-i.md) |
+| 3 | [My Calendar II](https://leetcode.com/problems/my-calendar-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/my-calendar-ii.md) |
+| 4 | [Stock Price Fluctuation](https://leetcode.com/problems/stock-price-fluctuation/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/stock-price-fluctuation.md) |

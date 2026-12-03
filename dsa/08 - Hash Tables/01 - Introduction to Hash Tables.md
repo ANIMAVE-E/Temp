@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/hash-table-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/hash-table-introduction-f674ce6fbd890ca01f84.mp4)
+
+[![Video lesson](images/hash-table-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/hash-table-introduction-f674ce6fbd890ca01f84.mp4)
+
 ## Introduction
 
 A **hash table** stores data as **key → value** pairs. You put a value in with a key, and later you get it back with the same key in about one step.
@@ -901,18 +905,18 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy |
-| 2 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Easy |
-| 3 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy |
-| 4 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy |
-| 5 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy |
-| 6 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy |
-| 7 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium |
-| 8 | [Encode and Decode TinyURL](https://leetcode.com/problems/encode-and-decode-tinyurl/) | Medium |
-| 9 | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | Medium |
-| 10 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium |
-| 11 | [Split Array into Consecutive Subsequences](https://leetcode.com/problems/split-array-into-consecutive-subsequences/) | Medium |
-| 12 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences/) | Medium |
-| 13 | [Number of Good Ways to Split a String](https://leetcode.com/problems/number-of-good-ways-to-split-a-string/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/design-hashmap.md) |
+| 2 | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/maximum-number-of-balloons.md) |
+| 3 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/number-of-good-pairs.md) |
+| 4 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/isomorphic-strings.md) |
+| 5 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/ransom-note.md) |
+| 6 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/contains-duplicate-ii.md) |
+| 7 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/group-anagrams.md) |
+| 8 | [Encode and Decode TinyURL](https://leetcode.com/problems/encode-and-decode-tinyurl/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/encode-and-decode-tinyurl.md) |
+| 9 | [Reorganize String](https://leetcode.com/problems/reorganize-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/reorganize-string.md) |
+| 10 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/longest-consecutive-sequence.md) |
+| 11 | [Split Array into Consecutive Subsequences](https://leetcode.com/problems/split-array-into-consecutive-subsequences/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/split-array-into-consecutive-subsequences.md) |
+| 12 | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/number-of-matching-subsequences.md) |
+| 13 | [Number of Good Ways to Split a String](https://leetcode.com/problems/number-of-good-ways-to-split-a-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Hash%20Tables/number-of-good-ways-to-split-a-string.md) |

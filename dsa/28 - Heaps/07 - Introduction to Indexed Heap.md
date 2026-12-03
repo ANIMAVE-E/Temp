@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/heaps-indexed-heap
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/heaps-indexed-heap-9afe3b5c2aacf84414d9.mp4)
+
+[![Video lesson](images/heaps-indexed-heap/video-poster.webp)](https://media.algorithmxlr8.io/dsa/heaps-indexed-heap-9afe3b5c2aacf84414d9.mp4)
+
 ## Introduction
 
 An **indexed heap** is a normal binary heap with one extra array. That array remembers where every element sits inside the heap right now. It is also called an **indexed priority queue**.
@@ -1887,8 +1891,8 @@ All of these are also accepted with lazy deletion on a built in heap. Knowing th
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium |
-| 2 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium |
-| 3 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/network-delay-time.md) |
+| 2 | [Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Heaps/path-with-minimum-effort.md) |
+| 3 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/swim-in-rising-water.md) |

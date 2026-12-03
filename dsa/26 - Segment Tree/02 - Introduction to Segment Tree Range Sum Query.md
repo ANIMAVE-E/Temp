@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/segment-tree-range-sum-query
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/segment-tree-range-sum-query-3e5622f6df80d7573a14.mp4)
+
+[![Video lesson](images/segment-tree-range-sum-query/video-poster.webp)](https://media.algorithmxlr8.io/dsa/segment-tree-range-sum-query-3e5622f6df80d7573a14.mp4)
+
 ## Introduction
 
 A **segment tree** is a binary tree built over an array. Each **leaf** (a node with no children) holds one array element. Every other node holds the **sum** of a range of elements, which is the sum of everything below it.
@@ -578,7 +582,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium |
-| 2 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-mutable.md) |
+| 2 | [Range Sum Query 2D - Mutable](https://leetcode.com/problems/range-sum-query-2d-mutable/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Fenwick%20Tree%20Binary%20Indexed%20Tree/range-sum-query-2d-mutable.md) |

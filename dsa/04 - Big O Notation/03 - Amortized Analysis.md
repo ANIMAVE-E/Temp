@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/amortized-analysis
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/amortized-analysis-d0da015ee3785d54d3d3.mp4)
+
+[![Video lesson](images/amortized-analysis/video-poster.webp)](https://media.algorithmxlr8.io/dsa/amortized-analysis-d0da015ee3785d54d3d3.mp4)
+
 ## Introduction
 
 **Amortized analysis** finds the average cost of one operation over a long sequence of operations, when most operations are cheap and only a few are expensive.

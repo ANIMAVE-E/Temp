@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-strongly-connected-components
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-strongly-connected-components-e1f01310b3af5f2156e3.mp4)
+
+[![Video lesson](images/graphs-strongly-connected-components/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-strongly-connected-components-e1f01310b3af5f2156e3.mp4)
+
 ## Introduction
 
 A **strongly connected component** (SCC) is a group of nodes in a directed graph where every node can reach every other node of the group by following the arrows.
@@ -871,7 +875,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium |
-| 2 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/course-schedule.md) |
+| 2 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/course-schedule-ii.md) |

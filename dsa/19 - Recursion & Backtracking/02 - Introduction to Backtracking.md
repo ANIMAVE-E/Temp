@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/backtracking-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/backtracking-introduction-59cedb523498f84c03a7.mp4)
+
+[![Video lesson](images/backtracking-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/backtracking-introduction-59cedb523498f84c03a7.mp4)
+
 ## Introduction
 
 **Backtracking** is a way to solve problems by building an answer one choice at a time. When a choice leads to a dead end, you undo it and try the next choice.
@@ -766,13 +770,13 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium |
-| 2 | [Permutations](https://leetcode.com/problems/permutations/) | Medium |
-| 3 | [Subsets](https://leetcode.com/problems/subsets/) | Medium |
-| 4 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium |
-| 5 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium |
-| 6 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium |
-| 7 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium |
-| 8 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/generate-parentheses.md) |
+| 2 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/permutations.md) |
+| 3 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/subsets.md) |
+| 4 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combination-sum.md) |
+| 5 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/combination-sum-ii.md) |
+| 6 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/letter-combinations-of-a-phone-number.md) |
+| 7 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/palindrome-partitioning.md) |
+| 8 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Recursion%20And%20Backtracking/n-queens.md) |

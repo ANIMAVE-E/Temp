@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/bit-manipulation-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/bit-manipulation-introduction-cda000b6114767662a09.mp4)
+
+[![Video lesson](images/bit-manipulation-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/bit-manipulation-introduction-cda000b6114767662a09.mp4)
+
 ## Introduction
 
 **Bit manipulation** means working directly on the **bits** of a number. A bit is a single binary digit, 0 or 1. Every integer in a computer is stored as a row of bits.
@@ -908,12 +912,12 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Single Number](https://leetcode.com/problems/single-number/) | Easy |
-| 2 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy |
-| 3 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy |
-| 4 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy |
-| 5 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | Medium |
-| 6 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium |
-| 7 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/single-number.md) |
+| 2 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/number-of-1-bits.md) |
+| 3 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/counting-bits.md) |
+| 4 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/reverse-bits.md) |
+| 5 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/bitwise-and-of-numbers-range.md) |
+| 6 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/single-number-iii.md) |
+| 7 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bit%20Manipulation/sum-of-two-integers.md) |

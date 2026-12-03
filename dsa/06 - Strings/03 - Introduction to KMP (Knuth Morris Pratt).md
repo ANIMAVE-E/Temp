@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-kmp-knuth-morris-pratt
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-kmp-knuth-morris-pratt-b2f5970f87de3a821ee8.mp4)
+
+[![Video lesson](images/strings-kmp-knuth-morris-pratt/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-kmp-knuth-morris-pratt-b2f5970f87de3a821ee8.mp4)
+
 ## Introduction
 
 **KMP (Knuth Morris Pratt)** is a string matching algorithm. It finds every place where a short string called the **pattern** appears inside a longer string called the **text**. It runs in **O(n + m)** time, where n is the length of the text and m is the length of the pattern.
@@ -677,9 +681,9 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
-| 2 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard |
-| 3 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy |
-| 4 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/find-the-index-of-the-first-occurrence-in-a-string.md) |
+| 2 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/shortest-palindrome.md) |
+| 3 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/repeated-substring-pattern.md) |
+| 4 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/longest-happy-prefix.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-suffix-array
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-suffix-array-cc87affef7747eeb5ec7.mp4)
+
+[![Video lesson](images/strings-suffix-array/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-suffix-array-cc87affef7747eeb5ec7.mp4)
+
 ## Introduction
 
 A **suffix array** is a list of the starting positions of every suffix of a string, arranged so that the suffixes they point to are in sorted order.
@@ -895,6 +899,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Longest Duplicate Substring](https://leetcode.com/problems/longest-duplicate-substring/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/longest-duplicate-substring.md) |

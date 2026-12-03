@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-network-flow
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-network-flow-c4b6b08ba10bd9f0a418.mp4)
+
+[![Video lesson](images/graphs-network-flow/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-network-flow-c4b6b08ba10bd9f0a418.mp4)
+
 ## Introduction
 
 **Network flow** is about sending as much of something as possible through a network where every link has a limit.
@@ -609,6 +613,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/maximum-students-taking-exam.md) |

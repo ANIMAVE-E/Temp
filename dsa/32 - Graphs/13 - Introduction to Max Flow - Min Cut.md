@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/graphs-max-flow-min-cut
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/graphs-max-flow-min-cut-208485a5183fa4ea6e48.mp4)
+
+[![Video lesson](images/graphs-max-flow-min-cut/video-poster.webp)](https://media.algorithmxlr8.io/dsa/graphs-max-flow-min-cut-208485a5183fa4ea6e48.mp4)
+
 ## Introduction
 
 The **max flow min cut theorem** says that the most you can send from a source to a sink in a network is exactly equal to the cheapest way to cut the source off from the sink.
@@ -784,6 +788,6 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Graphs/maximum-students-taking-exam.md) |

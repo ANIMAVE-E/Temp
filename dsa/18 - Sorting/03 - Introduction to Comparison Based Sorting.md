@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/sorting-comparison-based
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/sorting-comparison-based-c9335ada1de991ad5e20.mp4)
+
+[![Video lesson](images/sorting-comparison-based/video-poster.webp)](https://media.algorithmxlr8.io/dsa/sorting-comparison-based-c9335ada1de991ad5e20.mp4)
+
 ## Introduction
 
 A **comparison based sort** puts items in order by asking one question again and again: is this item smaller than that one? It never looks inside a value. It only compares two items at a time.
@@ -686,8 +690,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Sort an Array (Merge Sort)](https://leetcode.com/problems/sort-an-array/) | Medium |
-| 2 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium |
-| 3 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Sort an Array (Merge Sort)](https://leetcode.com/problems/sort-an-array/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Divide%20And%20Conquer/sort-an-array.md) |
+| 2 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Linked%20List/sort-list.md) |
+| 3 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/reverse-pairs.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-meet-in-the-middle
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-meet-in-the-middle-45baded9e2a186ea2ac4.mp4)
+
+[![Video lesson](images/advanced-topics-meet-in-the-middle/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-meet-in-the-middle-45baded9e2a186ea2ac4.mp4)
+
 ## Introduction
 
 **Meet in the middle** is a technique for search problems that try every subset of a set. You split the items into two halves, solve each half on its own and then join the two partial answers.
@@ -683,8 +687,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
-| 2 | [Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/) | Hard |
-| 3 | [Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Partition Array Into Two Arrays to Minimize Sum Difference](https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/partition-array-into-two-arrays-to-minimize-sum-difference.md) |
+| 2 | [Closest Subsequence Sum](https://leetcode.com/problems/closest-subsequence-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/closest-subsequence-sum.md) |
+| 3 | [Split Array With Same Average](https://leetcode.com/problems/split-array-with-same-average/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Advanced%20Topics/split-array-with-same-average.md) |

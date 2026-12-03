@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-tabulation
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-tabulation-b6cdbb0a12063c789880.mp4)
+
+[![Video lesson](images/dp-tabulation/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-tabulation-b6cdbb0a12063c789880.mp4)
+
 ## Introduction
 
 **Tabulation** is a way to write dynamic programming with plain loops. You solve the smallest subproblems first and store each answer in a table. Then you use those stored answers to build bigger ones until you reach the answer to the whole problem.

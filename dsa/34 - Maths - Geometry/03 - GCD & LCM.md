@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/maths-geometry-gcd-lcm
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/maths-geometry-gcd-lcm-a0533fdd6c8c1716389a.mp4)
+
+[![Video lesson](images/maths-geometry-gcd-lcm/video-poster.webp)](https://media.algorithmxlr8.io/dsa/maths-geometry-gcd-lcm-a0533fdd6c8c1716389a.mp4)
+
 ## Introduction
 
 The **GCD** (greatest common divisor) of two numbers is the largest number that divides both of them exactly. The **LCM** (least common multiple) is the smallest positive number that both of them divide into.
@@ -527,8 +531,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy |
-| 2 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy |
-| 3 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/greatest-common-divisor-of-strings.md) |
+| 2 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/find-greatest-common-divisor-of-array.md) |
+| 3 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Maths%20Geometry/minimum-common-value.md) |

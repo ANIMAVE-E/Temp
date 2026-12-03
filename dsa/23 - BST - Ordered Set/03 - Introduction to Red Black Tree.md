@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/bst-ordered-set-red-black-tree
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/bst-ordered-set-red-black-tree-82133e5af629a6d20203.mp4)
+
+[![Video lesson](images/bst-ordered-set-red-black-tree/video-poster.webp)](https://media.algorithmxlr8.io/dsa/bst-ordered-set-red-black-tree-82133e5af629a6d20203.mp4)
+
 ## Introduction
 
 A **red black tree** is a binary search tree where every node also stores a colour, red or black. A few simple colour rules stop the tree from ever growing too tall.
@@ -1109,8 +1113,8 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard |
-| 2 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard |
-| 3 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/count-of-smaller-numbers-after-self.md) |
+| 2 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/contains-duplicate-iii.md) |
+| 3 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/my-calendar-i.md) |

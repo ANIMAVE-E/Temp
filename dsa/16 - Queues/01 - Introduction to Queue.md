@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/queue-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/queue-introduction-48bd43a6a293172486ac.mp4)
+
+[![Video lesson](images/queue-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/queue-introduction-48bd43a6a293172486ac.mp4)
+
 ## Introduction
 
 A **queue** is a linear data structure that hands out items in the same order they came in. The first item to join is the first item to leave.

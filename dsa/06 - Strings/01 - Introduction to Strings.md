@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/strings-introduction
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/strings-introduction-1894a0c28004a82f969e.mp4)
+
+[![Video lesson](images/strings-introduction/video-poster.webp)](https://media.algorithmxlr8.io/dsa/strings-introduction-1894a0c28004a82f969e.mp4)
+
 ## Introduction
 
 A **string** is a sequence of characters stored one after another in memory. A word, a sentence and a whole file of text are all strings. A **character** is one letter, digit, space or symbol.
@@ -949,11 +953,11 @@ Any problem with text input is a string problem. These signals tell you which to
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy |
-| 2 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy |
-| 3 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy |
-| 4 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium |
-| 5 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium |
-| 6 | [Guess the Word](https://leetcode.com/problems/guess-the-word/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/is-subsequence.md) |
+| 2 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dsa%20Foundation/valid-palindrome.md) |
+| 3 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/longest-common-prefix.md) |
+| 4 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dsa%20Foundation/zigzag-conversion.md) |
+| 5 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/reverse-words-in-a-string.md) |
+| 6 | [Guess the Word](https://leetcode.com/problems/guess-the-word/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Strings/guess-the-word.md) |

@@ -4,6 +4,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/dp-digit
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/dp-digit-c52ded9d70730b893f9e.mp4)
+
+[![Video lesson](images/dp-digit/video-poster.webp)](https://media.algorithmxlr8.io/dsa/dp-digit-c52ded9d70730b893f9e.mp4)
+
 ## Introduction
 
 **Digit DP** is a way to count the numbers up to some limit whose digits follow a rule. Instead of checking every number one by one, you build numbers one digit at a time and count the valid ones in groups.
@@ -722,7 +726,7 @@ Look for these signals in the problem statement.
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | Hard |
-| 2 | [Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Coding%20Foundations/number-of-digit-one.md) |
+| 2 | [Numbers At Most N Given Digit Set](https://leetcode.com/problems/numbers-at-most-n-given-digit-set/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Dynamic%20Programming/numbers-at-most-n-given-digit-set.md) |

@@ -6,6 +6,10 @@
 
 Source: https://algorithmxlr8.io/dsa-topic/advanced-topics-treap
 
+🎬 Video lesson: [watch the animation](https://media.algorithmxlr8.io/dsa/advanced-topics-treap-16d5d8c8ece10e695a25.mp4)
+
+[![Video lesson](images/advanced-topics-treap/video-poster.webp)](https://media.algorithmxlr8.io/dsa/advanced-topics-treap-16d5d8c8ece10e695a25.mp4)
+
 ## Introduction
 
 A **treap** is a binary search tree that keeps itself balanced with the help of random numbers. Its name joins two words: **tree** and **heap**.
@@ -933,8 +937,8 @@ Classic problems a treap solves:
 
 ## Related Problems
 
-| # | Problem | Difficulty |
-|---|---|---|
-| 1 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard |
-| 2 | [Range Module](https://leetcode.com/problems/range-module/) | Hard |
-| 3 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard |
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+| 1 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Sorting/count-of-smaller-numbers-after-self.md) |
+| 2 | [Range Module](https://leetcode.com/problems/range-module/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Bst%20Ordered%20Set/range-module.md) |
+| 3 | [Count of Range Sum](https://leetcode.com/problems/count-of-range-sum/) | Hard | [Solution](../../DSA%20Practice/00%20-%20Problem%20Solutions/Prefix%20Sum/count-of-range-sum.md) |
