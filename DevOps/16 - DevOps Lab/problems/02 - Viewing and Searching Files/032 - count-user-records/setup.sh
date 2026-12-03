@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Setup for DevOps Lab problem: Count the Lines in a File
+# Usage: ./setup.sh [HOME_DIR]   (default: $HOME). It fills HOME_DIR with the starting files.
+set -euo pipefail
+H="${1:-$HOME}"
+NOW=$(date +%s)
+mkdir -p "$H"
+cd "$H"
+
+mkdir -p 'data'
+mkdir -p "$(dirname 'data/users.txt')"
+base64 -d > 'data/users.txt' <<'__B64__'
+dXNlcjAwMSx1c2VyMDAxQGV4YW1wbGUuY29tCnVzZXIwMDIsdXNlcjAwMkBleGFtcGxlLmNvbQp1
+c2VyMDAzLHVzZXIwMDNAZXhhbXBsZS5jb20KdXNlcjAwNCx1c2VyMDA0QGV4YW1wbGUuY29tCnVz
+ZXIwMDUsdXNlcjAwNUBleGFtcGxlLmNvbQp1c2VyMDA2LHVzZXIwMDZAZXhhbXBsZS5jb20KdXNl
+cjAwNyx1c2VyMDA3QGV4YW1wbGUuY29tCnVzZXIwMDgsdXNlcjAwOEBleGFtcGxlLmNvbQp1c2Vy
+MDA5LHVzZXIwMDlAZXhhbXBsZS5jb20KdXNlcjAxMCx1c2VyMDEwQGV4YW1wbGUuY29tCnVzZXIw
+MTEsdXNlcjAxMUBleGFtcGxlLmNvbQp1c2VyMDEyLHVzZXIwMTJAZXhhbXBsZS5jb20KdXNlcjAx
+Myx1c2VyMDEzQGV4YW1wbGUuY29tCnVzZXIwMTQsdXNlcjAxNEBleGFtcGxlLmNvbQp1c2VyMDE1
+LHVzZXIwMTVAZXhhbXBsZS5jb20KdXNlcjAxNix1c2VyMDE2QGV4YW1wbGUuY29tCnVzZXIwMTcs
+dXNlcjAxN0BleGFtcGxlLmNvbQp1c2VyMDE4LHVzZXIwMThAZXhhbXBsZS5jb20KdXNlcjAxOSx1
+c2VyMDE5QGV4YW1wbGUuY29tCnVzZXIwMjAsdXNlcjAyMEBleGFtcGxlLmNvbQp1c2VyMDIxLHVz
+ZXIwMjFAZXhhbXBsZS5jb20KdXNlcjAyMix1c2VyMDIyQGV4YW1wbGUuY29tCnVzZXIwMjMsdXNl
+cjAyM0BleGFtcGxlLmNvbQp1c2VyMDI0LHVzZXIwMjRAZXhhbXBsZS5jb20KdXNlcjAyNSx1c2Vy
+MDI1QGV4YW1wbGUuY29tCnVzZXIwMjYsdXNlcjAyNkBleGFtcGxlLmNvbQp1c2VyMDI3LHVzZXIw
+MjdAZXhhbXBsZS5jb20KdXNlcjAyOCx1c2VyMDI4QGV4YW1wbGUuY29tCnVzZXIwMjksdXNlcjAy
+OUBleGFtcGxlLmNvbQp1c2VyMDMwLHVzZXIwMzBAZXhhbXBsZS5jb20KdXNlcjAzMSx1c2VyMDMx
+QGV4YW1wbGUuY29tCnVzZXIwMzIsdXNlcjAzMkBleGFtcGxlLmNvbQp1c2VyMDMzLHVzZXIwMzNA
+ZXhhbXBsZS5jb20KdXNlcjAzNCx1c2VyMDM0QGV4YW1wbGUuY29tCnVzZXIwMzUsdXNlcjAzNUBl
+eGFtcGxlLmNvbQp1c2VyMDM2LHVzZXIwMzZAZXhhbXBsZS5jb20KdXNlcjAzNyx1c2VyMDM3QGV4
+YW1wbGUuY29tCg==
+__B64__
+
+# permissions (files first, then folders from deepest up)
+chmod 644 'data/users.txt'
+
+# file dates (some tasks depend on them)
+chmod 755 'data'
+
+echo "Ready: $H"

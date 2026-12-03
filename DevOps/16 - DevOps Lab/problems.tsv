@@ -1,0 +1,300 @@
+001	create-project-skeleton	Level 1	Files and Directories	Create a Project Skeleton	problems/01 - Files and Directories/001 - create-project-skeleton
+002	copy-config-template	Level 1	Files and Directories	Copy a Config Template	problems/01 - Files and Directories/002 - copy-config-template
+003	move-csv-reports	Level 1	Files and Directories	Archive the CSV Reports	problems/01 - Files and Directories/003 - move-csv-reports
+004	rename-old-config	Level 1	Files and Directories	Restore a Renamed Config	problems/01 - Files and Directories/004 - rename-old-config
+005	delete-build-cache	Level 1	Files and Directories	Delete a Build Cache Directory	problems/01 - Files and Directories/005 - delete-build-cache
+006	create-dated-directory	Level 1	Files and Directories	Create a Date-Based Directory Path	problems/01 - Files and Directories/006 - create-dated-directory
+007	create-hidden-rc-file	Level 1	Files and Directories	Create a Hidden Settings File	problems/01 - Files and Directories/007 - create-hidden-rc-file
+008	copy-site-directory	Level 1	Files and Directories	Copy a Whole Directory	problems/01 - Files and Directories/008 - copy-site-directory
+009	save-directory-listing	Level 1	Files and Directories	Save a Directory Listing	problems/01 - Files and Directories/009 - save-directory-listing
+010	symlink-to-config-file	Level 1	Files and Directories	Link to a Shared Config File	problems/01 - Files and Directories/010 - symlink-to-config-file
+011	clean-build-tmp-files	Level 2	Files and Directories	Clean Temporary Build Files	problems/01 - Files and Directories/011 - clean-build-tmp-files
+012	point-current-release	Level 2	Files and Directories	Point current at the Latest Release	problems/01 - Files and Directories/012 - point-current-release
+013	backup-including-hidden	Level 2	Files and Directories	Back Up a Directory with Hidden Files	problems/01 - Files and Directories/013 - backup-including-hidden
+014	move-logs-into-folder	Level 2	Files and Directories	Tidy Log Files into a Folder	problems/01 - Files and Directories/014 - move-logs-into-folder
+015	swap-config-directories	Level 2	Files and Directories	Swap in a New Config Directory	problems/01 - Files and Directories/015 - swap-config-directories
+016	count-files-in-repo	Level 2	Files and Directories	Count the Files in a Repository	problems/01 - Files and Directories/016 - count-files-in-repo
+017	copy-preserving-timestamps	Level 2	Files and Directories	Copy a File and Keep Its Timestamp	problems/01 - Files and Directories/017 - copy-preserving-timestamps
+018	create-dirs-from-list	Level 2	Files and Directories	Create Service Folders from a List	problems/01 - Files and Directories/018 - create-dirs-from-list
+019	find-biggest-directory	Level 2	Files and Directories	Find the Biggest Directory	problems/01 - Files and Directories/019 - find-biggest-directory
+020	remove-broken-symlinks	Level 2	Files and Directories	Remove Broken Symlinks	problems/01 - Files and Directories/020 - remove-broken-symlinks
+021	flatten-upload-folders	Level 3	Files and Directories	Flatten Nested Upload Folders	problems/01 - Files and Directories/021 - flatten-upload-folders
+022	repoint-release-symlink	Level 3	Files and Directories	Switch a Release Symlink	problems/01 - Files and Directories/022 - repoint-release-symlink
+023	sort-files-by-extension	Level 3	Files and Directories	Sort Files into Folders by Extension	problems/01 - Files and Directories/023 - sort-files-by-extension
+024	replace-spaces-in-names	Level 3	Files and Directories	Remove Spaces from File Names	problems/01 - Files and Directories/024 - replace-spaces-in-names
+025	lowercase-file-names	Level 3	Files and Directories	Make Every File Name Lowercase	problems/01 - Files and Directories/025 - lowercase-file-names
+026	copy-only-new-files	Level 3	Files and Directories	Copy Only Files That Are Missing	problems/01 - Files and Directories/026 - copy-only-new-files
+027	sort-photos-by-date	Level 3	Files and Directories	Sort Photos into Date Folders	problems/01 - Files and Directories/027 - sort-photos-by-date
+028	mirror-directory-structure	Level 3	Files and Directories	Recreate a Directory Tree Without Files	problems/01 - Files and Directories/028 - mirror-directory-structure
+029	rotate-backup-folders	Level 3	Files and Directories	Rotate Numbered Backup Folders	problems/01 - Files and Directories/029 - rotate-backup-folders
+030	make-symlinks-relative	Level 3	Files and Directories	Make Absolute Symlinks Relative	problems/01 - Files and Directories/030 - make-symlinks-relative
+031	head-and-tail-of-log	Level 1	Viewing and Searching Files	Read the Head and Tail of a Log	problems/02 - Viewing and Searching Files/031 - head-and-tail-of-log
+032	count-user-records	Level 1	Viewing and Searching Files	Count the Lines in a File	problems/02 - Viewing and Searching Files/032 - count-user-records
+033	find-error-lines	Level 1	Viewing and Searching Files	Find Every Error Line	problems/02 - Viewing and Searching Files/033 - find-error-lines
+034	count-timeout-lines	Level 1	Viewing and Searching Files	Count Timeout Errors	problems/02 - Viewing and Searching Files/034 - count-timeout-lines
+035	count-failed-logins	Level 1	Viewing and Searching Files	Count Failed Logins in Any Case	problems/02 - Viewing and Searching Files/035 - count-failed-logins
+036	filter-out-health-checks	Level 1	Viewing and Searching Files	Filter Out Health Checks	problems/02 - Viewing and Searching Files/036 - filter-out-health-checks
+037	count-words-in-doc	Level 1	Viewing and Searching Files	Count the Words in a Document	problems/02 - Viewing and Searching Files/037 - count-words-in-doc
+038	print-a-specific-line	Level 1	Viewing and Searching Files	Print One Specific Line	problems/02 - Viewing and Searching Files/038 - print-a-specific-line
+039	which-file-has-password	Level 1	Viewing and Searching Files	Which Config Has a Password?	problems/02 - Viewing and Searching Files/039 - which-file-has-password
+040	find-setting-line-number	Level 1	Viewing and Searching Files	Find the Line Number of a Setting	problems/02 - Viewing and Searching Files/040 - find-setting-line-number
+041	files-mentioning-hostname	Level 2	Viewing and Searching Files	Find Configs That Mention a Host	problems/02 - Viewing and Searching Files/041 - files-mentioning-hostname
+042	context-around-crash	Level 2	Viewing and Searching Files	Show Context Around a Crash	problems/02 - Viewing and Searching Files/042 - context-around-crash
+043	errors-per-log-file	Level 2	Viewing and Searching Files	Count Errors per Log File	problems/02 - Viewing and Searching Files/043 - errors-per-log-file
+044	extract-changelog-section	Level 2	Viewing and Searching Files	Extract a Section Between Markers	problems/02 - Viewing and Searching Files/044 - extract-changelog-section
+045	warning-line-numbers	Level 2	Viewing and Searching Files	List the Line Numbers of Warnings	problems/02 - Viewing and Searching Files/045 - warning-line-numbers
+046	match-whole-word-only	Level 2	Viewing and Searching Files	Match a Whole Word Only	problems/02 - Viewing and Searching Files/046 - match-whole-word-only
+047	errors-and-criticals	Level 2	Viewing and Searching Files	Collect Errors and Criticals	problems/02 - Viewing and Searching Files/047 - errors-and-criticals
+048	extract-email-addresses	Level 2	Viewing and Searching Files	Extract Every Email Address	problems/02 - Viewing and Searching Files/048 - extract-email-addresses
+049	first-error-timestamp	Level 2	Viewing and Searching Files	Find When the First Error Happened	problems/02 - Viewing and Searching Files/049 - first-error-timestamp
+050	search-compressed-log	Level 2	Viewing and Searching Files	Search Inside a Compressed Log	problems/02 - Viewing and Searching Files/050 - search-compressed-log
+051	errors-in-time-window	Level 3	Viewing and Searching Files	Errors in an Incident Window	problems/02 - Viewing and Searching Files/051 - errors-in-time-window
+052	todos-skipping-vendor-dirs	Level 3	Viewing and Searching Files	Find TODOs but Skip Vendor Code	problems/02 - Viewing and Searching Files/052 - todos-skipping-vendor-dirs
+053	most-common-error-message	Level 3	Viewing and Searching Files	Find the Most Common Error	problems/02 - Viewing and Searching Files/053 - most-common-error-message
+054	read-log-from-checkpoint	Level 3	Viewing and Searching Files	Read a Log from a Checkpoint	problems/02 - Viewing and Searching Files/054 - read-log-from-checkpoint
+055	extract-java-stack-traces	Level 3	Viewing and Searching Files	Extract Java Stack Traces	problems/02 - Viewing and Searching Files/055 - extract-java-stack-traces
+056	trace-request-across-services	Level 3	Viewing and Searching Files	Trace One Request Across Services	problems/02 - Viewing and Searching Files/056 - trace-request-across-services
+057	diff-two-configs	Level 3	Viewing and Searching Files	Find What Changed Between Two Configs	problems/02 - Viewing and Searching Files/057 - diff-two-configs
+058	unique-ips-in-firewall-log	Level 3	Viewing and Searching Files	List Every IP in a Firewall Log	problems/02 - Viewing and Searching Files/058 - unique-ips-in-firewall-log
+059	find-long-lines	Level 3	Viewing and Searching Files	Find Lines Longer Than 80 Characters	problems/02 - Viewing and Searching Files/059 - find-long-lines
+060	duplicate-config-keys	Level 3	Viewing and Searching Files	Find Config Keys Set Twice	problems/02 - Viewing and Searching Files/060 - duplicate-config-keys
+061	extract-a-csv-column	Level 1	Text Processing	Extract a Column from a CSV	problems/03 - Text Processing/061 - extract-a-csv-column
+062	sort-and-dedupe-ips	Level 1	Text Processing	Sort and Remove Duplicates	problems/03 - Text Processing/062 - sort-and-dedupe-ips
+063	uppercase-a-file	Level 1	Text Processing	Convert Text to Uppercase	problems/03 - Text Processing/063 - uppercase-a-file
+064	replace-word-in-place	Level 1	Text Processing	Replace a Word in a File	problems/03 - Text Processing/064 - replace-word-in-place
+065	delete-blank-lines	Level 1	Text Processing	Delete Blank Lines	problems/03 - Text Processing/065 - delete-blank-lines
+066	strip-config-comments	Level 1	Text Processing	Show Only the Active Settings	problems/03 - Text Processing/066 - strip-config-comments
+067	sort-numbers-numerically	Level 1	Text Processing	Sort Numbers the Right Way	problems/03 - Text Processing/067 - sort-numbers-numerically
+068	count-distinct-teams	Level 1	Text Processing	Count Distinct Values	problems/03 - Text Processing/068 - count-distinct-teams
+069	join-lines-with-commas	Level 1	Text Processing	Join Lines with Commas	problems/03 - Text Processing/069 - join-lines-with-commas
+070	tabs-to-commas	Level 1	Text Processing	Convert Tabs to Commas	problems/03 - Text Processing/070 - tabs-to-commas
+071	count-employees-per-team	Level 2	Text Processing	Count Employees per Team	problems/03 - Text Processing/071 - count-employees-per-team
+072	sum-salary-column	Level 2	Text Processing	Total the Salary Column	problems/03 - Text Processing/072 - sum-salary-column
+073	users-with-bash-shell	Level 2	Text Processing	Find Users with a Login Shell	problems/03 - Text Processing/073 - users-with-bash-shell
+074	replace-hostname-everywhere	Level 2	Text Processing	Replace a Hostname in Every Line	problems/03 - Text Processing/074 - replace-hostname-everywhere
+075	dedupe-keeping-order	Level 2	Text Processing	Remove Duplicates but Keep the Order	problems/03 - Text Processing/075 - dedupe-keeping-order
+076	swap-csv-columns	Level 2	Text Processing	Swap Two CSV Columns	problems/03 - Text Processing/076 - swap-csv-columns
+077	trim-trailing-whitespace	Level 2	Text Processing	Trim Trailing Whitespace	problems/03 - Text Processing/077 - trim-trailing-whitespace
+078	read-config-value	Level 2	Text Processing	Read One Value from a Config	problems/03 - Text Processing/078 - read-config-value
+079	number-every-line	Level 2	Text Processing	Number Every Line	problems/03 - Text Processing/079 - number-every-line
+080	top-three-words	Level 2	Text Processing	Top 3 Most Common Words	problems/03 - Text Processing/080 - top-three-words
+081	top-three-earners	Level 3	Text Processing	Top 3 Highest Paid Employees	problems/03 - Text Processing/081 - top-three-earners
+082	env-file-to-exports	Level 3	Text Processing	Turn an .env File into Export Lines	problems/03 - Text Processing/082 - env-file-to-exports
+083	average-latency-per-endpoint	Level 3	Text Processing	Average Response Time per Endpoint	problems/03 - Text Processing/083 - average-latency-per-endpoint
+084	csv-to-json-lines	Level 3	Text Processing	Convert CSV to JSON Lines	problems/03 - Text Processing/084 - csv-to-json-lines
+085	total-salary-per-city	Level 3	Text Processing	Total Salary per City	problems/03 - Text Processing/085 - total-salary-per-city
+086	join-orders-with-users	Level 3	Text Processing	Join Two Files by Key	problems/03 - Text Processing/086 - join-orders-with-users
+087	convert-date-format	Level 3	Text Processing	Convert Dates to ISO Format	problems/03 - Text Processing/087 - convert-date-format
+088	status-code-percentages	Level 3	Text Processing	Status Code Percentages	problems/03 - Text Processing/088 - status-code-percentages
+089	fix-windows-line-endings	Level 3	Text Processing	Fix Windows Line Endings	problems/03 - Text Processing/089 - fix-windows-line-endings
+090	values-from-json-lines	Level 3	Text Processing	Pull Values Out of JSON Lines	problems/03 - Text Processing/090 - values-from-json-lines
+091	make-script-executable	Level 1	Permissions	Make a Script Executable	problems/04 - Permissions/091 - make-script-executable
+092	secure-an-api-key	Level 1	Permissions	Secure an API Key File	problems/04 - Permissions/092 - secure-an-api-key
+093	lock-private-directory	Level 1	Permissions	Lock Down a Private Directory	problems/04 - Permissions/093 - lock-private-directory
+094	make-file-read-only	Level 1	Permissions	Make a File Read-Only for Everyone	problems/04 - Permissions/094 - make-file-read-only
+095	remove-execute-from-data	Level 1	Permissions	Remove Execute from a Data File	problems/04 - Permissions/095 - remove-execute-from-data
+096	read-file-permissions	Level 1	Permissions	Read a File's Permissions	problems/04 - Permissions/096 - read-file-permissions
+097	let-group-edit-file	Level 1	Permissions	Let the Group Edit a File	problems/04 - Permissions/097 - let-group-edit-file
+098	tool-runnable-by-everyone	Level 1	Permissions	Make a Tool Runnable by Everyone	problems/04 - Permissions/098 - tool-runnable-by-everyone
+099	fix-unenterable-directory	Level 1	Permissions	Fix a Directory Nobody Can Enter	problems/04 - Permissions/099 - fix-unenterable-directory
+100	owner-execute-symbolic	Level 1	Permissions	Add Owner Execute with Symbolic Mode	problems/04 - Permissions/100 - owner-execute-symbolic
+101	web-root-dirs-and-files	Level 2	Permissions	Fix Permissions on a Web Root	problems/04 - Permissions/101 - web-root-dirs-and-files
+102	group-read-only-report	Level 2	Permissions	Give the Group Read-Only Access	problems/04 - Permissions/102 - group-read-only-report
+103	remove-write-for-others	Level 2	Permissions	Remove Write Access for Group and Others	problems/04 - Permissions/103 - remove-write-for-others
+104	find-world-writable-files	Level 2	Permissions	Find World-Writable Files	problems/04 - Permissions/104 - find-world-writable-files
+105	private-vault-directory	Level 2	Permissions	Set Up a Private Vault	problems/04 - Permissions/105 - private-vault-directory
+106	executable-shell-scripts-only	Level 2	Permissions	Make Only Shell Scripts Executable	problems/04 - Permissions/106 - executable-shell-scripts-only
+107	copy-mode-from-reference	Level 2	Permissions	Copy Permissions from Another File	problems/04 - Permissions/107 - copy-mode-from-reference
+108	strip-other-access-recursively	Level 2	Permissions	Remove All Access for Others	problems/04 - Permissions/108 - strip-other-access-recursively
+109	permission-report	Level 2	Permissions	Write a Permission Report	problems/04 - Permissions/109 - permission-report
+110	fix-ssh-key-permissions	Level 2	Permissions	Fix SSH Key Permissions	problems/04 - Permissions/110 - fix-ssh-key-permissions
+111	shared-dropbox-sticky-bit	Level 3	Permissions	Create a Shared Drop Folder	problems/04 - Permissions/111 - shared-dropbox-sticky-bit
+112	setgid-team-directory	Level 3	Permissions	Set Up a Team Directory with setgid	problems/04 - Permissions/112 - setgid-team-directory
+113	list-executable-files	Level 3	Permissions	List Every Executable File	problems/04 - Permissions/113 - list-executable-files
+114	find-setuid-files	Level 3	Permissions	Find Files with the setuid Bit	problems/04 - Permissions/114 - find-setuid-files
+115	permissions-keep-scripts-executable	Level 3	Permissions	Reset Permissions but Keep Scripts Executable	problems/04 - Permissions/115 - permissions-keep-scripts-executable
+116	translate-ls-permissions	Level 3	Permissions	Translate ls -l Permissions to Octal	problems/04 - Permissions/116 - translate-ls-permissions
+117	remove-setuid-bit	Level 3	Permissions	Remove a Dangerous setuid Bit	problems/04 - Permissions/117 - remove-setuid-bit
+118	lock-down-key-files	Level 3	Permissions	Lock Down Every Private Key	problems/04 - Permissions/118 - lock-down-key-files
+119	find-others-writable-dirs	Level 3	Permissions	Find Directories Anyone Can Write To	problems/04 - Permissions/119 - find-others-writable-dirs
+120	copy-tree-keeping-modes	Level 3	Permissions	Copy a Tree and Keep Its Permissions	problems/04 - Permissions/120 - copy-tree-keeping-modes
+121	find-files-by-name	Level 1	Find and Bulk Operations	Find Files by Name	problems/05 - Find and Bulk Operations/121 - find-files-by-name
+122	find-files-over-1mb	Level 1	Find and Bulk Operations	Find Files Larger Than 1 MB	problems/05 - Find and Bulk Operations/122 - find-files-over-1mb
+123	count-log-files	Level 1	Find and Bulk Operations	Count Log Files	problems/05 - Find and Bulk Operations/123 - count-log-files
+124	list-directories-only	Level 1	Find and Bulk Operations	List Only Directories	problems/05 - Find and Bulk Operations/124 - list-directories-only
+125	find-images-any-case	Level 1	Find and Bulk Operations	Find Images Whatever the Case	problems/05 - Find and Bulk Operations/125 - find-images-any-case
+126	find-empty-files	Level 1	Find and Bulk Operations	Find Empty Files	problems/05 - Find and Bulk Operations/126 - find-empty-files
+127	find-recently-modified	Level 1	Find and Bulk Operations	Find Files Changed in the Last 2 Days	problems/05 - Find and Bulk Operations/127 - find-recently-modified
+128	delete-pyc-files	Level 1	Find and Bulk Operations	Delete Compiled Python Files	problems/05 - Find and Bulk Operations/128 - delete-pyc-files
+129	search-one-level-deep	Level 1	Find and Bulk Operations	Search Only One Level Deep	problems/05 - Find and Bulk Operations/129 - search-one-level-deep
+130	find-symbolic-links	Level 1	Find and Bulk Operations	Find Every Symbolic Link	problems/05 - Find and Bulk Operations/130 - find-symbolic-links
+131	delete-logs-older-than-7-days	Level 2	Find and Bulk Operations	Delete Logs Older Than 7 Days	problems/05 - Find and Bulk Operations/131 - delete-logs-older-than-7-days
+132	rename-txt-to-md	Level 2	Find and Bulk Operations	Rename Every .txt File to .md	problems/05 - Find and Bulk Operations/132 - rename-txt-to-md
+133	remove-empty-files-and-dirs	Level 2	Find and Bulk Operations	Remove Empty Files and Folders	problems/05 - Find and Bulk Operations/133 - remove-empty-files-and-dirs
+134	count-lines-in-python-files	Level 2	Find and Bulk Operations	Count Lines in Every Python File	problems/05 - Find and Bulk Operations/134 - count-lines-in-python-files
+135	delete-files-from-list	Level 2	Find and Bulk Operations	Delete Files Listed in a Text File	problems/05 - Find and Bulk Operations/135 - delete-files-from-list
+136	files-changed-after-deploy	Level 2	Find and Bulk Operations	Find Files Changed After a Deploy	problems/05 - Find and Bulk Operations/136 - files-changed-after-deploy
+137	total-size-of-logs	Level 2	Find and Bulk Operations	Total Size of All Logs	problems/05 - Find and Bulk Operations/137 - total-size-of-logs
+138	collect-all-pdfs	Level 2	Find and Bulk Operations	Collect Every PDF in One Folder	problems/05 - Find and Bulk Operations/138 - collect-all-pdfs
+139	three-largest-files	Level 2	Find and Bulk Operations	Find the 3 Largest Files	problems/05 - Find and Bulk Operations/139 - three-largest-files
+140	find-logs-skip-archive	Level 2	Find and Bulk Operations	Find Logs but Skip the Archive	problems/05 - Find and Bulk Operations/140 - find-logs-skip-archive
+141	bump-version-in-yaml	Level 3	Find and Bulk Operations	Update a Version String in YAML Files	problems/05 - Find and Bulk Operations/141 - bump-version-in-yaml
+142	most-recently-modified-file	Level 3	Find and Bulk Operations	Find the Most Recently Modified Config	problems/05 - Find and Bulk Operations/142 - most-recently-modified-file
+143	find-duplicate-files	Level 3	Find and Bulk Operations	Find Duplicate Files by Content	problems/05 - Find and Bulk Operations/143 - find-duplicate-files
+144	archive-old-reports	Level 3	Find and Bulk Operations	Move Old Reports into an Archive	problems/05 - Find and Bulk Operations/144 - archive-old-reports
+145	delete-files-with-spaces-safely	Level 3	Find and Bulk Operations	Delete Files with Spaces Safely	problems/05 - Find and Bulk Operations/145 - delete-files-with-spaces-safely
+146	add-header-to-scripts	Level 3	Find and Bulk Operations	Add a Header Line to Every Script	problems/05 - Find and Bulk Operations/146 - add-header-to-scripts
+147	count-files-per-extension	Level 3	Find and Bulk Operations	Count Files by Extension	problems/05 - Find and Bulk Operations/147 - count-files-per-extension
+148	find-big-directories	Level 3	Find and Bulk Operations	Find Directories Over 1 MB	problems/05 - Find and Bulk Operations/148 - find-big-directories
+149	number-scanned-files	Level 3	Find and Bulk Operations	Rename Files with Sequence Numbers	problems/05 - Find and Bulk Operations/149 - number-scanned-files
+150	files-changed-in-september	Level 3	Find and Bulk Operations	Files Changed in a Date Range	problems/05 - Find and Bulk Operations/150 - files-changed-in-september
+151	create-tar-gz-archive	Level 1	Archives and Backups	Create a Compressed Archive	problems/06 - Archives and Backups/151 - create-tar-gz-archive
+152	extract-a-release	Level 1	Archives and Backups	Extract an Archive	problems/06 - Archives and Backups/152 - extract-a-release
+153	gzip-a-large-log	Level 1	Archives and Backups	Compress a Large Log File	problems/06 - Archives and Backups/153 - gzip-a-large-log
+154	decompress-a-file	Level 1	Archives and Backups	Decompress a gzip File	problems/06 - Archives and Backups/154 - decompress-a-file
+155	list-archive-contents	Level 1	Archives and Backups	List What an Archive Contains	problems/06 - Archives and Backups/155 - list-archive-contents
+156	create-plain-tar	Level 1	Archives and Backups	Create an Uncompressed tar Archive	problems/06 - Archives and Backups/156 - create-plain-tar
+157	bzip2-keep-original	Level 1	Archives and Backups	Compress with bzip2 and Keep the Original	problems/06 - Archives and Backups/157 - bzip2-keep-original
+158	read-compressed-without-extracting	Level 1	Archives and Backups	Read a Compressed File Without Extracting	problems/06 - Archives and Backups/158 - read-compressed-without-extracting
+159	extract-into-directory	Level 1	Archives and Backups	Extract into a Specific Directory	problems/06 - Archives and Backups/159 - extract-into-directory
+160	gzip-keep-original	Level 1	Archives and Backups	Make a gzip Copy and Keep the Original	problems/06 - Archives and Backups/160 - gzip-keep-original
+161	list-files-in-archive	Level 2	Archives and Backups	List Only the Files in an Archive	problems/06 - Archives and Backups/161 - list-files-in-archive
+162	extract-one-file	Level 2	Archives and Backups	Extract One File from an Archive	problems/06 - Archives and Backups/162 - extract-one-file
+163	dated-backup-archive	Level 2	Archives and Backups	Make a Dated Backup Archive	problems/06 - Archives and Backups/163 - dated-backup-archive
+164	append-to-tar	Level 2	Archives and Backups	Add a File to an Existing Archive	problems/06 - Archives and Backups/164 - append-to-tar
+165	extract-without-top-folder	Level 2	Archives and Backups	Extract Without the Top-Level Folder	problems/06 - Archives and Backups/165 - extract-without-top-folder
+166	files-missing-from-backup	Level 2	Archives and Backups	Find Files Missing from a Backup	problems/06 - Archives and Backups/166 - files-missing-from-backup
+167	compress-each-log	Level 2	Archives and Backups	Compress Every Log Separately	problems/06 - Archives and Backups/167 - compress-each-log
+168	smallest-compression	Level 2	Archives and Backups	Which Compression Is Smallest?	problems/06 - Archives and Backups/168 - smallest-compression
+169	archive-files-from-list	Level 2	Archives and Backups	Archive Only the Files in a List	problems/06 - Archives and Backups/169 - archive-files-from-list
+170	record-backup-checksum	Level 2	Archives and Backups	Record a Checksum for a Backup	problems/06 - Archives and Backups/170 - record-backup-checksum
+171	backup-excluding-noise	Level 3	Archives and Backups	Back Up Without Logs and Dependencies	problems/06 - Archives and Backups/171 - backup-excluding-noise
+172	keep-three-newest-backups	Level 3	Archives and Backups	Keep Only the 3 Newest Backups	problems/06 - Archives and Backups/172 - keep-three-newest-backups
+173	find-corrupted-archive	Level 3	Archives and Backups	Find the Corrupted Archive	problems/06 - Archives and Backups/173 - find-corrupted-archive
+174	failed-checksum-backup	Level 3	Archives and Backups	Find the Backup That Fails Its Checksum	problems/06 - Archives and Backups/174 - failed-checksum-backup
+175	incremental-backup	Level 3	Archives and Backups	Back Up Only Changed Files	problems/06 - Archives and Backups/175 - incremental-backup
+176	restore-one-deleted-file	Level 3	Archives and Backups	Restore One Deleted File	problems/06 - Archives and Backups/176 - restore-one-deleted-file
+177	split-large-archive	Level 3	Archives and Backups	Split a Large Archive into Parts	problems/06 - Archives and Backups/177 - split-large-archive
+178	prune-with-minimum-kept	Level 3	Archives and Backups	Prune Old Backups but Keep at Least 3	problems/06 - Archives and Backups/178 - prune-with-minimum-kept
+179	extract-keeping-permissions	Level 3	Archives and Backups	Extract and Keep Permissions	problems/06 - Archives and Backups/179 - extract-keeping-permissions
+180	changed-between-backups	Level 3	Archives and Backups	List Files That Changed Between Two Backups	problems/06 - Archives and Backups/180 - changed-between-backups
+181	count-total-requests	Level 1	Log Analysis	Count Total Requests	problems/07 - Log Analysis/181 - count-total-requests
+182	count-404-responses	Level 1	Log Analysis	Count 404 Responses	problems/07 - Log Analysis/182 - count-404-responses
+183	count-unique-visitors	Level 1	Log Analysis	Count Unique Client IPs	problems/07 - Log Analysis/183 - count-unique-visitors
+184	count-post-requests	Level 1	Log Analysis	Count POST Requests	problems/07 - Log Analysis/184 - count-post-requests
+185	requests-to-checkout	Level 1	Log Analysis	Count Requests to One Endpoint	problems/07 - Log Analysis/185 - requests-to-checkout
+186	total-bytes-served	Level 1	Log Analysis	Total Bytes Served	problems/07 - Log Analysis/186 - total-bytes-served
+187	slowest-response-time	Level 1	Log Analysis	Find the Slowest Response	problems/07 - Log Analysis/187 - slowest-response-time
+188	requests-from-one-ip	Level 1	Log Analysis	Count Requests from One IP	problems/07 - Log Analysis/188 - requests-from-one-ip
+189	count-server-errors	Level 1	Log Analysis	Count Server Errors	problems/07 - Log Analysis/189 - count-server-errors
+190	time-of-last-request	Level 1	Log Analysis	When Was the Last Request?	problems/07 - Log Analysis/190 - time-of-last-request
+191	top-ips-in-access-log	Level 2	Log Analysis	Top 5 IPs by Request Count	problems/07 - Log Analysis/191 - top-ips-in-access-log
+192	status-code-breakdown	Level 2	Log Analysis	Status Code Breakdown	problems/07 - Log Analysis/192 - status-code-breakdown
+193	paths-with-server-errors	Level 2	Log Analysis	Which Endpoints Return 5xx?	problems/07 - Log Analysis/193 - paths-with-server-errors
+194	top-three-endpoints	Level 2	Log Analysis	Top 3 Endpoints	problems/07 - Log Analysis/194 - top-three-endpoints
+195	average-response-time	Level 2	Log Analysis	Average Response Time	problems/07 - Log Analysis/195 - average-response-time
+196	bandwidth-per-ip	Level 2	Log Analysis	Top 3 IPs by Bandwidth	problems/07 - Log Analysis/196 - bandwidth-per-ip
+197	requests-per-method	Level 2	Log Analysis	Requests per HTTP Method	problems/07 - Log Analysis/197 - requests-per-method
+198	most-requested-missing-page	Level 2	Log Analysis	Most Requested Missing Page	problems/07 - Log Analysis/198 - most-requested-missing-page
+199	count-slow-requests	Level 2	Log Analysis	Count Slow Requests	problems/07 - Log Analysis/199 - count-slow-requests
+200	ips-that-hit-500	Level 2	Log Analysis	Which Clients Saw a 500?	problems/07 - Log Analysis/200 - ips-that-hit-500
+201	requests-per-hour	Level 3	Log Analysis	Requests per Hour	problems/07 - Log Analysis/201 - requests-per-hour
+202	list-very-slow-requests	Level 3	Log Analysis	List the Very Slow Requests	problems/07 - Log Analysis/202 - list-very-slow-requests
+203	error-rate-per-endpoint	Level 3	Log Analysis	Error Rate per Endpoint	problems/07 - Log Analysis/203 - error-rate-per-endpoint
+204	p95-response-time	Level 3	Log Analysis	95th Percentile Response Time	problems/07 - Log Analysis/204 - p95-response-time
+205	busiest-minute	Level 3	Log Analysis	Find the Busiest Minute	problems/07 - Log Analysis/205 - busiest-minute
+206	requests-in-time-range	Level 3	Log Analysis	Requests in a Time Range	problems/07 - Log Analysis/206 - requests-in-time-range
+207	ip-with-most-500s	Level 3	Log Analysis	Which IP Caused the Most 500s?	problems/07 - Log Analysis/207 - ip-with-most-500s
+208	response-size-buckets	Level 3	Log Analysis	Group Responses by Size	problems/07 - Log Analysis/208 - response-size-buckets
+209	new-ips-today	Level 3	Log Analysis	Find New Client IPs Today	problems/07 - Log Analysis/209 - new-ips-today
+210	detect-brute-force	Level 3	Log Analysis	Detect a Brute-Force Attack	problems/07 - Log Analysis/210 - detect-brute-force
+211	change-listening-port	Level 1	Config Files	Change the Listening Port	problems/08 - Config Files/211 - change-listening-port
+212	append-missing-setting	Level 1	Config Files	Add a Missing Setting	problems/08 - Config Files/212 - append-missing-setting
+213	comment-out-feature-flag	Level 1	Config Files	Disable a Feature Flag	problems/08 - Config Files/213 - comment-out-feature-flag
+214	uncomment-a-setting	Level 1	Config Files	Enable a Commented Setting	problems/08 - Config Files/214 - uncomment-a-setting
+215	scale-replicas-in-yaml	Level 1	Config Files	Scale a Deployment in YAML	problems/08 - Config Files/215 - scale-replicas-in-yaml
+216	delete-debug-setting	Level 1	Config Files	Delete a Setting	problems/08 - Config Files/216 - delete-debug-setting
+217	add-hosts-entry	Level 1	Config Files	Add a Hosts Entry	problems/08 - Config Files/217 - add-hosts-entry
+218	update-env-variable	Level 1	Config Files	Update an Environment Variable	problems/08 - Config Files/218 - update-env-variable
+219	insert-header-comment	Level 1	Config Files	Insert a Header Comment	problems/08 - Config Files/219 - insert-header-comment
+220	write-config-from-scratch	Level 1	Config Files	Write a Config File	problems/08 - Config Files/220 - write-config-from-scratch
+221	edit-one-ini-section	Level 2	Config Files	Change a Value in One INI Section	problems/08 - Config Files/221 - edit-one-ini-section
+222	edit-with-backup	Level 2	Config Files	Edit a File and Keep a Backup	problems/08 - Config Files/222 - edit-with-backup
+223	change-matching-line-only	Level 2	Config Files	Change a Value on One Matching Line	problems/08 - Config Files/223 - change-matching-line-only
+224	replace-managed-block	Level 2	Config Files	Replace a Managed Block	problems/08 - Config Files/224 - replace-managed-block
+225	insert-line-after-match	Level 2	Config Files	Insert a Line After a Match	problems/08 - Config Files/225 - insert-line-after-match
+226	fill-config-template	Level 2	Config Files	Fill In a Config Template	problems/08 - Config Files/226 - fill-config-template
+227	add-line-only-if-missing	Level 2	Config Files	Add a Line Only If It Is Missing	problems/08 - Config Files/227 - add-line-only-if-missing
+228	update-image-and-replicas	Level 2	Config Files	Update the Image Tag and Replicas	problems/08 - Config Files/228 - update-image-and-replicas
+229	sort-config-keys	Level 2	Config Files	Sort Settings Alphabetically	problems/08 - Config Files/229 - sort-config-keys
+230	update-json-value	Level 2	Config Files	Update a Value in a JSON Config	problems/08 - Config Files/230 - update-json-value
+231	merge-env-overrides	Level 3	Config Files	Override Defaults with Production Values	problems/08 - Config Files/231 - merge-env-overrides
+232	config-drift	Level 3	Config Files	Find Settings That Drifted from Production	problems/08 - Config Files/232 - config-drift
+233	missing-required-keys	Level 3	Config Files	Check a Config for Missing Keys	problems/08 - Config Files/233 - missing-required-keys
+234	dedupe-keys-last-wins	Level 3	Config Files	Remove Duplicate Keys and Keep the Last Value	problems/08 - Config Files/234 - dedupe-keys-last-wins
+235	ini-to-env-vars	Level 3	Config Files	Convert an INI File to Environment Variables	problems/08 - Config Files/235 - ini-to-env-vars
+236	enable-listed-flags	Level 3	Config Files	Turn On a List of Feature Flags	problems/08 - Config Files/236 - enable-listed-flags
+237	add-upstream-server	Level 3	Config Files	Add a Server to an Upstream Block	problems/08 - Config Files/237 - add-upstream-server
+238	comment-out-ini-section	Level 3	Config Files	Disable a Whole Section	problems/08 - Config Files/238 - comment-out-ini-section
+239	bump-config-version	Level 3	Config Files	Bump the Config Version Number	problems/08 - Config Files/239 - bump-config-version
+240	find-malformed-lines	Level 3	Config Files	Find Malformed Config Lines	problems/08 - Config Files/240 - find-malformed-lines
+241	persist-env-variable	Level 1	Environment and Shell Config	Persist an Environment Variable	problems/09 - Environment and Shell Config/241 - persist-env-variable
+242	create-shell-alias	Level 1	Environment and Shell Config	Create a Shell Alias	problems/09 - Environment and Shell Config/242 - create-shell-alias
+243	add-bin-to-path	Level 1	Environment and Shell Config	Add a Directory to PATH	problems/09 - Environment and Shell Config/243 - add-bin-to-path
+244	where-is-a-command	Level 1	Environment and Shell Config	Find Where a Command Lives	problems/09 - Environment and Shell Config/244 - where-is-a-command
+245	record-home-directory	Level 1	Environment and Shell Config	Record Your Home Directory	problems/09 - Environment and Shell Config/245 - record-home-directory
+246	count-path-entries	Level 1	Environment and Shell Config	Count the Directories in a PATH	problems/09 - Environment and Shell Config/246 - count-path-entries
+247	remove-debug-export	Level 1	Environment and Shell Config	Stop Exporting a Debug Variable	problems/09 - Environment and Shell Config/247 - remove-debug-export
+248	set-history-size	Level 1	Environment and Shell Config	Keep a Longer Command History	problems/09 - Environment and Shell Config/248 - set-history-size
+249	script-reads-env-variable	Level 1	Environment and Shell Config	Read an Environment Variable in a Script	problems/09 - Environment and Shell Config/249 - script-reads-env-variable
+250	list-app-variables	Level 1	Environment and Shell Config	List the Exported APP_ Variables	problems/09 - Environment and Shell Config/250 - list-app-variables
+251	install-command-on-path	Level 2	Environment and Shell Config	Install a Command into Your PATH	problems/09 - Environment and Shell Config/251 - install-command-on-path
+252	load-dotenv-in-bashrc	Level 2	Environment and Shell Config	Load an .env File in Every Shell	problems/09 - Environment and Shell Config/252 - load-dotenv-in-bashrc
+253	mkcd-shell-function	Level 2	Environment and Shell Config	Write a Shell Function	problems/09 - Environment and Shell Config/253 - mkcd-shell-function
+254	function-with-arguments	Level 2	Environment and Shell Config	A Function That Takes Arguments	problems/09 - Environment and Shell Config/254 - function-with-arguments
+255	idempotent-path-entry	Level 2	Environment and Shell Config	Add to PATH Only Once	problems/09 - Environment and Shell Config/255 - idempotent-path-entry
+256	customize-prompt	Level 2	Environment and Shell Config	Customize the Prompt	problems/09 - Environment and Shell Config/256 - customize-prompt
+257	private-umask	Level 2	Environment and Shell Config	Make New Files Private by Default	problems/09 - Environment and Shell Config/257 - private-umask
+258	export-for-child-processes	Level 2	Environment and Shell Config	Make a Variable Visible to Child Processes	problems/09 - Environment and Shell Config/258 - export-for-child-processes
+259	profile-loads-bashrc	Level 2	Environment and Shell Config	Load .bashrc from .profile	problems/09 - Environment and Shell Config/259 - profile-loads-bashrc
+260	history-control-settings	Level 2	Environment and Shell Config	Keep the History Clean	problems/09 - Environment and Shell Config/260 - history-control-settings
+261	default-value-script	Level 3	Environment and Shell Config	Use a Default Value for a Variable	problems/09 - Environment and Shell Config/261 - default-value-script
+262	validate-required-env	Level 3	Environment and Shell Config	Validate Required Environment Variables	problems/09 - Environment and Shell Config/262 - validate-required-env
+263	loadenv-function	Level 3	Environment and Shell Config	Write a loadenv Function	problems/09 - Environment and Shell Config/263 - loadenv-function
+264	dedupe-path-entries	Level 3	Environment and Shell Config	Remove Duplicate PATH Entries	problems/09 - Environment and Shell Config/264 - dedupe-path-entries
+265	export-a-function	Level 3	Environment and Shell Config	Export a Function to Subshells	problems/09 - Environment and Shell Config/265 - export-a-function
+266	readonly-variable	Level 3	Environment and Shell Config	Protect a Variable from Changes	problems/09 - Environment and Shell Config/266 - readonly-variable
+267	aliases-in-scripts	Level 3	Environment and Shell Config	Make Aliases Work in a Script	problems/09 - Environment and Shell Config/267 - aliases-in-scripts
+268	variables-added-by-script	Level 3	Environment and Shell Config	Find the Variables a Script Adds	problems/09 - Environment and Shell Config/268 - variables-added-by-script
+269	install-dotfiles-with-symlinks	Level 3	Environment and Shell Config	Install Dotfiles with Symlinks	problems/09 - Environment and Shell Config/269 - install-dotfiles-with-symlinks
+270	interactive-only-setting	Level 3	Environment and Shell Config	Set a Variable Only in Interactive Shells	problems/09 - Environment and Shell Config/270 - interactive-only-setting
+271	first-script	Level 1	Shell Scripting	Write Your First Script	problems/10 - Shell Scripting/271 - first-script
+272	greet-by-argument	Level 1	Shell Scripting	Greet by Name	problems/10 - Shell Scripting/272 - greet-by-argument
+273	exit-code-for-file	Level 1	Shell Scripting	Return the Right Exit Code	problems/10 - Shell Scripting/273 - exit-code-for-file
+274	add-two-numbers	Level 1	Shell Scripting	Add Two Numbers	problems/10 - Shell Scripting/274 - add-two-numbers
+275	count-arguments	Level 1	Shell Scripting	Count the Arguments	problems/10 - Shell Scripting/275 - count-arguments
+276	uppercase-argument	Level 1	Shell Scripting	Uppercase the Input	problems/10 - Shell Scripting/276 - uppercase-argument
+277	even-or-odd	Level 1	Shell Scripting	Even or Odd	problems/10 - Shell Scripting/277 - even-or-odd
+278	line-count-script	Level 1	Shell Scripting	Count Lines in a File	problems/10 - Shell Scripting/278 - line-count-script
+279	count-up-to-n	Level 1	Shell Scripting	Count from 1 to N	problems/10 - Shell Scripting/279 - count-up-to-n
+280	default-message	Level 1	Shell Scripting	Print a Default Message	problems/10 - Shell Scripting/280 - default-message
+281	line-count-per-log	Level 2	Shell Scripting	Count Lines in Every Log	problems/10 - Shell Scripting/281 - line-count-per-log
+282	directory-size-alert	Level 2	Shell Scripting	Alert When a Directory Is Too Big	problems/10 - Shell Scripting/282 - directory-size-alert
+283	retry-a-command	Level 2	Shell Scripting	Retry a Failing Command	problems/10 - Shell Scripting/283 - retry-a-command
+284	dated-backup-script	Level 2	Shell Scripting	Write a Backup Script	problems/10 - Shell Scripting/284 - dated-backup-script
+285	usage-message	Level 2	Shell Scripting	Print a Usage Message	problems/10 - Shell Scripting/285 - usage-message
+286	sum-csv-column	Level 2	Shell Scripting	Sum a CSV Column in a Loop	problems/10 - Shell Scripting/286 - sum-csv-column
+287	verify-manifest	Level 2	Shell Scripting	Check Files Against a Manifest	problems/10 - Shell Scripting/287 - verify-manifest
+288	max-of-arguments	Level 2	Shell Scripting	Find the Largest Number	problems/10 - Shell Scripting/288 - max-of-arguments
+289	read-config-key	Level 2	Shell Scripting	Read a Key from a Config File	problems/10 - Shell Scripting/289 - read-config-key
+290	service-command-case	Level 2	Shell Scripting	Handle Commands with case	problems/10 - Shell Scripting/290 - service-command-case
+291	parse-flags-with-getopts	Level 3	Shell Scripting	Handle Command-Line Flags	problems/10 - Shell Scripting/291 - parse-flags-with-getopts
+292	log-rotation-script	Level 3	Shell Scripting	Write a Log Rotation Script	problems/10 - Shell Scripting/292 - log-rotation-script
+293	service-health-report	Level 3	Shell Scripting	Build a Health Report	problems/10 - Shell Scripting/293 - service-health-report
+294	fail-fast-pipeline	Level 3	Shell Scripting	Make a Script Fail Fast	problems/10 - Shell Scripting/294 - fail-fast-pipeline
+295	cleanup-with-trap	Level 3	Shell Scripting	Clean Up with a trap	problems/10 - Shell Scripting/295 - cleanup-with-trap
+296	single-instance-lock	Level 3	Shell Scripting	Prevent Two Copies Running at Once	problems/10 - Shell Scripting/296 - single-instance-lock
+297	word-counts-with-spaces	Level 3	Shell Scripting	Process Files with Spaces in Their Names	problems/10 - Shell Scripting/297 - word-counts-with-spaces
+298	json-inventory-report	Level 3	Shell Scripting	Generate a JSON Report	problems/10 - Shell Scripting/298 - json-inventory-report
+299	validate-numeric-input	Level 3	Shell Scripting	Validate Numeric Input	problems/10 - Shell Scripting/299 - validate-numeric-input
+300	idempotent-setup-script	Level 3	Shell Scripting	Make a Setup Script Idempotent	problems/10 - Shell Scripting/300 - idempotent-setup-script

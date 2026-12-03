@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# Setup for DevOps Lab problem: Filter Out Health Checks
+# Usage: ./setup.sh [HOME_DIR]   (default: $HOME). It fills HOME_DIR with the starting files.
+set -euo pipefail
+H="${1:-$HOME}"
+NOW=$(date +%s)
+mkdir -p "$H"
+cd "$H"
+
+mkdir -p 'logs'
+mkdir -p "$(dirname 'logs/access.log')"
+base64 -d > 'logs/access.log' <<'__B64__'
+MTAuMC4wLjIgR0VUIC9oZWFsdGggMjAwCjEwLjAuMC4zIEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4x
+MTMuMyBHRVQgL2FwaS9vcmRlcnMvMyAyMDAKMTAuMC4wLjUgR0VUIC9oZWFsdGggMjAwCjEwLjAu
+MC4xIEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4xMTMuNiBHRVQgL2FwaS9vcmRlcnMvNiAyMDAKMTAu
+MC4wLjMgR0VUIC9oZWFsdGggMjAwCjEwLjAuMC40IEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4xMTMu
+OSBHRVQgL2FwaS9vcmRlcnMvOSAyMDAKMTAuMC4wLjEgR0VUIC9oZWFsdGggMjAwCjEwLjAuMC4y
+IEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4xMTMuMTIgR0VUIC9hcGkvb3JkZXJzLzEyIDIwMAoxMC4w
+LjAuNCBHRVQgL2hlYWx0aCAyMDAKMTAuMC4wLjUgR0VUIC9oZWFsdGggMjAwCjIwMy4wLjExMy4x
+NSBHRVQgL2FwaS9vcmRlcnMvMTUgMjAwCjEwLjAuMC4yIEdFVCAvaGVhbHRoIDIwMAoxMC4wLjAu
+MyBHRVQgL2hlYWx0aCAyMDAKMjAzLjAuMTEzLjE4IEdFVCAvYXBpL29yZGVycy8xOCAyMDAKMTAu
+MC4wLjUgR0VUIC9oZWFsdGggMjAwCjEwLjAuMC4xIEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4xMTMu
+MjEgR0VUIC9hcGkvb3JkZXJzLzIxIDIwMAoxMC4wLjAuMyBHRVQgL2hlYWx0aCAyMDAKMTAuMC4w
+LjQgR0VUIC9oZWFsdGggMjAwCjIwMy4wLjExMy4yNCBHRVQgL2FwaS9vcmRlcnMvMjQgMjAwCjEw
+LjAuMC4xIEdFVCAvaGVhbHRoIDIwMAoxMC4wLjAuMiBHRVQgL2hlYWx0aCAyMDAKMjAzLjAuMTEz
+LjI3IEdFVCAvYXBpL29yZGVycy8yNyAyMDAKMTAuMC4wLjQgR0VUIC9oZWFsdGggMjAwCjEwLjAu
+MC41IEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4xMTMuMzAgR0VUIC9hcGkvb3JkZXJzLzMwIDIwMAox
+MC4wLjAuMiBHRVQgL2hlYWx0aCAyMDAKMTAuMC4wLjMgR0VUIC9oZWFsdGggMjAwCjIwMy4wLjEx
+My4zMyBHRVQgL2FwaS9vcmRlcnMvMzMgMjAwCjEwLjAuMC41IEdFVCAvaGVhbHRoIDIwMAoxMC4w
+LjAuMSBHRVQgL2hlYWx0aCAyMDAKMjAzLjAuMTEzLjM2IEdFVCAvYXBpL29yZGVycy8zNiAyMDAK
+MTAuMC4wLjMgR0VUIC9oZWFsdGggMjAwCjEwLjAuMC40IEdFVCAvaGVhbHRoIDIwMAoyMDMuMC4x
+MTMuMzkgR0VUIC9hcGkvb3JkZXJzLzM5IDIwMAoxMC4wLjAuMSBHRVQgL2hlYWx0aCAyMDAK
+__B64__
+
+# permissions (files first, then folders from deepest up)
+chmod 644 'logs/access.log'
+
+# file dates (some tasks depend on them)
+chmod 755 'logs'
+
+echo "Ready: $H"

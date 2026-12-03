@@ -30,3 +30,8 @@ Source: https://algorithmxlr8.io/devops/engineering/home
 - [AWS](12%20-%20AWS/README.md): 196 pages, 163 top questions
 - [Azure](13%20-%20Azure/README.md): 62 pages, 150 top questions (334 pages not written yet on the site)
 - [Google Cloud](14%20-%20Google%20Cloud/README.md): 109 pages, 139 top questions (83 pages not written yet on the site)
+
+## Practice
+
+- [DevOps Engineering Projects](15%20-%20DevOps%20Engineering%20Projects/README.md): 14 projects with full guides (23 more are not written yet on the site)
+- [DevOps Lab](16%20-%20DevOps%20Lab/README.md): 300 hands-on terminal problems, a local runner, and a guide to building your own lab
