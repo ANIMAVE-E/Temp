@@ -1,0 +1,15 @@
+class PaymentRepository {
+  constructor() { this.payments = new Map(); }
+  createPayment(paymentId, state) {
+    this.payments.set(paymentId, { state });
+  }
+  getState(paymentId) {
+    const p = this.payments.get(paymentId);
+    return p ? p.state : null;
+  }
+  setState(paymentId, state) {
+    const p = this.payments.get(paymentId);
+    if (p) p.state = state;
+  }
+}
+module.exports = { PaymentRepository };

@@ -1,0 +1,3 @@
+enum ShipmentStatus {
+  PENDING, SHIPPED
+}

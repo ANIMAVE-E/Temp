@@ -1,0 +1,7 @@
+# Task Service
+
+A small layered backend: models/ define plain data shapes, repositories/ hold in-memory state, services/
+implement the business logic.
+
+delete_task() must check whether the requesting user owns the PROJECT the task belongs to, not whether they
+created the task itself. Fix services/task_service.py.
