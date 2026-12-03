@@ -14,6 +14,8 @@ A full copy of the **DevOps Lab** from [algorithmxlr8.io](https://algorithmxlr8.
 - `problems/<topic>/<number - slug>/setup.sh`: rebuilds the exact starting files
 - `problems.json`: all problems as data (title, topic, level, task, hints, checks)
 - `lab.sh`: the runner · `Dockerfile`: a safe sandbox · `checks/`: automatic checks
+- **[`BACKEND.md`](BACKEND.md): how the site's lab backend works, point by point, and how to build yours**
+- [`backend-starter/`](backend-starter/): a working API with the same routes as the site, plus 21 tests
 
 ---
 

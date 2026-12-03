@@ -1,0 +1,8 @@
+[
+  { "label": "`webapp/config` is a directory", "test": "[ -d webapp/config ]" },
+  { "label": "`webapp/logs` is a directory", "test": "[ -d webapp/logs ]" },
+  { "label": "`webapp/src` is a directory", "test": "[ -d webapp/src ]" },
+  { "label": "`webapp/src/main.py` is an empty file", "test": "[ -f webapp/src/main.py ] && [ ! -s webapp/src/main.py ]" },
+  { "label": "`webapp/README.md` is an empty file", "test": "[ -f webapp/README.md ] && [ ! -s webapp/README.md ]" },
+  { "label": "`notes.txt` is still there", "test": "[ -f notes.txt ]" }
+]

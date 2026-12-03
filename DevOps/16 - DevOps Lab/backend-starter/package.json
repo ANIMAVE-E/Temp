@@ -1,0 +1,12 @@
+{
+  "name": "devops-lab-backend-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DevOps Lab API: same routes and JSON as algorithmxlr8.io, runs commands in Piston, Docker or local bash",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "EXECUTOR=local node test.js"
+  }
+}
