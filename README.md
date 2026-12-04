@@ -12,4 +12,5 @@ Notes from [algorithmxlr8.io](https://algorithmxlr8.io/), saved as Markdown with
 | [Software Engineer](<Software Engineer>) | JavaScript, Go, C#, OS, Networks, DBMS, Git, Linux, Bash, Behavioural, Spring, Kafka, SQL Lab, Roadmaps | SDE → Software Engineer Bucket |
 | [Java](Java) · [C++](<C++>) · [Python](Python) | 25 modules each | SDE → Software Engineer Bucket → Programming Languages |
 | [DevOps](DevOps) | 14 courses, Projects, DevOps Lab | DevOps → all menus |
+| [LabEx Linux](<LabEx Linux>) | From [labex.io](https://labex.io/learn/linux), not AlgorithmXlr8: 16 Linux courses, 1,862 labs (678 full, 1,184 Pro intro only), 86 skills | labex.io → Learn → Linux |
 | [AI Engineer](<AI Engineer>) | 20 steps (Statistics to Security), AI System Design, AI Agent Development: 2,826 lessons | AI Engineer → all menus |
