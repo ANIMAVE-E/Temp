@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 160" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="460" height="160" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<rect x="20" y="30" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="55" y="30" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="20" y="65" width="35" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><rect x="55" y="65" width="35" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="20" y="100" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="55" y="100" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="45" y="15" text-anchor="middle" font-size="12" fill="#64748b">A</text>
+<rect x="160" y="30" width="30" height="30" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/><rect x="195" y="30" width="30" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="160" y="65" width="30" height="30" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/><rect x="195" y="65" width="30" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="192" y="15" text-anchor="middle" font-size="12" fill="#64748b">B</text>
+<defs><marker id="mmArrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker></defs>
+<line x1="230" y1="80" x2="280" y2="80" stroke="#64748b" stroke-width="2" marker-end="url(#mmArrow)"/>
+<rect x="300" y="30" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="335" y="30" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="300" y="65" width="35" height="30" fill="#e9d5ff" stroke="#7c3aed" stroke-width="2.5"/><rect x="335" y="65" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="300" y="100" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><rect x="335" y="100" width="35" height="30" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="335" y="15" text-anchor="middle" font-size="12" fill="#64748b">Result</text>
+<text x="200" y="145" text-anchor="middle" font-size="12" fill="#334155">row of A dotted with column of B</text>
+</svg>

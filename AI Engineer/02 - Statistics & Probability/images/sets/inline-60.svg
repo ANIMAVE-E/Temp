@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="300" viewBox="0 0 380 300">
+<rect x="0" y="0" width="380" height="300" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<text x="190" y="30" font-size="15" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">Union: A union B</text>
+<clipPath id="clipLeft"><circle cx="150" cy="160" r="85"/></clipPath>
+<clipPath id="clipRight"><circle cx="230" cy="160" r="85"/></clipPath>
+<circle cx="150" cy="160" r="85" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="230" cy="160" r="85" fill="#ef4444" fill-opacity="0.35" stroke="#ef4444" stroke-width="2.5"/>
+
+<text x="105" y="165" font-size="14" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">A</text>
+<text x="275" y="165" font-size="14" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">B</text>
+</svg>

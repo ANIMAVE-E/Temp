@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="150" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<defs><marker id="fArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="15" y="50" width="120" height="55" fill="#f8fafc" stroke="#64748b" stroke-width="2" rx="6"/>
+<text x="75" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">x</text>
+<text x="75" y="92" text-anchor="middle" font-size="11" fill="#64748b">input vector</text>
+<line x1="135" y1="77" x2="178" y2="77" stroke="#64748b" stroke-width="2" marker-end="url(#fArrow)"/>
+<rect x="180" y="50" width="140" height="55" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5" rx="6"/>
+<text x="250" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">W x + b</text>
+<text x="250" y="92" text-anchor="middle" font-size="11" fill="#2563eb">matrix times vector, plus a vector</text>
+<line x1="320" y1="77" x2="363" y2="77" stroke="#64748b" stroke-width="2" marker-end="url(#fArrow)"/>
+<rect x="365" y="50" width="105" height="55" fill="#f8fafc" stroke="#64748b" stroke-width="2" rx="6"/>
+<text x="417" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">y</text>
+<text x="417" y="92" text-anchor="middle" font-size="11" fill="#64748b">output vector</text>
+</svg>

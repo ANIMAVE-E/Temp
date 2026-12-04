@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="220" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<defs><marker id="tArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect x="20" y="60" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="60" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="120" y="60" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="20" y="110" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="70" y="110" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="120" y="110" width="50" height="50" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<g font-size="16" fill="#1e293b" text-anchor="middle" dominant-baseline="middle">
+<text x="45" y="85">1</text><text x="95" y="85">2</text><text x="145" y="85">3</text>
+<text x="45" y="135">4</text><text x="95" y="135">5</text><text x="145" y="135">6</text>
+</g>
+<text x="95" y="195" text-anchor="middle" font-size="12" fill="#64748b">M, shape (2, 3)</text>
+<line x1="185" y1="110" x2="245" y2="110" stroke="#64748b" stroke-width="2" marker-end="url(#tArrow)"/>
+<text x="215" y="98" text-anchor="middle" font-size="12" fill="#64748b">transpose</text>
+<rect x="270" y="35" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="320" y="35" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="270" y="85" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="320" y="85" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="270" y="135" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<rect x="320" y="135" width="50" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="1.5"/>
+<g font-size="16" fill="#1e293b" text-anchor="middle" dominant-baseline="middle">
+<text x="295" y="60">1</text><text x="345" y="60">4</text>
+<text x="295" y="110">2</text><text x="345" y="110">5</text>
+<text x="295" y="160">3</text><text x="345" y="160">6</text>
+</g>
+<text x="320" y="195" text-anchor="middle" font-size="12" fill="#64748b">M transpose, shape (3, 2)</text>
+</svg>

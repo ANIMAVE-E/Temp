@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340">
+<rect x="0" y="0" width="780" height="340" fill="#ffffff"/>
+<rect x="10" y="10" width="360" height="320" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<rect x="410" y="10" width="360" height="320" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<text x="190" y="35" font-size="16" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="bold">Convex: one bowl</text>
+<text x="590" y="35" font-size="16" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="bold">Non-convex: bumpy landscape</text>
+<line x1="30" y1="290" x2="350" y2="290" stroke="#64748b" stroke-width="2"/>
+<line x1="40" y1="300" x2="40" y2="60" stroke="#64748b" stroke-width="2"/>
+<path d="M 55 260 Q 190 60 335 260" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="190" cy="235" r="6" fill="#2563eb"/>
+<text x="190" y="222" font-size="12" fill="#2563eb" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">global minimum</text>
+<line x1="430" y1="290" x2="750" y2="290" stroke="#64748b" stroke-width="2"/>
+<line x1="440" y1="300" x2="440" y2="60" stroke="#64748b" stroke-width="2"/>
+<path d="M 455 220 C 480 260, 500 260, 520 210 C 540 160, 560 150, 585 190 C 610 240, 630 270, 660 200 C 685 140, 710 120, 735 160" fill="none" stroke="#ef4444" stroke-width="3"/>
+<circle cx="520" cy="210" r="6" fill="#64748b"/>
+<text x="520" y="197" font-size="11" fill="#64748b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">local min</text>
+<circle cx="660" cy="200" r="6" fill="#64748b"/>
+<text x="660" y="187" font-size="11" fill="#64748b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">local min</text>
+<circle cx="585" cy="190" r="6" fill="#ef4444"/>
+<text x="585" y="177" font-size="11" fill="#ef4444" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">local max</text>
+<text x="190" y="315" font-size="12" fill="#64748b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">any starting point rolls to the same bottom</text>
+<text x="590" y="315" font-size="12" fill="#64748b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">different starting points can get stuck in different dips</text>
+</svg>

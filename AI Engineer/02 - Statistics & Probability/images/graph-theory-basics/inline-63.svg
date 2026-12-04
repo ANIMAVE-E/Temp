@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="300" viewBox="0 0 430 300">
+<rect x="0" y="0" width="430" height="300" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<text x="215" y="28" font-size="15" fill="#1e293b" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">An undirected graph: vertices and edges</text>
+<line x1="90" y1="70" x2="270" y2="60" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="90" y1="70" x2="90" y2="210" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="90" y1="70" x2="180" y2="150" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="270" y1="60" x2="340" y2="170" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="270" y1="60" x2="180" y2="150" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="340" y1="170" x2="220" y2="240" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="220" y1="240" x2="90" y2="210" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="90" y1="210" x2="180" y2="150" stroke="#94a3b8" stroke-width="1.5"/>
+
+<circle cx="90" cy="70" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="90" y="75" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">A</text>
+
+<circle cx="270" cy="60" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="270" y="65" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">B</text>
+
+<circle cx="340" cy="170" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="340" y="175" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">C</text>
+
+<circle cx="220" cy="240" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="220" y="245" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">D</text>
+
+<circle cx="90" cy="210" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="90" y="215" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">E</text>
+
+<circle cx="180" cy="150" r="20" fill="#5b5fc7" stroke="#3f3fa0" stroke-width="1.5"/>
+<text x="180" y="155" font-size="14" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="600">F</text>
+</svg>

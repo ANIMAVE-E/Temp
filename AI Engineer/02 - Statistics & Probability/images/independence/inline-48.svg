@@ -1,0 +1,34 @@
+<svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="380" height="300" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<circle cx="190" cy="35" r="18" fill="#64748b"/>
+<text x="190" y="40" font-size="11" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Start</text>
+<line x1="190" y1="53" x2="100" y2="110" stroke="#64748b" stroke-width="2"/>
+<line x1="190" y1="53" x2="280" y2="110" stroke="#64748b" stroke-width="2"/>
+<text x="128" y="78" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<text x="235" y="78" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<circle cx="100" cy="128" r="18" fill="#2563eb"/>
+<text x="100" y="133" font-size="11" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">H</text>
+<circle cx="280" cy="128" r="18" fill="#2563eb"/>
+<text x="280" y="133" font-size="11" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">T</text>
+<line x1="100" y1="146" x2="55" y2="215" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="146" x2="145" y2="215" stroke="#64748b" stroke-width="2"/>
+<text x="62" y="182" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<text x="128" y="182" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<line x1="280" y1="146" x2="235" y2="215" stroke="#64748b" stroke-width="2"/>
+<line x1="280" y1="146" x2="325" y2="215" stroke="#64748b" stroke-width="2"/>
+<text x="242" y="182" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<text x="308" y="182" font-size="12" fill="#334155" font-family="Arial, Helvetica, sans-serif">0.5</text>
+<circle cx="55" cy="233" r="18" fill="#ef4444"/>
+<text x="55" y="238" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">HH</text>
+<circle cx="145" cy="233" r="18" fill="#ef4444"/>
+<text x="145" y="238" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">HT</text>
+<circle cx="235" cy="233" r="18" fill="#ef4444"/>
+<text x="235" y="238" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">TH</text>
+<circle cx="325" cy="233" r="18" fill="#ef4444"/>
+<text x="325" y="238" font-size="10" fill="#ffffff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">TT</text>
+<text x="55" y="268" font-size="11" fill="#1e293b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">0.25</text>
+<text x="145" y="268" font-size="11" fill="#1e293b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">0.25</text>
+<text x="235" y="268" font-size="11" fill="#1e293b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">0.25</text>
+<text x="325" y="268" font-size="11" fill="#1e293b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">0.25</text>
+<text x="190" y="292" font-size="11" fill="#64748b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">Second flip probability stays 0.5 either way</text>
+</svg>

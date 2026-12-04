@@ -1,0 +1,10 @@
+<svg viewBox="0 0 380 300" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="380" height="300" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<circle cx="150" cy="150" r="95" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="230" cy="150" r="95" fill="#fee2e2" stroke="#ef4444" stroke-width="2" opacity="0.75"/>
+<text x="105" y="90" font-size="15" fill="#1e293b" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="270" y="90" font-size="15" fill="#1e293b" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="190" y="155" font-size="13" text-anchor="middle" fill="#1e293b" font-family="Arial, Helvetica, sans-serif">A and B</text>
+<line x1="230" y1="55" x2="230" y2="245" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="230" y="270" font-size="13" text-anchor="middle" fill="#64748b" font-family="Arial, Helvetica, sans-serif">Only the B side counts once conditioned</text>
+</svg>

@@ -60,7 +60,7 @@ The site has a **track switch** button at the top right (next to the theme butto
 | # | Track | Home URL | Top menus | In repo |
 |---|---|---|---|---|
 | 1 | **SDE** | [/](https://algorithmxlr8.io/) | System Design · Data Structures & Algorithms · Software Engineer Bucket · Engineering Newsletter | ✅ (except newsletter) |
-| 2 | **AI Engineer** | [/ai/engineering/home](https://algorithmxlr8.io/ai/engineering/home) | AI Engineering · AI Agent Development · Engineering Newsletter | ❌ (only Python, which is shared) |
+| 2 | **AI Engineer** | [/ai/engineering/home](https://algorithmxlr8.io/ai/engineering/home) | AI Engineering · AI Agent Development · Engineering Newsletter | ✅ [AI Engineer](<AI Engineer>) (except newsletter) |
 | 3 | **DevOps** | [/devops/engineering/home](https://algorithmxlr8.io/devops/engineering/home) | DevOps Engineering (Complete One) · DevOps Engineer Bucket · Engineering Newsletter | ✅ |
 | 4 | **Blockchain** | [/blockchain/engineering/home](https://algorithmxlr8.io/blockchain/engineering/home) | Blockchain Fundamentals · Cryptography & Security · Engineering Newsletter | ❌ |
 | 5 | **Aptitude / Reasoning** | [/aptitude-reasoning](https://algorithmxlr8.io/aptitude-reasoning) | Master Concepts · Practice Aptitude · Practice Reasoning · Practice Verbal | ❌ |
@@ -185,7 +185,9 @@ This small menu is the same in every track except Aptitude.
 
 ## 6. Track 2: AI Engineer
 
-Blue bar: "Master AI Engineering In A Systematic Way ...". The home page shows 3 steps: **Step 1 Know this before AI** → **Step 2 Start your AI learning** (needs basic Python) → **Step 3 Build real AI agents** (needs LLM basics, prompting and RAG).
+Repo folder: [AI Engineer](<AI Engineer>), 2826 lesson pages. Its [README](<AI Engineer/README.md>) explains the whole AI arrangement in detail.
+
+Blue bar: "Master AI Engineering In A Systematic Way ...". The home page shows 3 steps: **Step 1 Know this before AI** → **Step 2 Start your AI learning** (needs basic Python) → **Step 3 Build real AI agents** (needs LLM basics, prompting and RAG). Below them, the list **"AI Engineering (Complete One)"** numbers the courses **Step 1 to Step 20**. Folder numbers in the repo are the same step numbers.
 
 ### 6.1 Menu "AI Engineering" (subtitle: Your Complete AI Path)
 
@@ -193,51 +195,37 @@ The panel has 3 big blocks.
 
 **Block A: AI Engineer ↗** ("Your complete AI path from Python to production")
 
-| Group | Course | Grey line | Site URL | Status |
-|---|---|---|---|---|
-| FOUNDATIONS | Python for AI | Python Fundamentals Before You Start | [/languages/python](https://algorithmxlr8.io/languages/python) | ✅ same as [Python](<Python>) |
-| FOUNDATIONS | Statistics & Probability | Linear Algebra, Calculus & Probability | [/ai/engineering/home/math-statistics](https://algorithmxlr8.io/ai/engineering/home/math-statistics) | ❌ |
-| FOUNDATIONS | NumPy & Pandas for ML/AI Engineers | Arrays, DataFrames & Feature Engineering | [/ai/engineering/home/numpy-pandas-ml](https://algorithmxlr8.io/ai/engineering/home/numpy-pandas-ml) | ❌ |
-| FOUNDATIONS | Data Cleaning & Data Visualization | Cleaning, Matplotlib, Seaborn, Plotly & ML Plots | [/ai/engineering/home/data-visualization](https://algorithmxlr8.io/ai/engineering/home/data-visualization) | ❌ |
-| FOUNDATIONS | FastAPI | Build Production APIs in Python | [/ai/engineering/home/fastapi](https://algorithmxlr8.io/ai/engineering/home/fastapi) | ❌ |
-| MACHINE LEARNING | Machine Learning Fundamentals | Regression, Trees & Clustering | [/ai/engineering/home/classical-ml](https://algorithmxlr8.io/ai/engineering/home/classical-ml) | ❌ |
-| MACHINE LEARNING | Deep Learning Fundamentals | Neural Nets, Transformers & Training | [/ai/engineering/home/deep-learning](https://algorithmxlr8.io/ai/engineering/home/deep-learning) | ❌ |
-| MACHINE LEARNING | PyTorch | Tensors, Autograd, Training & Deployment | [/ai/engineering/home/pytorch](https://algorithmxlr8.io/ai/engineering/home/pytorch) | ❌ |
-| LLM ENGINEERING | Prompting & APIs | Prompt Engineering & Model APIs | [/ai/engineering/home/prompting-apis](https://algorithmxlr8.io/ai/engineering/home/prompting-apis) | ❌ |
-| LLM ENGINEERING | RAG & Vector Search | Embeddings, Chunking & Reranking | [/ai/engineering/home/rag-vector-search](https://algorithmxlr8.io/ai/engineering/home/rag-vector-search) | ❌ |
-| LLM ENGINEERING | Fine-Tuning | LoRA, RLHF & Quantization | [/ai/engineering/home/fine-tuning](https://algorithmxlr8.io/ai/engineering/home/fine-tuning) | ❌ |
-| LLM ENGINEERING | MCP | Standard Tool-Calling Interface | [/ai/engineering/home/mcp](https://algorithmxlr8.io/ai/engineering/home/mcp) | ❌ |
-| LLM ENGINEERING | Hugging Face Ecosystem | Transformers, Datasets, PEFT & Deployment | [/ai/engineering/home/huggingface](https://algorithmxlr8.io/ai/engineering/home/huggingface) | ❌ |
-| AI AGENTS | AI Agents & Tool Calling | Agent Loops, ReAct & Memory | [/ai/engineering/home/agent-patterns](https://algorithmxlr8.io/ai/engineering/home/agent-patterns) | ❌ |
-| AI AGENTS | Orchestration Frameworks | LangChain, LangGraph & Workflows | [/ai/engineering/home/orchestration-frameworks](https://algorithmxlr8.io/ai/engineering/home/orchestration-frameworks) | ❌ |
-| AI AGENTS | LangGraph | Stateful Graph-Based AI Agents | [/ai/engineering/home/langgraph](https://algorithmxlr8.io/ai/engineering/home/langgraph) | ❌ |
-| DEPLOYMENT | Deployment & LLMOps | Serving, Scaling & Observability | [/ai/engineering/home/deployment-llmops](https://algorithmxlr8.io/ai/engineering/home/deployment-llmops) | ❌ |
-| DEPLOYMENT | AI Safety & Evaluation | Eval Frameworks & Red Teaming | [/ai/engineering/home/evaluation-safety](https://algorithmxlr8.io/ai/engineering/home/evaluation-safety) | ❌ |
-| DEPLOYMENT | Security | Privacy, Jailbreaks & Compliance | [/ai/engineering/home/security](https://algorithmxlr8.io/ai/engineering/home/security) | ❌ |
+| Menu column | Course | Grey line | Step | Repo folder | Lessons | Status |
+|---|---|---|---|---|---|---|
+| FOUNDATIONS | Python for AI | Python Fundamentals Before You Start | — | [Python](<Python>) (same course as SDE) | 161 | ✅ |
+| FOUNDATIONS | [Statistics & Probability](https://algorithmxlr8.io/ai/engineering/home/math-statistics) | Linear Algebra, Calculus & Probability | 2 | [AI Engineer/02 - Statistics & Probability](<AI Engineer/02 - Statistics & Probability>) | 94 | ✅ |
+| FOUNDATIONS | [NumPy & Pandas for ML/AI Engineers](https://algorithmxlr8.io/ai/engineering/home/numpy-pandas-ml) | Arrays, DataFrames & Feature Engineering | 3 | [AI Engineer/03 - NumPy & Pandas for ML-AI Engineers](<AI Engineer/03 - NumPy & Pandas for ML-AI Engineers>) | 73 | ✅ |
+| FOUNDATIONS | [Data Cleaning & Data Visualization](https://algorithmxlr8.io/ai/engineering/home/data-visualization) | Cleaning, Matplotlib, Seaborn, Plotly & ML Plots | 4 | [AI Engineer/04 - Data Cleaning & Data Visualization](<AI Engineer/04 - Data Cleaning & Data Visualization>) | 71 | ✅ |
+| FOUNDATIONS | [FastAPI](https://algorithmxlr8.io/ai/engineering/home/fastapi) | Build Production APIs in Python | 5 | [AI Engineer/05 - FastAPI](<AI Engineer/05 - FastAPI>) | 180 | ✅ |
+| MACHINE LEARNING | [Machine Learning Fundamentals](https://algorithmxlr8.io/ai/engineering/home/classical-ml) | Regression, Trees & Clustering | 6 | [AI Engineer/06 - Machine Learning Fundamentals](<AI Engineer/06 - Machine Learning Fundamentals>) | 194 | ✅ |
+| MACHINE LEARNING | [Deep Learning Fundamentals](https://algorithmxlr8.io/ai/engineering/home/deep-learning) | Neural Nets, Transformers & Training | 7 | [AI Engineer/07 - Deep Learning Fundamentals](<AI Engineer/07 - Deep Learning Fundamentals>) | 273 | ✅ |
+| MACHINE LEARNING | [PyTorch](https://algorithmxlr8.io/ai/engineering/home/pytorch) | Tensors, Autograd, Training & Deployment | 8 | [AI Engineer/08 - PyTorch](<AI Engineer/08 - PyTorch>) | 63 | ✅ |
+| LLM ENGINEERING | [Prompting & APIs](https://algorithmxlr8.io/ai/engineering/home/prompting-apis) | Prompt Engineering & Model APIs | 9 | [AI Engineer/09 - Prompting & APIs](<AI Engineer/09 - Prompting & APIs>) | 201 | ✅ |
+| LLM ENGINEERING | [RAG & Vector Search](https://algorithmxlr8.io/ai/engineering/home/rag-vector-search) | Embeddings, Chunking & Reranking | 10 | [AI Engineer/10 - RAG & Vector Search](<AI Engineer/10 - RAG & Vector Search>) | 170 | ✅ |
+| LLM ENGINEERING | [Fine-Tuning](https://algorithmxlr8.io/ai/engineering/home/fine-tuning) | LoRA, RLHF & Quantization | 11 | [AI Engineer/11 - Fine-Tuning](<AI Engineer/11 - Fine-Tuning>) | 204 | ✅ |
+| LLM ENGINEERING | [MCP](https://algorithmxlr8.io/ai/engineering/home/mcp) | Standard Tool-Calling Interface | 12 | [AI Engineer/12 - MCP](<AI Engineer/12 - MCP>) | 175 | ✅ |
+| LLM ENGINEERING | [Hugging Face Ecosystem](https://algorithmxlr8.io/ai/engineering/home/huggingface) | Transformers, Datasets, PEFT & Deployment | 13 | [AI Engineer/13 - Hugging Face Ecosystem](<AI Engineer/13 - Hugging Face Ecosystem>) | 56 | ✅ |
+| AI AGENTS | [AI Agents & Tool Calling](https://algorithmxlr8.io/ai/engineering/home/agent-patterns) | Agent Loops, ReAct & Memory | 14 | [AI Engineer/14 - AI Agents & Tool Calling](<AI Engineer/14 - AI Agents & Tool Calling>) | 60 | ✅ |
+| AI AGENTS | [Orchestration Frameworks](https://algorithmxlr8.io/ai/engineering/home/orchestration-frameworks) | LangChain, LangGraph & Workflows | 15 | [AI Engineer/15 - Orchestration Frameworks](<AI Engineer/15 - Orchestration Frameworks>) | 47 | ✅ |
+| AI AGENTS | [LangGraph](https://algorithmxlr8.io/ai/engineering/home/langgraph) | Stateful Graph-Based AI Agents | 17 | [AI Engineer/17 - LangGraph](<AI Engineer/17 - LangGraph>) | 216 | ✅ |
+| DEPLOYMENT | [Deployment & LLMOps](https://algorithmxlr8.io/ai/engineering/home/deployment-llmops) | Serving, Scaling & Observability | 18 | [AI Engineer/18 - Deployment & LLMOps](<AI Engineer/18 - Deployment & LLMOps>) | 41 | ✅ |
+| DEPLOYMENT | [AI Safety & Evaluation](https://algorithmxlr8.io/ai/engineering/home/evaluation-safety) | Eval Frameworks & Red Teaming | 19 | [AI Engineer/19 - AI Safety & Evaluation](<AI Engineer/19 - AI Safety & Evaluation>) | 181 | ✅ |
+| DEPLOYMENT | [Security](https://algorithmxlr8.io/ai/engineering/home/security) | Privacy, Jailbreaks & Compliance | 20 | [AI Engineer/20 - Security](<AI Engineer/20 - Security>) | 43 | ✅ |
 
-**Block B: AI Project to Understand ↗** ("Build your own AI systems step by step"). Group BUILD YOUR OWN: LLM Client, Embedding Engine, Vector Database, RAG System, AI Memory System, Prompt Engineering Framework, Structured Output Engine, Tool Calling Framework, MCP Server, MCP Client, Planner, Workflow Engine, then the link **All 26 projects** → [/ai/engineering/home/ai-project](https://algorithmxlr8.io/ai/engineering/home/ai-project). Status ❌.
+**Block B: AI Project to Understand ↗** ("Build your own AI systems step by step"). Column BUILD YOUR OWN: LLM Client, Embedding Engine, Vector Database, RAG System, AI Memory System, Prompt Engineering Framework, Structured Output Engine, Tool Calling Framework, MCP Server, MCP Client, Planner, Workflow Engine, then **All 26 projects** → [/ai/engineering/home/ai-project](https://algorithmxlr8.io/ai/engineering/home/ai-project). On the home page this is **Step 16: Basic AI Agent Projects**. Repo: [AI Engineer/16 - Basic AI Agent Projects](<AI Engineer/16 - Basic AI Agent Projects>), 26 projects ✅.
 
-**Block C: AI System Design ↗** ("132 lessons on LLM, RAG and agent systems"). Group LEARN TO DESIGN:
+**Block C: AI System Design ↗** ("132 lessons on LLM, RAG and agent systems"). Column LEARN TO DESIGN: Foundations of AI System Design · LLM Serving and Inference · Caching, Rate Limits and Resilience · Scaling, Latency and Cost · RAG System Design · Agent System Design · Workflow and Orchestration Design · MCP and Tool Platform Design · Observability and Evaluation in Production · MLOps and Training Platform Design · Deployment and Security. The site builds it from lessons of the other AI courses. Repo: [AI Engineer/21 - AI System Design](<AI Engineer/21 - AI System Design>) (an index that links to those lessons) ✅.
 
-| Module | Grey line |
-|---|---|
-| Foundations of AI System Design ([link](https://algorithmxlr8.io/ai/engineering/home/ai-system-design/foundations)) | Building blocks of LLM and agent apps |
-| LLM Serving and Inference | Fast and efficient model serving |
-| Caching, Rate Limits and Resilience | Staying up when parts fail |
-| Scaling, Latency and Cost | More users without a bigger bill |
-| RAG System Design | Designing retrieval based assistants |
-| Agent System Design | Runtimes, tools and memory for agents |
-| Workflow and Orchestration Design | Pipelines that survive failures |
-| MCP and Tool Platform Design | Tool servers shared by many agents |
-| Observability and Evaluation in Production | Tracing, metrics and quality checks |
-| MLOps and Training Platform Design | Data, training and release pipelines |
-| Deployment and Security | Shipping AI services safely |
-
-Status ❌.
+**Step 1: Software Development Fundamentals** ("DSA & System Design Basics") is on the home page, not in the menu. The site has no AI-side lessons for its 19 skills. Repo: [AI Engineer/01 - Software Development Fundamentals](<AI Engineer/01 - Software Development Fundamentals>) maps each skill to the course in this repo.
 
 ### 6.2 Menu "AI Agent Development" (subtitle: Agents from Scratch to Production)
 
-A direct link (no panel): [/ai/engineering/home/ai-agent-development](https://algorithmxlr8.io/ai/engineering/home/ai-agent-development). The route list also has `/ai/engineering/home/agent-projects`. Status ❌.
+A direct link (no panel): [/ai/engineering/home/ai-agent-development](https://algorithmxlr8.io/ai/engineering/home/ai-agent-development). It is "Step 3 · Build real AI agents" on the home page. Repo: [AI Engineer/22 - AI Agent Development](<AI Engineer/22 - AI Agent Development>), 29 modules, 458 lessons ✅. The page [/ai/engineering/home/agent-projects](https://algorithmxlr8.io/ai/engineering/home/agent-projects) only says "COMING SOON".
 
 ### 6.3 Menu "Engineering Newsletter"
 
@@ -340,7 +328,7 @@ SDE home ([/](https://algorithmxlr8.io/)):
 | Group | Links (site URL) | In repo |
 |---|---|---|
 | Course | Course `New` (`/course`) | — |
-| Learn | Data Structures & Algorithms Patterns (`/dsa-patterns`) · Low-Level Design (`/lld`) · High-Level Design (`/hld`) · AI Engineering (`/ai/engineering/home`) · DevOps Engineering (`/devops/engineering/home`) · Blockchain Engineering (`/blockchain/engineering/home`) · Cryptography (`/crypto`) · Interview Patterns (`/system-design/interview-pattern`) | DSA ✅ · LLD ✅ · HLD ✅ · AI ❌ · DevOps ✅ · Blockchain ❌ · Crypto ❌ · Patterns ✅ |
+| Learn | Data Structures & Algorithms Patterns (`/dsa-patterns`) · Low-Level Design (`/lld`) · High-Level Design (`/hld`) · AI Engineering (`/ai/engineering/home`) · DevOps Engineering (`/devops/engineering/home`) · Blockchain Engineering (`/blockchain/engineering/home`) · Cryptography (`/crypto`) · Interview Patterns (`/system-design/interview-pattern`) | DSA ✅ · LLD ✅ · HLD ✅ · AI ✅ · DevOps ✅ · Blockchain ❌ · Crypto ❌ · Patterns ✅ |
 | Practice | DSA Problems (`/practice`) · LLD Problems (`/lld-problems`) · HLD Problems (`/hld-problems`) · DSA by Companies (`/dsa-companies`) · DSA Quick Revision (`/dsa-quick-revision`) | all ✅ |
 | Planly | DSA Planly · System Design Planly · DevOps Planly · AI Engineer Planly | personal tool |
 | CS Core | Operating System · Computer Networks · DBMS & SQL | ✅ |
@@ -390,6 +378,7 @@ ANIMAVE-E/Temp (main)
 │   ├── 03 - Quick Revision (Before Interview)/
 │   └── 04 - Company-specific Problems/   one .md per company
 ├── Java/  C++/  Python/          25 modules each (01 … 25)
+├── AI Engineer/                  steps 01 … 20 + 21 AI System Design + 22 AI Agent Development
 ├── Software Engineer/
 │   ├── 01 - Programming Languages/   JavaScript, Go, C#
 │   ├── 02 - CS Fundamentals/         Operating System, Computer Networks, DBMS & SQL
@@ -435,6 +424,12 @@ Inside every course folder:
 | Topic | Folder |
 |---|---|
 | Accessibility and i18n (frontend) | [System Design/05 - System Design For Frontend Engineers](<System Design/05 - System Design For Frontend Engineers>) |
+| AI agent development (production agents, A2A, multi-agent) | [AI Engineer/22 - AI Agent Development](<AI Engineer/22 - AI Agent Development>) |
+| AI agents, ReAct, tool calling | [AI Engineer/14 - AI Agents & Tool Calling](<AI Engineer/14 - AI Agents & Tool Calling>) |
+| AI projects (build your own LLM client, vector DB...) | [AI Engineer/16 - Basic AI Agent Projects](<AI Engineer/16 - Basic AI Agent Projects>) |
+| AI safety, evaluation, red teaming | [AI Engineer/19 - AI Safety & Evaluation](<AI Engineer/19 - AI Safety & Evaluation>) |
+| AI security, jailbreaks, privacy | [AI Engineer/20 - Security](<AI Engineer/20 - Security>) |
+| AI system design (LLM, RAG, agent systems) | [AI Engineer/21 - AI System Design](<AI Engineer/21 - AI System Design>) |
 | Ansible | [DevOps/06 - Ansible](<DevOps/06 - Ansible>) |
 | API Design, REST, GraphQL, gRPC | [System Design/06 - API Design](<System Design/06 - API Design>) |
 | Arrays | [dsa/05 - Arrays](<dsa/05 - Arrays>) |
@@ -456,18 +451,22 @@ Inside every course folder:
 | Company-wise DSA questions | [DSA Practice/04 - Company-specific Problems](<DSA Practice/04 - Company-specific Problems>) |
 | Computer Networks | [Software Engineer/02 - CS Fundamentals/02 - Computer Networks](<Software Engineer/02 - CS Fundamentals/02 - Computer Networks>) |
 | Concurrency, threads, locks | [System Design/10 - Master Concurrent Interview](<System Design/10 - Master Concurrent Interview>) |
+| Data cleaning, Matplotlib, Seaborn | [AI Engineer/04 - Data Cleaning & Data Visualization](<AI Engineer/04 - Data Cleaning & Data Visualization>) |
 | Database Design, normalization | [System Design/07 - Database Design](<System Design/07 - Database Design>) |
 | DBMS & SQL theory | [Software Engineer/02 - CS Fundamentals/03 - DBMS & SQL](<Software Engineer/02 - CS Fundamentals/03 - DBMS & SQL>) |
 | Debugging real backend bugs | [System Design/11 - Real Backend Problem Solving](<System Design/11 - Real Backend Problem Solving>) |
+| Deep learning, transformers | [AI Engineer/07 - Deep Learning Fundamentals](<AI Engineer/07 - Deep Learning Fundamentals>) |
 | Deque | [dsa/17 - Deque](<dsa/17 - Deque>) |
 | Design Patterns (GoF) | [System Design/01 - Master Low Level Design](<System Design/01 - Master Low Level Design>) → 07 to 10 |
 | DevOps hands-on lab | [DevOps/16 - DevOps Lab](<DevOps/16 - DevOps Lab>) |
 | DevOps projects | [DevOps/15 - DevOps Engineering Projects](<DevOps/15 - DevOps Engineering Projects>) |
 | Docker | [DevOps/02 - Docker](<DevOps/02 - Docker>) |
-| DSA-31 sheet | [DSA Practice/01 - DSA-31 Sheet](<DSA Practice/01 - DSA-31 Sheet>) |
 | DSA solutions (code) | [DSA Practice/00 - Problem Solutions](<DSA Practice/00 - Problem Solutions>) |
+| DSA-31 sheet | [DSA Practice/01 - DSA-31 Sheet](<DSA Practice/01 - DSA-31 Sheet>) |
 | Dynamic Programming | [dsa/33 - Dynamic Programming](<dsa/33 - Dynamic Programming>) |
+| FastAPI | [AI Engineer/05 - FastAPI](<AI Engineer/05 - FastAPI>) |
 | Fenwick Tree | [dsa/25 - Fenwick Tree (Binary Indexed Tree)](<dsa/25 - Fenwick Tree (Binary Indexed Tree)>) |
+| Fine-tuning, LoRA, RLHF | [AI Engineer/11 - Fine-Tuning](<AI Engineer/11 - Fine-Tuning>) |
 | Frontend system design | [System Design/05 - System Design For Frontend Engineers](<System Design/05 - System Design For Frontend Engineers>) |
 | Git | [Software Engineer/03 - Engineering Tools/01 - Git](<Software Engineer/03 - Engineering Tools/01 - Git>) |
 | Go | [Software Engineer/01 - Programming Languages/02 - Go](<Software Engineer/01 - Programming Languages/02 - Go>) |
@@ -478,28 +477,38 @@ Inside every course folder:
 | Heaps | [dsa/28 - Heaps](<dsa/28 - Heaps>) |
 | HLD (concepts) | [System Design/03 - Master High Level Design](<System Design/03 - Master High Level Design>) |
 | HLD interview problems | [System Design/04 - High Level Design Interview Practice](<System Design/04 - High Level Design Interview Practice>) |
+| Hugging Face | [AI Engineer/13 - Hugging Face Ecosystem](<AI Engineer/13 - Hugging Face Ecosystem>) |
 | Intervals | [dsa/29 - Intervals](<dsa/29 - Intervals>) |
 | Java | [Java](<Java>) |
 | JavaScript | [Software Engineer/01 - Programming Languages/01 - JavaScript](<Software Engineer/01 - Programming Languages/01 - JavaScript>) |
 | Kadane's Algorithm | [dsa/12 - Kadane's Algorithm](<dsa/12 - Kadane's Algorithm>) |
 | Kafka | [Software Engineer/05 - Backend Engineering/02 - Kafka A to Z](<Software Engineer/05 - Backend Engineering/02 - Kafka A to Z>) |
 | Kubernetes | [DevOps/03 - Kubernetes](<DevOps/03 - Kubernetes>) |
+| LangChain, orchestration | [AI Engineer/15 - Orchestration Frameworks](<AI Engineer/15 - Orchestration Frameworks>) |
+| LangGraph | [AI Engineer/17 - LangGraph](<AI Engineer/17 - LangGraph>) |
 | Linked List | [dsa/14 - Linked List](<dsa/14 - Linked List>) |
 | Linux (DevOps) | [DevOps/01 - Linux](<DevOps/01 - Linux>) |
 | Linux (software engineer) | [Software Engineer/03 - Engineering Tools/02 - Linux](<Software Engineer/03 - Engineering Tools/02 - Linux>) |
 | LLD (concepts, SOLID, UML) | [System Design/01 - Master Low Level Design](<System Design/01 - Master Low Level Design>) |
 | LLD interview problems, machine coding | [System Design/02 - Low Level Design Interview Practice](<System Design/02 - Low Level Design Interview Practice>) |
+| LLMOps, model serving | [AI Engineer/18 - Deployment & LLMOps](<AI Engineer/18 - Deployment & LLMOps>) |
 | Load Balancing | [System Design/03 - Master High Level Design](<System Design/03 - Master High Level Design>) → 04 - Load Balancing |
+| Machine learning (regression, trees, clustering) | [AI Engineer/06 - Machine Learning Fundamentals](<AI Engineer/06 - Machine Learning Fundamentals>) |
 | Maths / Geometry | [dsa/34 - Maths - Geometry](<dsa/34 - Maths - Geometry>) |
 | Matrix | [dsa/13 - Matrix](<dsa/13 - Matrix>) |
+| MCP (Model Context Protocol) | [AI Engineer/12 - MCP](<AI Engineer/12 - MCP>) |
 | Microservices (Spring) | [Software Engineer/05 - Backend Engineering/01 - Spring Boot & Microservices](<Software Engineer/05 - Backend Engineering/01 - Spring Boot & Microservices>) |
 | Monitoring, Prometheus, Grafana | [DevOps/09 - Monitoring & Logging](<DevOps/09 - Monitoring & Logging>) |
+| NumPy & Pandas | [AI Engineer/03 - NumPy & Pandas for ML-AI Engineers](<AI Engineer/03 - NumPy & Pandas for ML-AI Engineers>) |
 | OpenShift | [DevOps/04 - OpenShift](<DevOps/04 - OpenShift>) |
 | Operating System | [Software Engineer/02 - CS Fundamentals/01 - Operating System](<Software Engineer/02 - CS Fundamentals/01 - Operating System>) |
 | Prefix Sum | [dsa/10 - Prefix Sum](<dsa/10 - Prefix Sum>) |
+| Prompt engineering, LLM APIs | [AI Engineer/09 - Prompting & APIs](<AI Engineer/09 - Prompting & APIs>) |
 | Python | [Python](<Python>) |
+| PyTorch | [AI Engineer/08 - PyTorch](<AI Engineer/08 - PyTorch>) |
 | Queues | [dsa/16 - Queues](<dsa/16 - Queues>) |
 | Quick revision before interview | [DSA Practice/03 - Quick Revision (Before Interview)](<DSA Practice/03 - Quick Revision (Before Interview)>) |
+| RAG, embeddings, vector search | [AI Engineer/10 - RAG & Vector Search](<AI Engineer/10 - RAG & Vector Search>) |
 | Rate Limiting | [System Design/03 - Master High Level Design](<System Design/03 - Master High Level Design>) → 08 |
 | Recursion & Backtracking | [dsa/19 - Recursion & Backtracking](<dsa/19 - Recursion & Backtracking>) |
 | Repository / multi-file bug fixing | [System Design/12 - Repository Based Problem Solving](<System Design/12 - Repository Based Problem Solving>) |
@@ -514,6 +523,7 @@ Inside every course folder:
 | SQL practice problems | [Software Engineer/06 - Labs & Roadmaps/01 - SQL Lab](<Software Engineer/06 - Labs & Roadmaps/01 - SQL Lab>) |
 | SRE, SLOs | [DevOps/11 - SRE](<DevOps/11 - SRE>) |
 | Stacks | [dsa/15 - Stacks](<dsa/15 - Stacks>) |
+| Statistics, probability, linear algebra | [AI Engineer/02 - Statistics & Probability](<AI Engineer/02 - Statistics & Probability>) |
 | Strings | [dsa/06 - Strings](<dsa/06 - Strings>) |
 | System Design Patterns | [System Design/09 - System Design Patterns](<System Design/09 - System Design Patterns>) |
 | Terraform | [DevOps/05 - Terraform](<DevOps/05 - Terraform>) |
@@ -541,10 +551,6 @@ Inside every course folder:
 
 | Track | Part | Site URL |
 |---|---|---|
-| AI Engineer | AI Engineer path (18 courses besides Python) | [/ai/engineering/home](https://algorithmxlr8.io/ai/engineering/home) |
-| AI Engineer | AI Project to Understand (26 projects) | [/ai/engineering/home/ai-project](https://algorithmxlr8.io/ai/engineering/home/ai-project) |
-| AI Engineer | AI System Design (132 lessons, 11 modules) | [/ai/engineering/home/ai-system-design/foundations](https://algorithmxlr8.io/ai/engineering/home/ai-system-design/foundations) |
-| AI Engineer | AI Agent Development | [/ai/engineering/home/ai-agent-development](https://algorithmxlr8.io/ai/engineering/home/ai-agent-development) |
 | Blockchain | Blockchain Fundamentals | [/blockchain](https://algorithmxlr8.io/blockchain) |
 | Blockchain | Cryptography & Security | [/crypto](https://algorithmxlr8.io/crypto) |
 | Aptitude | Master Aptitude, Reasoning, Verbal + 3 practice sets | [/aptitude-reasoning](https://algorithmxlr8.io/aptitude-reasoning) |
@@ -561,6 +567,9 @@ Inside every course folder:
 | C++, Java, Python sit in **Software Engineer Bucket → Programming Languages** | They sit at the **repo root** (`C++/`, `Java/`, `Python/`) | They were downloaded first, before the bucket. JavaScript, Go and C# are inside `Software Engineer/01 - Programming Languages/`. |
 | "Master DSA with Patterns" sits in the **DSA menu** next to the sheets | Patterns are in `dsa/`, sheets in `DSA Practice/` | Downloaded at different times. `DSA Practice/README.md` links to `dsa/`. |
 | "Python for AI" in the AI menu | Same as `Python/` | The site reuses the Python course. |
+| AI System Design looks like its own course (132 lessons) | `AI Engineer/21 - AI System Design/README.md` links to lessons in other AI folders | The site builds it from lessons of the other AI courses. |
+| Some AI lessons sit in two AI courses (e.g. Cosine Similarity) | Each AI course folder has its own full copy | So every course folder is complete by itself. |
+| AI menu order differs from the home page "Step 1 to 20" list | AI folders use the step numbers | The step list is the site's learning order. |
 | Linux appears twice (SDE → Engineering Tools, and DevOps → Foundations) | Two folders: `Software Engineer/03 - Engineering Tools/02 - Linux` (224 pages) and `DevOps/01 - Linux` (132 + 129) | They are two different courses on the site. |
 | Bash appears in SDE → Engineering Tools, and "Scripting" in DevOps | `Software Engineer/03 - Engineering Tools/03 - Bash` and `DevOps/08 - Scripting` | Two different courses. |
 | Top questions are a button under a course | Always a `00 - Top Questions` folder in that course | Keeps them first in the list. |

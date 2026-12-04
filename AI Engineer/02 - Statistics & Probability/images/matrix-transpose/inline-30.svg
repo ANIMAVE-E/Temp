@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="400" height="240" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" rx="10"/>
+<text x="200" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Symmetric: values mirror across the diagonal</text>
+<rect x="117" y="45" width="55" height="50" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="172" y="45" width="55" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="227" y="45" width="55" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+<rect x="117" y="95" width="55" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="172" y="95" width="55" height="50" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<rect x="227" y="95" width="55" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<rect x="117" y="145" width="55" height="50" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+<rect x="172" y="145" width="55" height="50" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<rect x="227" y="145" width="55" height="50" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<g font-size="16" text-anchor="middle" dominant-baseline="middle" fill="#1e293b">
+<text x="144.5" y="70">1</text><text x="199.5" y="70">2</text><text x="254.5" y="70">3</text>
+<text x="144.5" y="120">2</text><text x="199.5" y="120">5</text><text x="254.5" y="120">4</text>
+<text x="144.5" y="170">3</text><text x="199.5" y="170">4</text><text x="254.5" y="170">9</text>
+</g>
+</svg>
