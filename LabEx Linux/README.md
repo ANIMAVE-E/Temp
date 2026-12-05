@@ -17,6 +17,8 @@ Every Linux course and lab on LabEx: **16 courses** and **1862 labs**.
 
 Pro labs need a paid LabEx plan. Your account is free, so the site sends only their intro and step names. Those parts are saved, and each locked step says *Locked*.
 
+**How a lab works on screen** (Labby guide bot, checks, Desktop / WebIDE / Terminal / Web 8080 tabs): [LAB-INTERFACE.md](LAB-INTERFACE.md)
+
 ## Contents
 
 1. [How the site arranges Linux](#1-how-the-site-arranges-linux)
