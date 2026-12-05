@@ -4,7 +4,7 @@
 
 Continue live interactive mapping jobs across Linux terminal sessions, choose the requested map batches and accessibility modes, and preserve ongoing reference work.
 
-**2 labs** · 0 free · 2 Pro
+**2 labs** Â· 0 free Â· 2 Pro
 
 Course page: [https://labex.io/courses/project-continuing-a-mapping-job-from-another-terminal](https://labex.io/courses/project-continuing-a-mapping-job-from-another-terminal)
 
@@ -48,5 +48,5 @@ Complete route collections containing original and new SVG maps plus exact index
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Continue the Route Build in Another Terminal](<../../Labs/01 - Guided Labs/01 - Beginner/Continue the Route Build in Another Terminal - 737861.md>) | Guided Lab | Beginner | 45m | Pro |
-| 2 | [Finish Two Trail Map Batches](<../../Labs/02 - Challenges/01 - Beginner/Finish Two Trail Map Batches - 737860.md>) | Challenge | Beginner | 30m | Pro |
+| 1 | [Continue the Route Build in Another Terminal](<01 - Continue the Route Build in Another Terminal.md>) | Guided Lab | Beginner | 45m | Pro |
+| 2 | [Finish Two Trail Map Batches](<02 - Finish Two Trail Map Batches.md>) | Challenge | Beginner | 30m | Pro |

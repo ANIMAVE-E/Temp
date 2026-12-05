@@ -1,10 +1,10 @@
 # Become a Junior System Administrator
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 Simulate the initial days of tasks a junior engineer might encounter in their role. This hands-on experience covers essential system administration tasks from system navigation to user management, which might typically be completed in just one day of intensive training.
 
-**10 labs** · 5 free · 5 Pro
+**10 labs** Â· 5 free Â· 5 Pro
 
 Course page: [https://labex.io/courses/become-a-junior-system-administrator](https://labex.io/courses/become-a-junior-system-administrator)
 
@@ -55,18 +55,18 @@ No. Administrative work happens inside isolated LabEx Ubuntu environments using 
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [The Lay of the Land](<../../Labs/02 - Challenges/01 - Beginner/The Lay of the Land - 596200.md>) | Challenge | Beginner | 25m | Free |
-| 2 | [The Digital Architect](<../../Labs/02 - Challenges/01 - Beginner/The Digital Architect - 596201.md>) | Challenge | Beginner | 25m | Free |
-| 3 | [The Log Investigator](<../../Labs/02 - Challenges/01 - Beginner/The Log Investigator - 596202.md>) | Challenge | Beginner | 25m | Free |
-| 4 | [The Fortress Guardian](<../../Labs/02 - Challenges/01 - Beginner/The Fortress Guardian - 596203.md>) | Challenge | Beginner | 25m | Free |
-| 5 | [The Keeper of the Keys](<../../Labs/02 - Challenges/01 - Beginner/The Keeper of the Keys - 596204.md>) | Challenge | Beginner | 25m | Free |
+| 1 | [The Lay of the Land](<01 - Week 1- Linux Foundations and Access/01 - The Lay of the Land.md>) | Challenge | Beginner | 25m | Free |
+| 2 | [The Digital Architect](<01 - Week 1- Linux Foundations and Access/02 - The Digital Architect.md>) | Challenge | Beginner | 25m | Free |
+| 3 | [The Log Investigator](<01 - Week 1- Linux Foundations and Access/03 - The Log Investigator.md>) | Challenge | Beginner | 25m | Free |
+| 4 | [The Fortress Guardian](<01 - Week 1- Linux Foundations and Access/04 - The Fortress Guardian.md>) | Challenge | Beginner | 25m | Free |
+| 5 | [The Keeper of the Keys](<01 - Week 1- Linux Foundations and Access/05 - The Keeper of the Keys.md>) | Challenge | Beginner | 25m | Free |
 
 ## Part 2: Week 2: System Operations and Automation
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [The Process Overseer](<../../Labs/02 - Challenges/01 - Beginner/The Process Overseer - 596618.md>) | Challenge | Beginner | 25m | Pro |
-| 2 | [The Network Navigator](<../../Labs/02 - Challenges/01 - Beginner/The Network Navigator - 596619.md>) | Challenge | Beginner | 25m | Pro |
-| 3 | [The Software Steward](<../../Labs/02 - Challenges/01 - Beginner/The Software Steward - 596620.md>) | Challenge | Beginner | 25m | Pro |
-| 4 | [The Backup Sentinel](<../../Labs/02 - Challenges/01 - Beginner/The Backup Sentinel - 596621.md>) | Challenge | Beginner | 25m | Pro |
-| 5 | [The Script Artisan](<../../Labs/02 - Challenges/01 - Beginner/The Script Artisan - 596613.md>) | Challenge | Beginner | 25m | Pro |
+| 1 | [The Process Overseer](<02 - Week 2- System Operations and Automation/01 - The Process Overseer.md>) | Challenge | Beginner | 25m | Pro |
+| 2 | [The Network Navigator](<02 - Week 2- System Operations and Automation/02 - The Network Navigator.md>) | Challenge | Beginner | 25m | Pro |
+| 3 | [The Software Steward](<02 - Week 2- System Operations and Automation/03 - The Software Steward.md>) | Challenge | Beginner | 25m | Pro |
+| 4 | [The Backup Sentinel](<02 - Week 2- System Operations and Automation/04 - The Backup Sentinel.md>) | Challenge | Beginner | 25m | Pro |
+| 5 | [The Script Artisan](<02 - Week 2- System Operations and Automation/05 - The Script Artisan.md>) | Challenge | Beginner | 25m | Pro |

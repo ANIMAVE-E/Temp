@@ -1,10 +1,10 @@
 # Turning Orders into a Pickup List
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 Match payments, exclude cancellations, and preserve every item quantity to produce a usable pickup list and individual labels with Linux text tools.
 
-**3 labs** · 0 free · 3 Pro
+**3 labs** Â· 0 free Â· 3 Pro
 
 Course page: [https://labex.io/courses/project-turning-orders-into-a-pickup-list](https://labex.io/courses/project-turning-orders-into-a-pickup-list)
 
@@ -47,6 +47,6 @@ The instructions are available in eight additional languages. The prepared websi
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Match Payments to the Right Orders](<../../Labs/01 - Guided Labs/01 - Beginner/Match Payments to the Right Orders - 737854.md>) | Guided Lab | Beginner | 45m | Pro |
-| 2 | [Prepare the Bread for Pickup](<../../Labs/01 - Guided Labs/01 - Beginner/Prepare the Bread for Pickup - 737855.md>) | Guided Lab | Beginner | 50m | Pro |
-| 3 | [Prepare the Workshop Materials](<../../Labs/02 - Challenges/01 - Beginner/Prepare the Workshop Materials - 737853.md>) | Challenge | Beginner | 40m | Pro |
+| 1 | [Match Payments to the Right Orders](<01 - Match Payments to the Right Orders.md>) | Guided Lab | Beginner | 45m | Pro |
+| 2 | [Prepare the Bread for Pickup](<02 - Prepare the Bread for Pickup.md>) | Guided Lab | Beginner | 50m | Pro |
+| 3 | [Prepare the Workshop Materials](<03 - Prepare the Workshop Materials.md>) | Challenge | Beginner | 40m | Pro |

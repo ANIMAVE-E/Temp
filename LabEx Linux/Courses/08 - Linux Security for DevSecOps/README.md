@@ -1,10 +1,10 @@
 # Linux Security for DevSecOps
 
-*Linux · DevSecOps · Cybersecurity*
+*Linux Â· DevSecOps Â· Cybersecurity*
 
 A hands-on Linux security course for DevSecOps learners focused on service exposure, web hardening, file permissions, sudo, secrets, root-run automation, service identity, runtime configuration, logs, scripts, and access policy cleanup. You will investigate real host state, apply targeted fixes, and verify that systems stay usable after hardening.
 
-**20 labs** · 7 free · 13 Pro
+**20 labs** Â· 7 free Â· 13 Pro
 
 Course page: [https://labex.io/courses/linux-security-for-devsecops](https://labex.io/courses/linux-security-for-devsecops)
 
@@ -55,23 +55,23 @@ Acceptance criteria pair the new denial with preserved behavior—for example, a
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Audit Listening Services](<../../Labs/02 - Challenges/01 - Beginner/Audit Listening Services - 662167.md>) | Challenge | Beginner | 30m | Free |
-| 2 | [Restrict Admin Interface to Localhost](<../../Labs/02 - Challenges/01 - Beginner/Restrict Admin Interface to Localhost - 662317.md>) | Challenge | Beginner | 30m | Free |
-| 3 | [Remove Unnecessary Public Port](<../../Labs/02 - Challenges/01 - Beginner/Remove Unnecessary Public Port - 662316.md>) | Challenge | Beginner | 30m | Free |
-| 4 | [Disable Web Directory Listing](<../../Labs/02 - Challenges/01 - Beginner/Disable Web Directory Listing - 662309.md>) | Challenge | Beginner | 30m | Free |
-| 5 | [Remove Exposed Backup Archive](<../../Labs/02 - Challenges/01 - Beginner/Remove Exposed Backup Archive - 662313.md>) | Challenge | Beginner | 30m | Free |
-| 6 | [Fix Unsafe Secret File Permissions](<../../Labs/02 - Challenges/01 - Beginner/Fix Unsafe Secret File Permissions - 662310.md>) | Challenge | Beginner | 30m | Free |
-| 7 | [Fix World-Writable Web Directory](<../../Labs/02 - Challenges/01 - Beginner/Fix World-Writable Web Directory - 662311.md>) | Challenge | Beginner | 30m | Free |
-| 8 | [Remove Over-Permissive Sudo Rule](<../../Labs/02 - Challenges/02 - Intermediate/Remove Over-Permissive Sudo Rule - 662315.md>) | Challenge | Intermediate | 30m | Pro |
-| 9 | [Remove Hardcoded Credentials](<../../Labs/02 - Challenges/02 - Intermediate/Remove Hardcoded Credentials - 662314.md>) | Challenge | Intermediate | 30m | Pro |
-| 10 | [Harden Root-Run Cron Job](<../../Labs/02 - Challenges/02 - Intermediate/Harden Root-Run Cron Job - 662312.md>) | Challenge | Intermediate | 30m | Pro |
-| 11 | [Process Env Secret](<../../Labs/02 - Challenges/02 - Intermediate/Process Env Secret - 662282.md>) | Challenge | Intermediate | 30m | Pro |
-| 12 | [Dedicated Service User](<../../Labs/02 - Challenges/02 - Intermediate/Dedicated Service User - 662278.md>) | Challenge | Intermediate | 30m | Pro |
-| 13 | [Log Write Boundary](<../../Labs/02 - Challenges/02 - Intermediate/Log Write Boundary - 662281.md>) | Challenge | Intermediate | 30m | Pro |
-| 14 | [Debug Mode Cleanup](<../../Labs/02 - Challenges/02 - Intermediate/Debug Mode Cleanup - 662277.md>) | Challenge | Intermediate | 30m | Pro |
-| 15 | [App Policy Lockdown](<../../Labs/02 - Challenges/02 - Intermediate/App Policy Lockdown - 662275.md>) | Challenge | Intermediate | 30m | Pro |
-| 16 | [Service Env File](<../../Labs/02 - Challenges/02 - Intermediate/Service Env File - 662284.md>) | Challenge | Intermediate | 30m | Pro |
-| 17 | [Safe Script PATH](<../../Labs/02 - Challenges/02 - Intermediate/Safe Script PATH - 662283.md>) | Challenge | Intermediate | 30m | Pro |
-| 18 | [Backup Path Boundary](<../../Labs/02 - Challenges/02 - Intermediate/Backup Path Boundary - 662276.md>) | Challenge | Intermediate | 30m | Pro |
-| 19 | [Diagnostic Endpoint](<../../Labs/02 - Challenges/02 - Intermediate/Diagnostic Endpoint - 662279.md>) | Challenge | Intermediate | 30m | Pro |
-| 20 | [Incident Bypass Cleanup](<../../Labs/02 - Challenges/03 - Advanced/Incident Bypass Cleanup - 662280.md>) | Challenge | Advanced | 30m | Pro |
+| 1 | [Audit Listening Services](<01 - Audit Listening Services.md>) | Challenge | Beginner | 30m | Free |
+| 2 | [Restrict Admin Interface to Localhost](<02 - Restrict Admin Interface to Localhost.md>) | Challenge | Beginner | 30m | Free |
+| 3 | [Remove Unnecessary Public Port](<03 - Remove Unnecessary Public Port.md>) | Challenge | Beginner | 30m | Free |
+| 4 | [Disable Web Directory Listing](<04 - Disable Web Directory Listing.md>) | Challenge | Beginner | 30m | Free |
+| 5 | [Remove Exposed Backup Archive](<05 - Remove Exposed Backup Archive.md>) | Challenge | Beginner | 30m | Free |
+| 6 | [Fix Unsafe Secret File Permissions](<06 - Fix Unsafe Secret File Permissions.md>) | Challenge | Beginner | 30m | Free |
+| 7 | [Fix World-Writable Web Directory](<07 - Fix World-Writable Web Directory.md>) | Challenge | Beginner | 30m | Free |
+| 8 | [Remove Over-Permissive Sudo Rule](<08 - Remove Over-Permissive Sudo Rule.md>) | Challenge | Intermediate | 30m | Pro |
+| 9 | [Remove Hardcoded Credentials](<09 - Remove Hardcoded Credentials.md>) | Challenge | Intermediate | 30m | Pro |
+| 10 | [Harden Root-Run Cron Job](<10 - Harden Root-Run Cron Job.md>) | Challenge | Intermediate | 30m | Pro |
+| 11 | [Process Env Secret](<11 - Process Env Secret.md>) | Challenge | Intermediate | 30m | Pro |
+| 12 | [Dedicated Service User](<12 - Dedicated Service User.md>) | Challenge | Intermediate | 30m | Pro |
+| 13 | [Log Write Boundary](<13 - Log Write Boundary.md>) | Challenge | Intermediate | 30m | Pro |
+| 14 | [Debug Mode Cleanup](<14 - Debug Mode Cleanup.md>) | Challenge | Intermediate | 30m | Pro |
+| 15 | [App Policy Lockdown](<15 - App Policy Lockdown.md>) | Challenge | Intermediate | 30m | Pro |
+| 16 | [Service Env File](<16 - Service Env File.md>) | Challenge | Intermediate | 30m | Pro |
+| 17 | [Safe Script PATH](<17 - Safe Script PATH.md>) | Challenge | Intermediate | 30m | Pro |
+| 18 | [Backup Path Boundary](<18 - Backup Path Boundary.md>) | Challenge | Intermediate | 30m | Pro |
+| 19 | [Diagnostic Endpoint](<19 - Diagnostic Endpoint.md>) | Challenge | Intermediate | 30m | Pro |
+| 20 | [Incident Bypass Cleanup](<20 - Incident Bypass Cleanup.md>) | Challenge | Advanced | 30m | Pro |

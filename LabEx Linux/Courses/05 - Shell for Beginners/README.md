@@ -1,10 +1,10 @@
 # Shell for Beginners
 
-*Shell · Linux*
+*Shell Â· Linux*
 
 This course offers a solid foundation in Bash shell scripting, covering Linux command-line essentials. Through hands-on labs and real-world challenges, you'll master file management, text processing, and automation techniques, enabling you to efficiently use the shell in your daily tasks.
 
-**18 labs** · 7 free · 11 Pro
+**18 labs** Â· 7 free Â· 11 Pro
 
 Course page: [https://labex.io/courses/shell-for-beginners](https://labex.io/courses/shell-for-beginners)
 
@@ -55,21 +55,21 @@ No. You will use basic terminal and file commands while writing scripts, but the
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Hello, Bash!](<../../Labs/01 - Guided Labs/01 - Beginner/Hello, Bash! - 388809.md>) | Guided Lab | Beginner | 42m | Free |
-| 2 | [Working with Shell Variables](<../../Labs/01 - Guided Labs/01 - Beginner/Working with Shell Variables - 388810.md>) | Guided Lab | Beginner | 25m | Free |
-| 3 | [Finding the Pirate's Treasure](<../../Labs/02 - Challenges/01 - Beginner/Finding the Pirate's Treasure - 388807.md>) | Challenge | Beginner | 5m | Free |
-| 4 | [Passing Arguments to the Script](<../../Labs/01 - Guided Labs/01 - Beginner/Passing Arguments to the Script - 388811.md>) | Guided Lab | Beginner | 40m | Free |
-| 5 | [Shell Arrays](<../../Labs/01 - Guided Labs/01 - Beginner/Shell Arrays - 388812.md>) | Guided Lab | Beginner | 35m | Free |
-| 6 | [Interstellar Cargo Manifest](<../../Labs/02 - Challenges/01 - Beginner/Interstellar Cargo Manifest - 388869.md>) | Challenge | Beginner | 5m | Free |
-| 7 | [Arithmetic Operations in Shell](<../../Labs/01 - Guided Labs/01 - Beginner/Arithmetic Operations in Shell - 388813.md>) | Guided Lab | Beginner | 25m | Free |
-| 8 | [Basic String Operations](<../../Labs/01 - Guided Labs/01 - Beginner/Basic String Operations - 388814.md>) | Guided Lab | Beginner | 25m | Pro |
-| 9 | [Conditional Statements in Shell](<../../Labs/01 - Guided Labs/01 - Beginner/Conditional Statements in Shell - 388815.md>) | Guided Lab | Beginner | 25m | Pro |
-| 10 | [Weather Advisory System](<../../Labs/02 - Challenges/02 - Intermediate/Weather Advisory System - 388885.md>) | Challenge | Intermediate | 5m | Pro |
-| 11 | [Bash Scripting Loops](<../../Labs/01 - Guided Labs/01 - Beginner/Bash Scripting Loops - 388816.md>) | Guided Lab | Beginner | 25m | Pro |
-| 12 | [Comparing Arrays in Shell](<../../Labs/01 - Guided Labs/01 - Beginner/Comparing Arrays in Shell - 388817.md>) | Guided Lab | Beginner | 25m | Pro |
-| 13 | [Shell Functions](<../../Labs/01 - Guided Labs/01 - Beginner/Shell Functions - 388818.md>) | Guided Lab | Beginner | 25m | Pro |
-| 14 | [Four Function Calculator](<../../Labs/02 - Challenges/02 - Intermediate/Four Function Calculator - 388893.md>) | Challenge | Intermediate | 5m | Pro |
-| 15 | [Special Variables in Shell](<../../Labs/01 - Guided Labs/01 - Beginner/Special Variables in Shell - 388819.md>) | Guided Lab | Beginner | 25m | Pro |
-| 16 | [Bash Trap Command](<../../Labs/01 - Guided Labs/01 - Beginner/Bash Trap Command - 388820.md>) | Guided Lab | Beginner | 20m | Pro |
-| 17 | [File System Operations in Shell](<../../Labs/01 - Guided Labs/01 - Beginner/File System Operations in Shell - 388821.md>) | Guided Lab | Beginner | 20m | Pro |
-| 18 | [File System Explorer](<../../Labs/02 - Challenges/02 - Intermediate/File System Explorer - 388898.md>) | Challenge | Intermediate | 5m | Pro |
+| 1 | [Hello, Bash!](<01 - Hello, Bash!.md>) | Guided Lab | Beginner | 42m | Free |
+| 2 | [Working with Shell Variables](<02 - Working with Shell Variables.md>) | Guided Lab | Beginner | 25m | Free |
+| 3 | [Finding the Pirate's Treasure](<03 - Finding the Pirate's Treasure.md>) | Challenge | Beginner | 5m | Free |
+| 4 | [Passing Arguments to the Script](<04 - Passing Arguments to the Script.md>) | Guided Lab | Beginner | 40m | Free |
+| 5 | [Shell Arrays](<05 - Shell Arrays.md>) | Guided Lab | Beginner | 35m | Free |
+| 6 | [Interstellar Cargo Manifest](<06 - Interstellar Cargo Manifest.md>) | Challenge | Beginner | 5m | Free |
+| 7 | [Arithmetic Operations in Shell](<07 - Arithmetic Operations in Shell.md>) | Guided Lab | Beginner | 25m | Free |
+| 8 | [Basic String Operations](<08 - Basic String Operations.md>) | Guided Lab | Beginner | 25m | Pro |
+| 9 | [Conditional Statements in Shell](<09 - Conditional Statements in Shell.md>) | Guided Lab | Beginner | 25m | Pro |
+| 10 | [Weather Advisory System](<10 - Weather Advisory System.md>) | Challenge | Intermediate | 5m | Pro |
+| 11 | [Bash Scripting Loops](<11 - Bash Scripting Loops.md>) | Guided Lab | Beginner | 25m | Pro |
+| 12 | [Comparing Arrays in Shell](<12 - Comparing Arrays in Shell.md>) | Guided Lab | Beginner | 25m | Pro |
+| 13 | [Shell Functions](<13 - Shell Functions.md>) | Guided Lab | Beginner | 25m | Pro |
+| 14 | [Four Function Calculator](<14 - Four Function Calculator.md>) | Challenge | Intermediate | 5m | Pro |
+| 15 | [Special Variables in Shell](<15 - Special Variables in Shell.md>) | Guided Lab | Beginner | 25m | Pro |
+| 16 | [Bash Trap Command](<16 - Bash Trap Command.md>) | Guided Lab | Beginner | 20m | Pro |
+| 17 | [File System Operations in Shell](<17 - File System Operations in Shell.md>) | Guided Lab | Beginner | 20m | Pro |
+| 18 | [File System Explorer](<18 - File System Explorer.md>) | Challenge | Intermediate | 5m | Pro |

@@ -4,7 +4,7 @@
 
 Recover real media-disk capacity from a deleted open log, then preserve and play a complete recording while both station services keep running.
 
-**2 labs** · 0 free · 2 Pro
+**2 labs** Â· 0 free Â· 2 Pro
 
 Course page: [https://labex.io/courses/project-making-room-for-the-next-recording](https://labex.io/courses/project-making-room-for-the-next-recording)
 
@@ -46,5 +46,5 @@ No. A capacity discrepancy is only a clue. Identify the actual holder and consul
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Release the Log and Save the Recording](<../../Labs/01 - Guided Labs/01 - Beginner/Release the Log and Save the Recording - 737868.md>) | Guided Lab | Beginner | 65m | Pro |
-| 2 | [Free the Interview Recorder's Workspace](<../../Labs/02 - Challenges/01 - Beginner/Free the Interview Recorder's Workspace - 737867.md>) | Challenge | Beginner | 40m | Pro |
+| 1 | [Release the Log and Save the Recording](<01 - Release the Log and Save the Recording.md>) | Guided Lab | Beginner | 65m | Pro |
+| 2 | [Free the Interview Recorder's Workspace](<02 - Free the Interview Recorder's Workspace.md>) | Challenge | Beginner | 40m | Pro |

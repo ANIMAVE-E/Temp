@@ -4,7 +4,7 @@
 
 Repair a Linux event launcher, convert declared UTF-16 to UTF-8, and preserve complete multilingual programme text and working files.
 
-**2 labs** · 0 free · 2 Pro
+**2 labs** Â· 0 free Â· 2 Pro
 
 Course page: [https://labex.io/courses/project-getting-an-event-toolkit-ready-for-linux](https://labex.io/courses/project-getting-an-event-toolkit-ready-for-linux)
 
@@ -43,5 +43,5 @@ The prepared browser Terminal includes all tools and independent sample exports.
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Make the Welcome Toolkit Run Correctly](<../../Labs/01 - Guided Labs/01 - Beginner/Make the Welcome Toolkit Run Correctly - 737857.md>) | Guided Lab | Beginner | 50m | Pro |
-| 2 | [Prepare the Evening Programme](<../../Labs/02 - Challenges/01 - Beginner/Prepare the Evening Programme - 737856.md>) | Challenge | Beginner | 30m | Pro |
+| 1 | [Make the Welcome Toolkit Run Correctly](<01 - Make the Welcome Toolkit Run Correctly.md>) | Guided Lab | Beginner | 50m | Pro |
+| 2 | [Prepare the Evening Programme](<02 - Prepare the Evening Programme.md>) | Challenge | Beginner | 30m | Pro |

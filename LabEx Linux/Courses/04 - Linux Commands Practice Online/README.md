@@ -4,7 +4,7 @@
 
 In this course, you will practice the most commonly used Linux commands in LabEx online Linux playground. It can help Linux beginners quickly learn common Linux terminal commands and the basic operation of Linux. It can also help Linux system administrators quickly review common Linux commands and improve work efficiency.
 
-**41 labs** · 40 free · 1 Pro
+**41 labs** Â· 40 free Â· 1 Pro
 
 Course page: [https://labex.io/courses/linux-basic-commands-practice-online](https://labex.io/courses/linux-basic-commands-practice-online)
 
@@ -57,64 +57,64 @@ Not broadly. It includes basic process, memory, and disk inspection, but does no
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Linux ls Command: Content Listing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux ls Command- Content Listing - 219205.md>) | Guided Lab | Beginner | 56m | Free |
-| 2 | [Linux pwd Command: Directory Displaying](<../../Labs/01 - Guided Labs/01 - Beginner/Linux pwd Command- Directory Displaying - 209734.md>) | Guided Lab | Beginner | 15m | Free |
-| 3 | [Linux Directory Navigation](<../../Labs/02 - Challenges/01 - Beginner/Linux Directory Navigation - 387844.md>) | Challenge | Beginner | 5m | Free |
-| 4 | [Linux cd Command: Directory Changing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux cd Command- Directory Changing - 209733.md>) | Guided Lab | Beginner | 35m | Free |
-| 5 | [Linux mkdir Command: Directory Creating](<../../Labs/01 - Guided Labs/01 - Beginner/Linux mkdir Command- Directory Creating - 209739.md>) | Guided Lab | Beginner | 35m | Free |
-| 6 | [Setting Up a New Project Structure](<../../Labs/02 - Challenges/01 - Beginner/Setting Up a New Project Structure - 387859.md>) | Challenge | Beginner | 5m | Free |
-| 7 | [Linux cp Command: File Copying](<../../Labs/01 - Guided Labs/01 - Beginner/Linux cp Command- File Copying - 209744.md>) | Guided Lab | Beginner | 35m | Free |
-| 8 | [Linux mv Command: File Moving and Renaming](<../../Labs/01 - Guided Labs/01 - Beginner/Linux mv Command- File Moving and Renaming - 209743.md>) | Guided Lab | Beginner | 25m | Free |
-| 9 | [Linux rm Command: File Removing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux rm Command- File Removing - 209741.md>) | Guided Lab | Beginner | 25m | Free |
-| 10 | [Organizing Files and Directories](<../../Labs/02 - Challenges/01 - Beginner/Organizing Files and Directories - 387877.md>) | Challenge | Beginner | 5m | Free |
+| 1 | [Linux ls Command: Content Listing](<01 - File System Operations/01 - Linux ls Command- Content Listing.md>) | Guided Lab | Beginner | 56m | Free |
+| 2 | [Linux pwd Command: Directory Displaying](<01 - File System Operations/02 - Linux pwd Command- Directory Displaying.md>) | Guided Lab | Beginner | 15m | Free |
+| 3 | [Linux Directory Navigation](<01 - File System Operations/03 - Linux Directory Navigation.md>) | Challenge | Beginner | 5m | Free |
+| 4 | [Linux cd Command: Directory Changing](<01 - File System Operations/04 - Linux cd Command- Directory Changing.md>) | Guided Lab | Beginner | 35m | Free |
+| 5 | [Linux mkdir Command: Directory Creating](<01 - File System Operations/05 - Linux mkdir Command- Directory Creating.md>) | Guided Lab | Beginner | 35m | Free |
+| 6 | [Setting Up a New Project Structure](<01 - File System Operations/06 - Setting Up a New Project Structure.md>) | Challenge | Beginner | 5m | Free |
+| 7 | [Linux cp Command: File Copying](<01 - File System Operations/07 - Linux cp Command- File Copying.md>) | Guided Lab | Beginner | 35m | Free |
+| 8 | [Linux mv Command: File Moving and Renaming](<01 - File System Operations/08 - Linux mv Command- File Moving and Renaming.md>) | Guided Lab | Beginner | 25m | Free |
+| 9 | [Linux rm Command: File Removing](<01 - File System Operations/09 - Linux rm Command- File Removing.md>) | Guided Lab | Beginner | 25m | Free |
+| 10 | [Organizing Files and Directories](<01 - File System Operations/10 - Organizing Files and Directories.md>) | Challenge | Beginner | 5m | Free |
 
 ## Part 2: File Content Operations
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Linux cat Command: File Concatenating](<../../Labs/01 - Guided Labs/01 - Beginner/Linux cat Command- File Concatenating - 210986.md>) | Guided Lab | Beginner | 25m | Free |
-| 2 | [Linux more Command: File Scrolling](<../../Labs/01 - Guided Labs/01 - Beginner/Linux more Command- File Scrolling - 214299.md>) | Guided Lab | Beginner | 25m | Free |
-| 3 | [Linux less Command: File Paging](<../../Labs/01 - Guided Labs/01 - Beginner/Linux less Command- File Paging - 214301.md>) | Guided Lab | Beginner | 25m | Free |
-| 4 | [Viewing Log and Configuration Files in Linux](<../../Labs/02 - Challenges/01 - Beginner/Viewing Log and Configuration Files in Linux - 387914.md>) | Challenge | Beginner | 5m | Free |
-| 5 | [Linux head Command: File Beginning Display](<../../Labs/01 - Guided Labs/01 - Beginner/Linux head Command- File Beginning Display - 214302.md>) | Guided Lab | Beginner | 30m | Free |
-| 6 | [Linux tail Command: File End Display](<../../Labs/01 - Guided Labs/01 - Beginner/Linux tail Command- File End Display - 214303.md>) | Guided Lab | Beginner | 25m | Free |
-| 7 | [Linux nl Command: Line Numbering](<../../Labs/01 - Guided Labs/01 - Beginner/Linux nl Command- Line Numbering - 210988.md>) | Guided Lab | Beginner | 25m | Free |
-| 8 | [Rapid Threat Detection](<../../Labs/02 - Challenges/01 - Beginner/Rapid Threat Detection - 387930.md>) | Challenge | Beginner | 5m | Free |
+| 1 | [Linux cat Command: File Concatenating](<02 - File Content Operations/01 - Linux cat Command- File Concatenating.md>) | Guided Lab | Beginner | 25m | Free |
+| 2 | [Linux more Command: File Scrolling](<02 - File Content Operations/02 - Linux more Command- File Scrolling.md>) | Guided Lab | Beginner | 25m | Free |
+| 3 | [Linux less Command: File Paging](<02 - File Content Operations/03 - Linux less Command- File Paging.md>) | Guided Lab | Beginner | 25m | Free |
+| 4 | [Viewing Log and Configuration Files in Linux](<02 - File Content Operations/04 - Viewing Log and Configuration Files in Linux.md>) | Challenge | Beginner | 5m | Free |
+| 5 | [Linux head Command: File Beginning Display](<02 - File Content Operations/05 - Linux head Command- File Beginning Display.md>) | Guided Lab | Beginner | 30m | Free |
+| 6 | [Linux tail Command: File End Display](<02 - File Content Operations/06 - Linux tail Command- File End Display.md>) | Guided Lab | Beginner | 25m | Free |
+| 7 | [Linux nl Command: Line Numbering](<02 - File Content Operations/07 - Linux nl Command- Line Numbering.md>) | Guided Lab | Beginner | 25m | Free |
+| 8 | [Rapid Threat Detection](<02 - File Content Operations/08 - Rapid Threat Detection.md>) | Challenge | Beginner | 5m | Free |
 
 ## Part 3: File Search
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Linux which Command: Command Locating](<../../Labs/01 - Guided Labs/01 - Beginner/Linux which Command- Command Locating - 215210.md>) | Guided Lab | Beginner | 25m | Free |
-| 2 | [Linux whereis Command: File and Command Finding](<../../Labs/01 - Guided Labs/01 - Beginner/Linux whereis Command- File and Command Finding - 215211.md>) | Guided Lab | Beginner | 25m | Free |
-| 3 | [Linux find Command: File Searching](<../../Labs/01 - Guided Labs/01 - Beginner/Linux find Command- File Searching - 219191.md>) | Guided Lab | Beginner | 25m | Free |
-| 4 | [Discover Critical System Resources](<../../Labs/02 - Challenges/01 - Beginner/Discover Critical System Resources - 388032.md>) | Challenge | Beginner | 5m | Free |
+| 1 | [Linux which Command: Command Locating](<03 - File Search/01 - Linux which Command- Command Locating.md>) | Guided Lab | Beginner | 25m | Free |
+| 2 | [Linux whereis Command: File and Command Finding](<03 - File Search/02 - Linux whereis Command- File and Command Finding.md>) | Guided Lab | Beginner | 25m | Free |
+| 3 | [Linux find Command: File Searching](<03 - File Search/03 - Linux find Command- File Searching.md>) | Guided Lab | Beginner | 25m | Free |
+| 4 | [Discover Critical System Resources](<03 - File Search/04 - Discover Critical System Resources.md>) | Challenge | Beginner | 5m | Free |
 
 ## Part 4: Text Processing
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Linux grep Command: Pattern Searching](<../../Labs/01 - Guided Labs/01 - Beginner/Linux grep Command- Pattern Searching - 219192.md>) | Guided Lab | Beginner | 35m | Free |
-| 2 | [Needle in the Haystack](<../../Labs/02 - Challenges/01 - Beginner/Needle in the Haystack - 388109.md>) | Challenge | Beginner | 5m | Free |
-| 3 | [Linux wc Command: Text Counting](<../../Labs/01 - Guided Labs/01 - Beginner/Linux wc Command- Text Counting - 219200.md>) | Guided Lab | Beginner | 25m | Free |
-| 4 | [Linux cut Command: Text Cutting](<../../Labs/01 - Guided Labs/01 - Beginner/Linux cut Command- Text Cutting - 219187.md>) | Guided Lab | Beginner | 30m | Free |
-| 5 | [Linux sort Command: Text Sorting](<../../Labs/01 - Guided Labs/01 - Beginner/Linux sort Command- Text Sorting - 219196.md>) | Guided Lab | Beginner | 25m | Free |
-| 6 | [Linux uniq Command: Duplicate Filtering](<../../Labs/01 - Guided Labs/01 - Beginner/Linux uniq Command- Duplicate Filtering - 219199.md>) | Guided Lab | Beginner | 25m | Free |
-| 7 | [Linux tr Command: Character Translating](<../../Labs/01 - Guided Labs/01 - Beginner/Linux tr Command- Character Translating - 219198.md>) | Guided Lab | Beginner | 25m | Free |
-| 8 | [Linux diff Command: File Comparing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux diff Command- File Comparing - 219189.md>) | Guided Lab | Beginner | 25m | Free |
-| 9 | [Linux join Command: File Joining](<../../Labs/01 - Guided Labs/01 - Beginner/Linux join Command- File Joining - 219193.md>) | Guided Lab | Beginner | 25m | Free |
-| 10 | [Linux xargs Command: Command Building](<../../Labs/01 - Guided Labs/01 - Beginner/Linux xargs Command- Command Building - 219201.md>) | Guided Lab | Beginner | 25m | Free |
-| 11 | [Linux awk Command: Text Processing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux awk Command- Text Processing - 388493.md>) | Guided Lab | Beginner | 25m | Free |
-| 12 | [Word Count and Sorting](<../../Labs/02 - Challenges/02 - Intermediate/Word Count and Sorting - 388125.md>) | Challenge | Intermediate | 5m | Free |
-| 13 | [Processing Employees Data](<../../Labs/02 - Challenges/01 - Beginner/Processing Employees Data - 388132.md>) | Challenge | Beginner | 5m | Free |
+| 1 | [Linux grep Command: Pattern Searching](<04 - Text Processing/01 - Linux grep Command- Pattern Searching.md>) | Guided Lab | Beginner | 35m | Free |
+| 2 | [Needle in the Haystack](<04 - Text Processing/02 - Needle in the Haystack.md>) | Challenge | Beginner | 5m | Free |
+| 3 | [Linux wc Command: Text Counting](<04 - Text Processing/03 - Linux wc Command- Text Counting.md>) | Guided Lab | Beginner | 25m | Free |
+| 4 | [Linux cut Command: Text Cutting](<04 - Text Processing/04 - Linux cut Command- Text Cutting.md>) | Guided Lab | Beginner | 30m | Free |
+| 5 | [Linux sort Command: Text Sorting](<04 - Text Processing/05 - Linux sort Command- Text Sorting.md>) | Guided Lab | Beginner | 25m | Free |
+| 6 | [Linux uniq Command: Duplicate Filtering](<04 - Text Processing/06 - Linux uniq Command- Duplicate Filtering.md>) | Guided Lab | Beginner | 25m | Free |
+| 7 | [Linux tr Command: Character Translating](<04 - Text Processing/07 - Linux tr Command- Character Translating.md>) | Guided Lab | Beginner | 25m | Free |
+| 8 | [Linux diff Command: File Comparing](<04 - Text Processing/08 - Linux diff Command- File Comparing.md>) | Guided Lab | Beginner | 25m | Free |
+| 9 | [Linux join Command: File Joining](<04 - Text Processing/09 - Linux join Command- File Joining.md>) | Guided Lab | Beginner | 25m | Free |
+| 10 | [Linux xargs Command: Command Building](<04 - Text Processing/10 - Linux xargs Command- Command Building.md>) | Guided Lab | Beginner | 25m | Free |
+| 11 | [Linux awk Command: Text Processing](<04 - Text Processing/11 - Linux awk Command- Text Processing.md>) | Guided Lab | Beginner | 25m | Free |
+| 12 | [Word Count and Sorting](<04 - Text Processing/12 - Word Count and Sorting.md>) | Challenge | Intermediate | 5m | Free |
+| 13 | [Processing Employees Data](<04 - Text Processing/13 - Processing Employees Data.md>) | Challenge | Beginner | 5m | Free |
 
 ## Part 5: System Information
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Linux top Command: Real-time System Monitoring](<../../Labs/01 - Guided Labs/01 - Beginner/Linux top Command- Real-time System Monitoring - 388500.md>) | Guided Lab | Beginner | 25m | Free |
-| 2 | [Linux free Command: Monitoring System Memory](<../../Labs/01 - Guided Labs/01 - Beginner/Linux free Command- Monitoring System Memory - 388496.md>) | Guided Lab | Beginner | 25m | Free |
-| 3 | [Linux df Command: Disk Space Reporting](<../../Labs/01 - Guided Labs/01 - Beginner/Linux df Command- Disk Space Reporting - 219188.md>) | Guided Lab | Beginner | 45m | Pro |
-| 4 | [Linux du Command: File Space Estimating](<../../Labs/01 - Guided Labs/01 - Beginner/Linux du Command- File Space Estimating - 219190.md>) | Guided Lab | Beginner | 25m | Free |
-| 5 | [Disk Usage Detective](<../../Labs/02 - Challenges/01 - Beginner/Disk Usage Detective - 388099.md>) | Challenge | Beginner | 5m | Free |
-| 6 | [Linux time Command: Command Timing](<../../Labs/01 - Guided Labs/01 - Beginner/Linux time Command- Command Timing - 219197.md>) | Guided Lab | Beginner | 15m | Free |
+| 1 | [Linux top Command: Real-time System Monitoring](<05 - System Information/01 - Linux top Command- Real-time System Monitoring.md>) | Guided Lab | Beginner | 25m | Free |
+| 2 | [Linux free Command: Monitoring System Memory](<05 - System Information/02 - Linux free Command- Monitoring System Memory.md>) | Guided Lab | Beginner | 25m | Free |
+| 3 | [Linux df Command: Disk Space Reporting](<05 - System Information/03 - Linux df Command- Disk Space Reporting.md>) | Guided Lab | Beginner | 45m | Pro |
+| 4 | [Linux du Command: File Space Estimating](<05 - System Information/04 - Linux du Command- File Space Estimating.md>) | Guided Lab | Beginner | 25m | Free |
+| 5 | [Disk Usage Detective](<05 - System Information/05 - Disk Usage Detective.md>) | Challenge | Beginner | 5m | Free |
+| 6 | [Linux time Command: Command Timing](<05 - System Information/06 - Linux time Command- Command Timing.md>) | Guided Lab | Beginner | 15m | Free |

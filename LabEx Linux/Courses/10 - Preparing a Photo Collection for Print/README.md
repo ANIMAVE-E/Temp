@@ -1,10 +1,10 @@
 # Preparing a Photo Collection for Print
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 Curate selected photographs, preserve different same-name images, resolve target naming conflicts and deliver an independent exhibition archive.
 
-**2 labs** · 0 free · 2 Pro
+**2 labs** Â· 0 free Â· 2 Pro
 
 Course page: [https://labex.io/courses/project-preparing-a-photo-collection-for-print](https://labex.io/courses/project-preparing-a-photo-collection-for-print)
 
@@ -47,5 +47,5 @@ Instructions are available in eight additional languages. The prepared reader, i
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Prepare the Exhibition Print Set](<../../Labs/01 - Guided Labs/01 - Beginner/Prepare the Exhibition Print Set - 737859.md>) | Guided Lab | Beginner | 60m | Pro |
-| 2 | [Prepare the Riverside Print Order](<../../Labs/02 - Challenges/01 - Beginner/Prepare the Riverside Print Order - 737858.md>) | Challenge | Beginner | 35m | Pro |
+| 1 | [Prepare the Exhibition Print Set](<01 - Prepare the Exhibition Print Set.md>) | Guided Lab | Beginner | 60m | Pro |
+| 2 | [Prepare the Riverside Print Order](<02 - Prepare the Riverside Print Order.md>) | Challenge | Beginner | 35m | Pro |

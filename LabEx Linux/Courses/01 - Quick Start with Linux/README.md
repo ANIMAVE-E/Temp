@@ -4,7 +4,7 @@
 
 This is a beginner's guide for Linux aimed at those new to the system and looking to begin promptly. By completing ten labs, you will grasp the basics of Linux, enabling you to perform fundamental tasks with ease.
 
-**10 labs** · 10 free · 0 Pro
+**10 labs** Â· 10 free Â· 0 Pro
 
 Course page: [https://labex.io/courses/quick-start-with-linux](https://labex.io/courses/quick-start-with-linux)
 
@@ -55,13 +55,13 @@ No. The course provides an Ubuntu 22.04 environment in the browser, so you can f
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Your First Linux Lab](<../../Labs/01 - Guided Labs/01 - Beginner/Your First Linux Lab - 270253.md>) | Guided Lab | Beginner | 35m | Free |
-| 2 | [Display User and Group Information](<../../Labs/02 - Challenges/01 - Beginner/Display User and Group Information - 8718.md>) | Challenge | Beginner | 10m | Free |
-| 3 | [Basic Files Operations](<../../Labs/01 - Guided Labs/01 - Beginner/Basic Files Operations - 270248.md>) | Guided Lab | Beginner | 42m | Free |
-| 4 | [Files and Directories](<../../Labs/02 - Challenges/01 - Beginner/Files and Directories - 270246.md>) | Challenge | Beginner | 15m | Free |
-| 5 | [File Contents and Comparing](<../../Labs/01 - Guided Labs/01 - Beginner/File Contents and Comparing - 270251.md>) | Guided Lab | Beginner | 40m | Free |
-| 6 | [The Manuscript Mystery](<../../Labs/02 - Challenges/01 - Beginner/The Manuscript Mystery - 384742.md>) | Challenge | Beginner | 10m | Free |
-| 7 | [Permissions of Files](<../../Labs/01 - Guided Labs/01 - Beginner/Permissions of Files - 270252.md>) | Guided Lab | Beginner | 30m | Free |
-| 8 | [Change File Ownership](<../../Labs/02 - Challenges/01 - Beginner/Change File Ownership - 270254.md>) | Challenge | Beginner | 15m | Free |
-| 9 | [User Account Management](<../../Labs/01 - Guided Labs/01 - Beginner/User Account Management - 49.md>) | Guided Lab | Beginner | 40m | Free |
-| 10 | [The Joker's Trick](<../../Labs/02 - Challenges/01 - Beginner/The Joker's Trick - 270247.md>) | Challenge | Beginner | 20m | Free |
+| 1 | [Your First Linux Lab](<01 - Your First Linux Lab.md>) | Guided Lab | Beginner | 35m | Free |
+| 2 | [Display User and Group Information](<02 - Display User and Group Information.md>) | Challenge | Beginner | 10m | Free |
+| 3 | [Basic Files Operations](<03 - Basic Files Operations.md>) | Guided Lab | Beginner | 42m | Free |
+| 4 | [Files and Directories](<04 - Files and Directories.md>) | Challenge | Beginner | 15m | Free |
+| 5 | [File Contents and Comparing](<05 - File Contents and Comparing.md>) | Guided Lab | Beginner | 40m | Free |
+| 6 | [The Manuscript Mystery](<06 - The Manuscript Mystery.md>) | Challenge | Beginner | 10m | Free |
+| 7 | [Permissions of Files](<07 - Permissions of Files.md>) | Guided Lab | Beginner | 30m | Free |
+| 8 | [Change File Ownership](<08 - Change File Ownership.md>) | Challenge | Beginner | 15m | Free |
+| 9 | [User Account Management](<09 - User Account Management.md>) | Guided Lab | Beginner | 40m | Free |
+| 10 | [The Joker's Trick](<10 - The Joker's Trick.md>) | Challenge | Beginner | 20m | Free |

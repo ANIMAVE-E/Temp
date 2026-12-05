@@ -1,10 +1,10 @@
 # Linux for Noobs
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 This course offers a systematic and comprehensive introduction to Linux, designed specifically for absolute beginners with no prior experience. Starting from the very basics, you'll build a solid foundation of Linux knowledge and skills, step by step.
 
-**37 labs** · 10 free · 27 Pro
+**37 labs** Â· 10 free Â· 27 Pro
 
 Course page: [https://labex.io/courses/linux-for-noobs](https://labex.io/courses/linux-for-noobs)
 
@@ -52,60 +52,60 @@ No. LabEx provides a ready-to-use Linux terminal in your browser for every Guide
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Getting Started with Linux](<../../Labs/01 - Guided Labs/01 - Beginner/Getting Started with Linux - 446315.md>) | Guided Lab | Beginner | 30m | Free |
-| 2 | [Save a Terminal Banner](<../../Labs/02 - Challenges/01 - Beginner/Save a Terminal Banner - 446322.md>) | Challenge | Beginner | 10m | Free |
-| 3 | [Basic File Operations in Linux](<../../Labs/01 - Guided Labs/01 - Beginner/Basic File Operations in Linux - 18001.md>) | Guided Lab | Beginner | 50m | Free |
-| 4 | [Get Help on Linux Commands](<../../Labs/01 - Guided Labs/01 - Beginner/Get Help on Linux Commands - 18000.md>) | Guided Lab | Beginner | 35m | Free |
-| 5 | [Archive a Draft File](<../../Labs/02 - Challenges/01 - Beginner/Archive a Draft File - 7777.md>) | Challenge | Beginner | 10m | Free |
-| 6 | [Linux User Group and File Permissions](<../../Labs/01 - Guided Labs/01 - Beginner/Linux User Group and File Permissions - 18002.md>) | Guided Lab | Beginner | 60m | Free |
-| 7 | [Onboard a Practice User](<../../Labs/02 - Challenges/01 - Beginner/Onboard a Practice User - 17987.md>) | Challenge | Beginner | 15m | Free |
-| 8 | [File and Directory Operations](<../../Labs/01 - Guided Labs/01 - Beginner/File and Directory Operations - 17997.md>) | Guided Lab | Beginner | 60m | Free |
-| 9 | [Find and Protect a Configuration File](<../../Labs/02 - Challenges/01 - Beginner/Find and Protect a Configuration File - 17993.md>) | Challenge | Beginner | 15m | Free |
+| 1 | [Getting Started with Linux](<01 - Linux Basics and File Management/01 - Getting Started with Linux.md>) | Guided Lab | Beginner | 30m | Free |
+| 2 | [Save a Terminal Banner](<01 - Linux Basics and File Management/02 - Save a Terminal Banner.md>) | Challenge | Beginner | 10m | Free |
+| 3 | [Basic File Operations in Linux](<01 - Linux Basics and File Management/03 - Basic File Operations in Linux.md>) | Guided Lab | Beginner | 50m | Free |
+| 4 | [Get Help on Linux Commands](<01 - Linux Basics and File Management/04 - Get Help on Linux Commands.md>) | Guided Lab | Beginner | 35m | Free |
+| 5 | [Archive a Draft File](<01 - Linux Basics and File Management/05 - Archive a Draft File.md>) | Challenge | Beginner | 10m | Free |
+| 6 | [Linux User Group and File Permissions](<01 - Linux Basics and File Management/06 - Linux User Group and File Permissions.md>) | Guided Lab | Beginner | 60m | Free |
+| 7 | [Onboard a Practice User](<01 - Linux Basics and File Management/07 - Onboard a Practice User.md>) | Challenge | Beginner | 15m | Free |
+| 8 | [File and Directory Operations](<01 - Linux Basics and File Management/08 - File and Directory Operations.md>) | Guided Lab | Beginner | 60m | Free |
+| 9 | [Find and Protect a Configuration File](<01 - Linux Basics and File Management/09 - Find and Protect a Configuration File.md>) | Challenge | Beginner | 15m | Free |
 
 ## Part 2: Environment and Storage Management
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Environment Variables in Linux](<../../Labs/01 - Guided Labs/01 - Beginner/Environment Variables in Linux - 385274.md>) | Guided Lab | Beginner | 45m | Free |
-| 2 | [Persist a Project Environment Variable](<../../Labs/02 - Challenges/01 - Beginner/Persist a Project Environment Variable - 437861.md>) | Challenge | Beginner | 15m | Pro |
-| 3 | [File Packaging and Compression](<../../Labs/01 - Guided Labs/01 - Beginner/File Packaging and Compression - 385413.md>) | Guided Lab | Beginner | 50m | Pro |
-| 4 | [Back Up a Log Directory](<../../Labs/02 - Challenges/01 - Beginner/Back Up a Log Directory - 17989.md>) | Challenge | Beginner | 15m | Pro |
-| 5 | [File System and Disk Management](<../../Labs/01 - Guided Labs/01 - Beginner/File System and Disk Management - 17999.md>) | Guided Lab | Beginner | 60m | Pro |
-| 6 | [Rank Directory Usage](<../../Labs/02 - Challenges/01 - Beginner/Rank Directory Usage - 7775.md>) | Challenge | Beginner | 15m | Pro |
+| 1 | [Environment Variables in Linux](<02 - Environment and Storage Management/01 - Environment Variables in Linux.md>) | Guided Lab | Beginner | 45m | Free |
+| 2 | [Persist a Project Environment Variable](<02 - Environment and Storage Management/02 - Persist a Project Environment Variable.md>) | Challenge | Beginner | 15m | Pro |
+| 3 | [File Packaging and Compression](<02 - Environment and Storage Management/03 - File Packaging and Compression.md>) | Guided Lab | Beginner | 50m | Pro |
+| 4 | [Back Up a Log Directory](<02 - Environment and Storage Management/04 - Back Up a Log Directory.md>) | Challenge | Beginner | 15m | Pro |
+| 5 | [File System and Disk Management](<02 - Environment and Storage Management/05 - File System and Disk Management.md>) | Guided Lab | Beginner | 60m | Pro |
+| 6 | [Rank Directory Usage](<02 - Environment and Storage Management/06 - Rank Directory Usage.md>) | Challenge | Beginner | 15m | Pro |
 
 ## Part 3: Shell Tools and Text Processing
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Command Sequences and Pipelines](<../../Labs/01 - Guided Labs/01 - Beginner/Command Sequences and Pipelines - 17994.md>) | Guided Lab | Beginner | 50m | Pro |
-| 2 | [Select Sensor Alert Events](<../../Labs/02 - Challenges/01 - Beginner/Select Sensor Alert Events - 385343.md>) | Challenge | Beginner | 10m | Pro |
-| 3 | [Combine and Transform Text Files](<../../Labs/01 - Guided Labs/01 - Beginner/Combine and Transform Text Files - 18004.md>) | Guided Lab | Beginner | 40m | Pro |
-| 4 | [Normalize a PATH-Style List](<../../Labs/02 - Challenges/01 - Beginner/Normalize a PATH-Style List - 385344.md>) | Challenge | Beginner | 10m | Pro |
-| 5 | [Text Processing with Regular Expressions](<../../Labs/01 - Guided Labs/01 - Beginner/Text Processing with Regular Expressions - 18003.md>) | Guided Lab | Beginner | 55m | Pro |
-| 6 | [Extract Unique Email Addresses](<../../Labs/02 - Challenges/01 - Beginner/Extract Unique Email Addresses - 17991.md>) | Challenge | Beginner | 15m | Pro |
-| 7 | [Data Stream Redirection](<../../Labs/01 - Guided Labs/01 - Beginner/Data Stream Redirection - 17995.md>) | Guided Lab | Beginner | 45m | Pro |
-| 8 | [Extract Programs from Command History](<../../Labs/02 - Challenges/01 - Beginner/Extract Programs from Command History - 17988.md>) | Challenge | Beginner | 10m | Pro |
+| 1 | [Command Sequences and Pipelines](<03 - Shell Tools and Text Processing/01 - Command Sequences and Pipelines.md>) | Guided Lab | Beginner | 50m | Pro |
+| 2 | [Select Sensor Alert Events](<03 - Shell Tools and Text Processing/02 - Select Sensor Alert Events.md>) | Challenge | Beginner | 10m | Pro |
+| 3 | [Combine and Transform Text Files](<03 - Shell Tools and Text Processing/03 - Combine and Transform Text Files.md>) | Guided Lab | Beginner | 40m | Pro |
+| 4 | [Normalize a PATH-Style List](<03 - Shell Tools and Text Processing/04 - Normalize a PATH-Style List.md>) | Challenge | Beginner | 10m | Pro |
+| 5 | [Text Processing with Regular Expressions](<03 - Shell Tools and Text Processing/05 - Text Processing with Regular Expressions.md>) | Guided Lab | Beginner | 55m | Pro |
+| 6 | [Extract Unique Email Addresses](<03 - Shell Tools and Text Processing/06 - Extract Unique Email Addresses.md>) | Challenge | Beginner | 15m | Pro |
+| 7 | [Data Stream Redirection](<03 - Shell Tools and Text Processing/07 - Data Stream Redirection.md>) | Guided Lab | Beginner | 45m | Pro |
+| 8 | [Extract Programs from Command History](<03 - Shell Tools and Text Processing/08 - Extract Programs from Command History.md>) | Challenge | Beginner | 10m | Pro |
 
 ## Part 4: System and Network Administration
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [System Information and Process Management](<../../Labs/01 - Guided Labs/01 - Beginner/System Information and Process Management - 725419.md>) | Guided Lab | Beginner | 60m | Pro |
-| 2 | [Stop a Runaway Process](<../../Labs/02 - Challenges/01 - Beginner/Stop a Runaway Process - 725412.md>) | Challenge | Beginner | 15m | Pro |
-| 3 | [Software Installation on Linux](<../../Labs/01 - Guided Labs/01 - Beginner/Software Installation on Linux - 18005.md>) | Guided Lab | Beginner | 50m | Pro |
-| 4 | [Install a Local Monitoring Package](<../../Labs/02 - Challenges/01 - Beginner/Install a Local Monitoring Package - 385380.md>) | Challenge | Beginner | 15m | Pro |
-| 5 | [Managing Services and System Logs](<../../Labs/01 - Guided Labs/01 - Beginner/Managing Services and System Logs - 725415.md>) | Guided Lab | Beginner | 60m | Pro |
-| 6 | [Recover a Failed Service](<../../Labs/02 - Challenges/01 - Beginner/Recover a Failed Service - 725413.md>) | Challenge | Beginner | 20m | Pro |
-| 7 | [Linux Networking and Firewall Basics](<../../Labs/01 - Guided Labs/01 - Beginner/Linux Networking and Firewall Basics - 725414.md>) | Guided Lab | Beginner | 60m | Pro |
-| 8 | [Correct a Service Bind Address](<../../Labs/02 - Challenges/01 - Beginner/Correct a Service Bind Address - 725411.md>) | Challenge | Beginner | 20m | Pro |
-| 9 | [Remote Access and File Transfer with SSH](<../../Labs/01 - Guided Labs/01 - Beginner/Remote Access and File Transfer with SSH - 725416.md>) | Guided Lab | Beginner | 60m | Pro |
-| 10 | [Upload a Configuration with SCP](<../../Labs/02 - Challenges/01 - Beginner/Upload a Configuration with SCP - 725408.md>) | Challenge | Beginner | 15m | Pro |
+| 1 | [System Information and Process Management](<04 - System and Network Administration/01 - System Information and Process Management.md>) | Guided Lab | Beginner | 60m | Pro |
+| 2 | [Stop a Runaway Process](<04 - System and Network Administration/02 - Stop a Runaway Process.md>) | Challenge | Beginner | 15m | Pro |
+| 3 | [Software Installation on Linux](<04 - System and Network Administration/03 - Software Installation on Linux.md>) | Guided Lab | Beginner | 50m | Pro |
+| 4 | [Install a Local Monitoring Package](<04 - System and Network Administration/04 - Install a Local Monitoring Package.md>) | Challenge | Beginner | 15m | Pro |
+| 5 | [Managing Services and System Logs](<04 - System and Network Administration/05 - Managing Services and System Logs.md>) | Guided Lab | Beginner | 60m | Pro |
+| 6 | [Recover a Failed Service](<04 - System and Network Administration/06 - Recover a Failed Service.md>) | Challenge | Beginner | 20m | Pro |
+| 7 | [Linux Networking and Firewall Basics](<04 - System and Network Administration/07 - Linux Networking and Firewall Basics.md>) | Guided Lab | Beginner | 60m | Pro |
+| 8 | [Correct a Service Bind Address](<04 - System and Network Administration/08 - Correct a Service Bind Address.md>) | Challenge | Beginner | 20m | Pro |
+| 9 | [Remote Access and File Transfer with SSH](<04 - System and Network Administration/09 - Remote Access and File Transfer with SSH.md>) | Guided Lab | Beginner | 60m | Pro |
+| 10 | [Upload a Configuration with SCP](<04 - System and Network Administration/10 - Upload a Configuration with SCP.md>) | Challenge | Beginner | 15m | Pro |
 
 ## Part 5: Automation and Backup
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Shell Scripting Fundamentals](<../../Labs/01 - Guided Labs/01 - Beginner/Shell Scripting Fundamentals - 725418.md>) | Guided Lab | Beginner | 60m | Pro |
-| 2 | [Write a Log Error Summary Script](<../../Labs/02 - Challenges/01 - Beginner/Write a Log Error Summary Script - 725410.md>) | Challenge | Beginner | 20m | Pro |
-| 3 | [Scheduled Backup and Recovery](<../../Labs/01 - Guided Labs/01 - Beginner/Scheduled Backup and Recovery - 725417.md>) | Guided Lab | Beginner | 60m | Pro |
-| 4 | [Restore a Configuration from Backup](<../../Labs/02 - Challenges/01 - Beginner/Restore a Configuration from Backup - 725409.md>) | Challenge | Beginner | 15m | Pro |
+| 1 | [Shell Scripting Fundamentals](<05 - Automation and Backup/01 - Shell Scripting Fundamentals.md>) | Guided Lab | Beginner | 60m | Pro |
+| 2 | [Write a Log Error Summary Script](<05 - Automation and Backup/02 - Write a Log Error Summary Script.md>) | Challenge | Beginner | 20m | Pro |
+| 3 | [Scheduled Backup and Recovery](<05 - Automation and Backup/03 - Scheduled Backup and Recovery.md>) | Guided Lab | Beginner | 60m | Pro |
+| 4 | [Restore a Configuration from Backup](<05 - Automation and Backup/04 - Restore a Configuration from Backup.md>) | Challenge | Beginner | 15m | Pro |

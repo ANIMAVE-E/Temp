@@ -1,10 +1,10 @@
 # Build a Linux System Monitor Using Bash
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 Build short Bash functions that turn real CPU, memory and filesystem observations into explicit warnings and a preserved monitoring history.
 
-**3 labs** · 0 free · 3 Pro
+**3 labs** Â· 0 free Â· 3 Pro
 
 Course page: [https://labex.io/courses/project-build-a-linux-system-monitor-using-bash](https://labex.io/courses/project-build-a-linux-system-monitor-using-bash)
 
@@ -50,6 +50,6 @@ No. It supplies an independent scene with different limits and a different targe
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Build a Resource Snapshot](<../../Labs/01 - Guided Labs/01 - Beginner/Build a Resource Snapshot - 739675.md>) | Guided Lab | Beginner | 55m | Pro |
-| 2 | [Record Resource Warnings](<../../Labs/01 - Guided Labs/01 - Beginner/Record Resource Warnings - 739676.md>) | Guided Lab | Beginner | 50m | Pro |
-| 3 | [Watch the Archive Session](<../../Labs/02 - Challenges/01 - Beginner/Watch the Archive Session - 739674.md>) | Challenge | Beginner | 45m | Pro |
+| 1 | [Build a Resource Snapshot](<01 - Build a Resource Snapshot.md>) | Guided Lab | Beginner | 55m | Pro |
+| 2 | [Record Resource Warnings](<02 - Record Resource Warnings.md>) | Guided Lab | Beginner | 50m | Pro |
+| 3 | [Watch the Archive Session](<03 - Watch the Archive Session.md>) | Challenge | Beginner | 45m | Pro |

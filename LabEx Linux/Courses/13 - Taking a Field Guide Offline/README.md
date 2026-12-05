@@ -1,10 +1,10 @@
 # Taking a Field Guide Offline
 
-*Linux · Shell*
+*Linux Â· Shell*
 
 Collect a bounded nature guide with Wget, convert links and use the complete moved copy after stopping its source.
 
-**2 labs** · 0 free · 2 Pro
+**2 labs** Â· 0 free Â· 2 Pro
 
 Course page: [https://labex.io/courses/project-taking-a-field-guide-offline](https://labex.io/courses/project-taking-a-field-guide-offline)
 
@@ -47,5 +47,5 @@ Instructions are available in eight additional languages. The guide website, act
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Build the Offline Nature Guide](<../../Labs/01 - Guided Labs/01 - Beginner/Build the Offline Nature Guide - 737866.md>) | Guided Lab | Beginner | 65m | Pro |
-| 2 | [Take the Coastal Guide to the Field](<../../Labs/02 - Challenges/01 - Beginner/Take the Coastal Guide to the Field - 737865.md>) | Challenge | Beginner | 40m | Pro |
+| 1 | [Build the Offline Nature Guide](<01 - Build the Offline Nature Guide.md>) | Guided Lab | Beginner | 65m | Pro |
+| 2 | [Take the Coastal Guide to the Field](<02 - Take the Coastal Guide to the Field.md>) | Challenge | Beginner | 40m | Pro |

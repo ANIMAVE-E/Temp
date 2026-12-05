@@ -4,7 +4,7 @@
 
 Deliver two editions of a book conservation workspace with rsync and verified SSH, preserving hidden configuration, executable tools and receiver notes.
 
-**3 labs** · 0 free · 3 Pro
+**3 labs** Â· 0 free Â· 3 Pro
 
 Course page: [https://labex.io/courses/project-moving-a-working-folder-without-losing-local-notes](https://labex.io/courses/project-moving-a-working-folder-without-losing-local-notes)
 
@@ -43,6 +43,6 @@ Course and lab documents, check hints and complete challenge solutions are avail
 
 | # | Lab | Type | Level | Time | Access |
 |---|---|---|---|---|---|
-| 1 | [Rehearse the Folder Move Locally](<../../Labs/01 - Guided Labs/01 - Beginner/Rehearse the Folder Move Locally - 737864.md>) | Guided Lab | Beginner | 45m | Pro |
-| 2 | [Move the Collection to the Prepared Account](<../../Labs/01 - Guided Labs/01 - Beginner/Move the Collection to the Prepared Account - 737863.md>) | Guided Lab | Beginner | 45m | Pro |
-| 3 | [Move the Archive Team Workspace](<../../Labs/02 - Challenges/01 - Beginner/Move the Archive Team Workspace - 737862.md>) | Challenge | Beginner | 40m | Pro |
+| 1 | [Rehearse the Folder Move Locally](<01 - Rehearse the Folder Move Locally.md>) | Guided Lab | Beginner | 45m | Pro |
+| 2 | [Move the Collection to the Prepared Account](<02 - Move the Collection to the Prepared Account.md>) | Guided Lab | Beginner | 45m | Pro |
+| 3 | [Move the Archive Team Workspace](<03 - Move the Archive Team Workspace.md>) | Challenge | Beginner | 40m | Pro |

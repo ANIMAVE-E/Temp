@@ -29,19 +29,19 @@ Pro labs need a paid LabEx plan. Your account is free, so the site sends only th
 
 ```
 labex.io/learn/linux  (the "Linux" path)
-├── 16 courses        ← each course = parts ("stages") = labs in order
-├── 86 skills         ← the Linux skill tree; each lab trains some skills
-└── all path labs     ← every Linux lab, also ones in no course
+â”œâ”€â”€ 16 courses        â† each course = parts ("stages") = labs in order
+â”œâ”€â”€ 86 skills         â† the Linux skill tree; each lab trains some skills
+â””â”€â”€ all path labs     â† every Linux lab, also ones in no course
 ```
 
 | Site part | What it is | Here |
 |---|---|---|
-| Course | A set of labs in order, sometimes split into parts | `Courses/NN - Name/README.md` |
-| Guided Lab | Step-by-step lesson with commands to run | `Labs/01 - Guided Labs/` |
-| Challenge | A task with a goal; the lab checks your result | `Labs/02 - Challenges/` |
+| Course | A set of labs in order, sometimes split into parts | `Courses/NN - Name/` (labs numbered in site order) |
+| Guided Lab | Step-by-step lesson with commands to run | inside its course; others in `Other Labs (not in a course)/01 - Guided Labs/` |
+| Challenge | A task with a goal; the lab checks your result | inside its course; others in `Other Labs (not in a course)/02 - Challenges/` |
 | Project course | A small real task in 2 or 3 labs (names start with "Project") | a course folder |
 | Skill | One Linux ability (e.g. "File Permissions") | [SKILLS.md](SKILLS.md) |
-| Level | Beginner, Intermediate, Advanced | sub-folders `01 - Beginner`, `02 - …`, `03 - …` |
+| Level | Beginner, Intermediate, Advanced | sub-folders `01 - Beginner`, `02 - â€¦`, `03 - â€¦` |
 | Free / Pro | Free labs are open; Pro labs need a plan | each file's "Access" row |
 
 A lab page on the site has the steps on the left and a live Linux terminal (a "VM", a small cloud computer) on the right. Steps marked *checked* are tested by the site when you click Check.
@@ -67,31 +67,31 @@ A lab page on the site has the steps on the left and a live Linux terminal (a "V
 | 15 | [15 - Continuing a Mapping Job from Another Terminal](<Courses/15 - Continuing a Mapping Job from Another Terminal/README.md>) | Linux | 1 | 2 | 0 |
 | 16 | [16 - Making Room for the Next Recording](<Courses/16 - Making Room for the Next Recording/README.md>) | Linux | 1 | 2 | 0 |
 
-Some labs sit in more than one course. Each lab is saved once, and every course links to it.
+Folder numbers match the site order. Inside each course, labs are numbered in site order too. A lab in two courses has a full copy in each.
 
 ## 3. How the folders here are arranged
 
 ```
 LabEx Linux/
-├── README.md        ← this page
-├── ALL-LABS.md      ← every lab in one table
-├── SKILLS.md        ← 86 skills, each with its labs
-├── Courses/
-│   └── NN - <Course>/README.md   ← labs of the course, in site order, with links
-└── Labs/
-    ├── 01 - Guided Labs/01 - Beginner/<Lab name> - <id>.md
-    ├── 02 - Challenges/01 - Beginner/ … 02 - Intermediate/ … 03 - Advanced/
-    └── images/<lab id>/…
+â”œâ”€â”€ README.md        â† this page
+â”œâ”€â”€ ALL-LABS.md      â† every lab in one table
+â”œâ”€â”€ SKILLS.md        â† 86 skills, each with its labs
+â”œâ”€â”€ Courses/
+â”‚   â””â”€â”€ NN - <Course>/README.md   â† labs of the course, in site order, with links
+â””â”€â”€ Labs/
+    â”œâ”€â”€ 01 - Guided Labs/01 - Beginner/<Lab name> - <id>.md
+    â”œâ”€â”€ 02 - Challenges/01 - Beginner/ â€¦ 02 - Intermediate/ â€¦ 03 - Advanced/
+    â””â”€â”€ images/<lab id>/â€¦
 ```
 
-| Folder | Labs |
+| Other Labs folder | Labs |
 |---|---|
-| Guided Lab Beginner | 1146 |
-| Challenge Beginner | 256 |
-| Challenge Intermediate | 422 |
-| Challenge Advanced | 38 |
+| Guided Labs · Beginner | 1034 |
+| Challenges · Beginner | 166 |
+| Challenges · Intermediate | 288 |
+| Challenges · Advanced | 36 |
 
-The number at the end of each lab file name is the LabEx lab id. It is also at the end of the lab's web address.
+In Other Labs, the number at the end of each file name is the LabEx lab id. It is also at the end of the lab's web address.
 
 ## 4. What a lab file looks like
 
