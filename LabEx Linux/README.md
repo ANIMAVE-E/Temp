@@ -23,6 +23,9 @@ Pro labs need a paid LabEx plan. Your account is free, so the site sends only th
 
 1. [How the site arranges Linux](#1-how-the-site-arranges-linux)
 2. [The 16 courses, in site order](#2-the-16-courses-in-site-order)
+   - [2a. How labex.io/learn/linux groups them](#2a-how-labexiolearnlinux-groups-them)
+   - [2b. Study order: beginner to advanced](#2b-study-order-beginner-to-advanced)
+   - [2c. Other Labs, beginner to advanced](#2c-other-labs-beginner-to-advanced)
 3. [How the folders here are arranged](#3-how-the-folders-here-are-arranged)
 4. [What a lab file looks like](#4-what-a-lab-file-looks-like)
 5. [How to find a lab](#5-how-to-find-a-lab)
@@ -70,6 +73,78 @@ A lab page on the site has the steps on the left and a live Linux terminal (a "V
 | 16 | [16 - Making Room for the Next Recording](<Courses/16 - Making Room for the Next Recording/README.md>) | Linux | 1 | 2 | 0 |
 
 Folder numbers match the site order. Inside each course, labs are numbered in site order too. A lab in two courses has a full copy in each.
+
+### 2a. How labex.io/learn/linux groups them
+
+The page [labex.io/learn/linux](https://labex.io/learn/linux) (title "Learn Linux", 86 Skills, 16 Courses) shows **one list**, top to bottom:
+
+```
+Learn Linux
+├── ★ Quick Start with Linux      ← big card at the top, its 10 labs shown, "Start Learning"
+├── Core courses                  ← 8 cards
+│   Become a Junior System Administrator · Linux for Noobs · Linux Commands Practice Online
+│   Shell for Beginners · Build a Linux System Monitor Using Bash (Project)
+│   CompTIA Linux+ Certification Training Labs · Linux Security for DevSecOps
+│   Linux Practice Challenges
+└── Project courses               ← 7 small cards, tag "Project", 2–3 labs each
+    Preparing a Photo Collection for Print · Getting an Event Toolkit Ready for Linux
+    Turning Orders into a Pickup List · Taking a Field Guide Offline
+    Moving a Working Folder without Losing Local Notes
+    Continuing a Mapping Job from Another Terminal · Making Room for the Next Recording
+```
+
+Each card shows: cover, name, tags (Linux, Shell, Project, CompTIA, DevSecOps, Cybersecurity), a short text and "Completed 0 of N Labs". The site gives every course the same level (1), so it does not sort them by difficulty. The Linux path also sits inside the bigger **DevOps** path on LabEx.
+
+| Site group | Courses | Folder numbers here |
+|---|---|---|
+| Quick start | 1 | 01 |
+| Core courses | 8 | 02 – 09 |
+| Project courses | 7 | 10 – 16 |
+
+### 2b. Study order: beginner to advanced
+
+This order is **added by this repo**. It sorts the 16 courses by how hard their labs are (from the labs' own Beginner / Intermediate / Advanced tags). Folder numbers stay as on the site.
+
+| Order | Stage | Course | Folder | Labs | Beginner | Intermediate | Advanced |
+|---|---|---|---|---|---|---|---|
+| 1 | 🟢 Start | Quick Start with Linux | [01](<Courses/01 - Quick Start with Linux/README.md>) | 10 | 10 | 0 | 0 |
+| 2 | 🟢 Basics | Linux for Noobs | [03](<Courses/03 - Linux for Noobs/README.md>) | 37 | 37 | 0 | 0 |
+| 3 | 🟢 Basics | Linux Commands Practice Online | [04](<Courses/04 - Linux Commands Practice Online/README.md>) | 41 | 40 | 1 | 0 |
+| 4 | 🟢 Basics | Become a Junior System Administrator | [02](<Courses/02 - Become a Junior System Administrator/README.md>) | 10 | 10 | 0 | 0 |
+| 5 | 🟡 Shell | Shell for Beginners | [05](<Courses/05 - Shell for Beginners/README.md>) | 18 | 15 | 3 | 0 |
+| 6 | 🟡 Project | Build a Linux System Monitor Using Bash | [06](<Courses/06 - Build a Linux System Monitor Using Bash/README.md>) | 3 | 3 | 0 | 0 |
+| 7 | 🟡 Project | Preparing a Photo Collection for Print | [10](<Courses/10 - Preparing a Photo Collection for Print/README.md>) | 2 | 2 | 0 | 0 |
+| 8 | 🟡 Project | Getting an Event Toolkit Ready for Linux | [11](<Courses/11 - Getting an Event Toolkit Ready for Linux/README.md>) | 2 | 2 | 0 | 0 |
+| 9 | 🟡 Project | Turning Orders into a Pickup List | [12](<Courses/12 - Turning Orders into a Pickup List/README.md>) | 3 | 3 | 0 | 0 |
+| 10 | 🟡 Project | Taking a Field Guide Offline | [13](<Courses/13 - Taking a Field Guide Offline/README.md>) | 2 | 2 | 0 | 0 |
+| 11 | 🟡 Project | Moving a Working Folder without Losing Local Notes | [14](<Courses/14 - Moving a Working Folder without Losing Local Notes/README.md>) | 3 | 3 | 0 | 0 |
+| 12 | 🟡 Project | Continuing a Mapping Job from Another Terminal | [15](<Courses/15 - Continuing a Mapping Job from Another Terminal/README.md>) | 2 | 2 | 0 | 0 |
+| 13 | 🟡 Project | Making Room for the Next Recording | [16](<Courses/16 - Making Room for the Next Recording/README.md>) | 2 | 2 | 0 | 0 |
+| 14 | 🟠 Exam | CompTIA Linux+ Certification Training Labs | [07](<Courses/07 - CompTIA Linux+ Certification Training Labs/README.md>) | 33 | 33 | 0 | 0 |
+| 15 | 🔴 Practice | Linux Practice Challenges | [09](<Courses/09 - Linux Practice Challenges/README.md>) | 156 | 37 | 118 | 1 |
+| 16 | 🔴 Advanced | Linux Security for DevSecOps | [08](<Courses/08 - Linux Security for DevSecOps/README.md>) | 20 | 7 | 12 | 1 |
+
+```
+🟢 Start → 🟢 Basics → 🟡 Shell → 🟡 Projects → 🟠 Exam → 🔴 Challenges → 🔴 Security
+   01        03 04 02      05     06 10–16        07         09            08
+```
+
+- CompTIA labs are all tagged Beginner, but they cover the whole Linux+ exam, so they come after the basics and projects.
+- Linux Practice Challenges has 118 Intermediate labs. Do it after you know the commands.
+- Linux Security for DevSecOps has the highest share of hard labs (13 of 20), so it is last.
+
+### 2c. Other Labs, beginner to advanced
+
+The 1,524 labs that are in no course, easiest first:
+
+| Order | Folder | Labs |
+|---|---|---|
+| 1 | [Other Labs (not in a course)/01 - Guided Labs/01 - Beginner](<Other Labs (not in a course)/01 - Guided Labs/01 - Beginner>) | 1,034 |
+| 2 | [Other Labs (not in a course)/02 - Challenges/01 - Beginner](<Other Labs (not in a course)/02 - Challenges/01 - Beginner>) | 166 |
+| 3 | [Other Labs (not in a course)/02 - Challenges/02 - Intermediate](<Other Labs (not in a course)/02 - Challenges/02 - Intermediate>) | 288 |
+| 4 | [Other Labs (not in a course)/02 - Challenges/03 - Advanced](<Other Labs (not in a course)/02 - Challenges/03 - Advanced>) | 36 |
+
+All guided labs are Beginner. Challenges go from Beginner to Advanced.
 
 ## 3. How the folders here are arranged
 
